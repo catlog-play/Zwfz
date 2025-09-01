@@ -1,0 +1,3 @@
+<TextureAtlas name="uianim/prime/closet/closet_up_btn" imagePath="texture.png">
+ <SubTexture name="ewsyrd" x="0" y="0" width="201" height="47"/>
+</TextureAtlas>

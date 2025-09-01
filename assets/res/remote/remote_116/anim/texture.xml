@@ -1,0 +1,3 @@
+<TextureAtlas name="立体废墟 唐技能导图" imagePath="texture.png">
+ <SubTexture name="dasdxcz" x="0" y="0" width="64" height="43"/>
+</TextureAtlas>

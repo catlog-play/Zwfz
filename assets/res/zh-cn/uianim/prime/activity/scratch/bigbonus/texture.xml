@@ -1,0 +1,39 @@
+<TextureAtlas name="bigbonus" imagePath="texture.png">
+ <SubTexture name="元件 1" x="0" y="0" width="1143" height="642"/>
+ <SubTexture name="xcvhbasd" x="590" y="643" width="541" height="226"/>
+ <SubTexture name="fgdshfj" x="590" y="871" width="514" height="181"/>
+ <SubTexture name="ajksl" x="1519" y="1618" width="455" height="76"/>
+ <SubTexture name="ajksl 副本" x="1057" y="1618" width="460" height="98"/>
+ <SubTexture name="ajksl 副本 2" x="0" y="1525" width="460" height="114"/>
+ <SubTexture name="ajksl 副本 3" x="579" y="1443" width="460" height="130"/>
+ <SubTexture name="补间 4" x="942" y="1329" width="157" height="67"/>
+ <SubTexture name="fgshdjfkl" x="1960" y="78" width="46" height="41"/>
+ <SubTexture name="fghjkl;gsdhjkl" x="1705" y="1342" width="144" height="63"/>
+ <SubTexture name="fghkl;'-" x="1705" y="1276" width="215" height="64"/>
+ <SubTexture name="fgshfdjgl" x="0" y="1641" width="410" height="82"/>
+ <SubTexture name="fgshjkl;'" x="1519" y="1696" width="391" height="83"/>
+ <SubTexture name="fgdhfegkrdlt;'" x="579" y="1358" width="360" height="83"/>
+ <SubTexture name="gshdjfkgdl;'" x="1057" y="1718" width="359" height="83"/>
+ <SubTexture name="fadgsfhdjkl;'" x="1722" y="875" width="320" height="83"/>
+ <SubTexture name="fgshfdjkgl;'" x="1722" y="960" width="298" height="82"/>
+ <SubTexture name="hdjfkglh;" x="1705" y="1217" width="286" height="57"/>
+ <SubTexture name="fgadshfdjfkg;h'" x="1730" y="452" width="222" height="214"/>
+ <SubTexture name="ghfjdgkl;'" x="1730" y="231" width="228" height="219"/>
+ <SubTexture name="gdshfjghkl;" x="1730" y="0" width="228" height="229"/>
+ <SubTexture name="gdshfdk" x="1960" y="0" width="80" height="76"/>
+ <SubTexture name="ghdjfgl;" x="942" y="1198" width="157" height="129"/>
+ <SubTexture name="ghdjfkgl" x="942" y="1054" width="167" height="142"/>
+ <SubTexture name="gfghjkl;'" x="1730" y="668" width="223" height="205"/>
+ <SubTexture name="fgshfjkgl;" x="1722" y="1044" width="194" height="171"/>
+ <SubTexture name="gshfdjgkdhgl" x="584" y="1054" width="356" height="302"/>
+ <SubTexture name="fgshdfklg;" x="462" y="1575" width="593" height="232"/>
+ <SubTexture name="ghjklh;j'" x="1101" y="1373" width="591" height="243"/>
+ <SubTexture name="hfdjgkl;y" x="1111" y="1124" width="592" height="247"/>
+ <SubTexture name="jhdgfklgh;" x="1133" y="866" width="587" height="256"/>
+ <SubTexture name="ghjfkglh" x="1144" y="587" width="584" height="277"/>
+ <SubTexture name="ghdjfkgl;" x="0" y="643" width="588" height="271"/>
+ <SubTexture name="gdshafdjsfklg" x="0" y="916" width="582" height="211"/>
+ <SubTexture name="fgsfhdjgfkhj" x="0" y="1326" width="577" height="197"/>
+ <SubTexture name="hgjklf;'i-" x="0" y="1129" width="579" height="195"/>
+ <SubTexture name="sudfjasdgzdrh" x="1144" y="0" width="584" height="585"/>
+</TextureAtlas>

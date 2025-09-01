@@ -1,0 +1,56 @@
+<dragonBones name="战斗buff(导图)" frameRate="30" version="2.3">
+ <armature name="effect/effect_36/anim">
+  <bone name="图层 3">
+   <transform x="49.35" y="-171.2" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 7">
+   <transform x="45.35" y="-175.45" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 6">
+   <transform x="45.15" y="-177.85" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="ashgasdrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="30.5" pY="33"/>
+    </display>
+   </slot>
+   <slot name="图层 7" parent="图层 7" z="1" blendMode="add">
+    <display name="hdfkvbasdsadg" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="26.5" pY="28.8"/>
+    </display>
+   </slot>
+   <slot name="图层 6" parent="图层 6" z="2">
+    <display name="位图 13" type="image">
+     <transform x="-15.5" y="-15.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="15" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="15">
+     <transform x="49.35" y="-171.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 7" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="7">
+     <transform x="45.35" y="-175.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="7">
+     <transform x="45.35" y="-175.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="70" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="45.35" y="-175.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 6" scale="1" offset="0">
+    <frame z="2" duration="15">
+     <transform x="45.15" y="-177.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>type</key>
+		<integer>1</integer>
+		<key>player</key>
+		<string>battle.model.pub.obj.anim.player.AnimationPlayer</string>
+		<key>source</key>
+		<string>battle.model.pub.obj.anim.player.csb.CSBAnimationSource</string>
+	</dict>
+		<dict>
+		<key>type</key>
+		<integer>2</integer>
+		<key>player</key>
+		<string>battle.model.pub.obj.anim.player.AnimationPlayer</string>
+		<key>source</key>
+		<string>battle.model.pub.obj.anim.player.frame.FrameAnimationSource</string>
+	</dict>
+		<dict>
+		<key>type</key>
+		<integer>3</integer>
+		<key>player</key>
+		<string>battle.model.pub.obj.anim.player.AnimationPlayer</string>
+		<key>source</key>
+		<string>battle.model.pub.obj.anim.player.particle.ParticleAnimationSource</string>
+	</dict>
+		<dict>
+		<key>type</key>
+		<integer>4</integer>
+		<key>player</key>
+		<string>battle.model.pub.obj.anim.player.AnimationPlayer</string>
+		<key>source</key>
+		<string>battle.model.pub.obj.anim.player.db.DBAnimationSource</string>
+	</dict>
+		<dict>
+		<key>type</key>
+		<integer>5</integer>
+		<key>player</key>
+		<string>battle.model.pub.obj.anim.player.AnimationPlayer</string>
+		<key>source</key>
+		<string>battle.model.pub.obj.anim.player.spine.SpineAnimationSource</string>
+	</dict>
+</array>
+</plist>

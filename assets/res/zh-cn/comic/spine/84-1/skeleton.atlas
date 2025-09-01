@@ -1,0 +1,20 @@
+
+skeleton.png
+size: 746,746
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+16-1
+  rotate: false
+  xy: 2, 343
+  size: 656, 401
+  orig: 1138, 640
+  offset: 35, 137
+  index: -1
+16-2
+  rotate: true
+  xy: 2, 2
+  size: 339, 399
+  orig: 1138, 640
+  offset: 750, 139
+  index: -1

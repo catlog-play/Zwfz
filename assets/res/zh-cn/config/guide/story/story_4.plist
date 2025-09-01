@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd-->
+<plist version="1.0">
+	<dict>
+		<key>characters</key>
+		<array>
+			<dict>
+				<key>id</key>
+				<integer>1</integer>
+				<key>hero</key>
+				<integer>28</integer>
+				<key>type</key>
+				<string>right</string>
+			</dict>
+		</array>
+		<key>common</key>
+		<array>
+			<dict>
+				<key>type</key>
+				<integer>1</integer>
+				<key>dialogues</key>
+				<array>
+					<dict>
+						<key>speaker</key>
+						<string>潘多拉 </string>
+						<key>characters</key>
+						<array>
+							<integer>1</integer>
+						</array>
+						<key>contents</key>
+						<array>
+							<string>咦？好像有其他幸存者可以帮助我们战斗了。</string>
+						</array>
+					</dict>
+					<dict>
+						<key>speaker</key>
+						<string>潘多拉 </string>
+						<key>characters</key>
+						<array>
+							<integer>1</integer>
+						</array>
+						<key>contents</key>
+						<array>
+							<string>虽然我并不觉得他们会有什么用，不过选一个试试吧</string>
+						</array>
+					</dict>
+				</array>
+			</dict>
+		</array>
+	</dict>
+</plist>

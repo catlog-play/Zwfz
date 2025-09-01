@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/heropublicity208/piclg/btn_go.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{139,101}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{139,101}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/heropublicity208/piclg/btn_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{142,1},{99,35}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{99,35}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/heropublicity208/piclg/btn_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{243,1},{99,35}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{99,35}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/heropublicity208/piclg/btn_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{344,1},{98,33}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{98,33}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{443,103}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>443</integer>
+			<key>height</key>
+			<integer>103</integer>
+		</dict>
+	</dict>
+</plist>

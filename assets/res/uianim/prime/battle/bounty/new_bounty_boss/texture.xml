@@ -1,0 +1,24 @@
+<TextureAtlas name="uianim/prime/battle/bounty/new_bounty_boss" imagePath="texture.png">
+ <SubTexture name="元件 3" x="2019" y="46" width="20" height="20"/>
+ <SubTexture name="fghjfkl;" x="0" y="0" width="866" height="914"/>
+ <SubTexture name="dfghjkl;" x="532" y="916" width="294" height="294"/>
+ <SubTexture name="dfghjk;" x="1993" y="0" width="44" height="44"/>
+ <SubTexture name="补间 1" x="1957" y="30" width="29" height="32"/>
+ <SubTexture name="补间 2" x="1916" y="30" width="39" height="44"/>
+ <SubTexture name="位图 32" x="1988" y="46" width="29" height="32"/>
+ <SubTexture name="救亚比 10" x="1916" y="0" width="75" height="28"/>
+ <SubTexture name="effect_14378_★双影 2" x="956" y="1374" width="364" height="365"/>
+ <SubTexture name="effect_14378_★双影 1" x="868" y="0" width="512" height="512"/>
+ <SubTexture name="位图 14" x="407" y="1557" width="392" height="298"/>
+ <SubTexture name="位图 15" x="532" y="1227" width="422" height="328"/>
+ <SubTexture name="位图 16" x="1382" y="329" width="490" height="367"/>
+ <SubTexture name="位图 17" x="868" y="876" width="438" height="349"/>
+ <SubTexture name="位图 18" x="1308" y="1028" width="432" height="344"/>
+ <SubTexture name="位图 19" x="0" y="1229" width="405" height="345"/>
+ <SubTexture name="位图 20" x="868" y="514" width="490" height="360"/>
+ <SubTexture name="位图 21" x="1360" y="698" width="521" height="328"/>
+ <SubTexture name="位图 22" x="0" y="916" width="530" height="311"/>
+ <SubTexture name="位图 23" x="1382" y="0" width="532" height="327"/>
+ <SubTexture name="位图 24" x="1322" y="1374" width="494" height="233"/>
+ <SubTexture name="位图 25" x="1742" y="1028" width="297" height="117"/>
+</TextureAtlas>

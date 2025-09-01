@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/battle/escort/roomList/pic/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{256,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{256,82}</string>
+			</dict>
+			<key>ui/prime/battle/escort/roomList/pic/mayix.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{512,1},{801,2}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{801,2}</string>
+			</dict>
+			<key>ui/prime/battle/escort/roomList/pic/starBg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,804},{21,22}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{21,22}</string>
+			</dict>
+			<key>ui/prime/battle/escort/roomList/pic/bottomBg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{259,1},{251,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{251,29}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{515,827}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>515</integer>
+			<key>height</key>
+			<integer>827</integer>
+		</dict>
+	</dict>
+</plist>

@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/duizhanjilu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{196,57}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{196,57}</string>
+			</dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/fang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{147,60},{40,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/gong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{147,100},{40,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/result_0.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{199,1},{144,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{144,63}</string>
+			</dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/result_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{345,1},{144,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{144,63}</string>
+			</dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/result_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,60},{144,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{144,63}</string>
+			</dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/result_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{189,66},{144,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{144,63}</string>
+			</dict>
+			<key>zh-cn/ui/prime/arena2/record/piclg/result_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,125},{144,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{144,63}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{490,189}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>490</integer>
+			<key>height</key>
+			<integer>189</integer>
+		</dict>
+	</dict>
+</plist>

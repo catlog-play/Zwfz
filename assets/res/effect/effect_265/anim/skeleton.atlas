@@ -1,0 +1,104 @@
+
+skeleton.png
+size: 746,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cdupX20001
+  rotate: false
+  xy: 61, 3
+  size: 57, 57
+  orig: 58, 59
+  offset: 0, 1
+  index: -1
+cdupX20002
+  rotate: false
+  xy: 120, 3
+  size: 56, 57
+  orig: 58, 59
+  offset: 1, 1
+  index: -1
+cdupX20003
+  rotate: false
+  xy: 410, 5
+  size: 55, 55
+  orig: 58, 59
+  offset: 1, 2
+  index: -1
+cdupX20004
+  rotate: true
+  xy: 178, 3
+  size: 57, 56
+  orig: 58, 59
+  offset: 0, 2
+  index: -1
+cdupX20005
+  rotate: false
+  xy: 236, 3
+  size: 56, 57
+  orig: 58, 59
+  offset: 1, 2
+  index: -1
+cdupX20006
+  rotate: false
+  xy: 294, 4
+  size: 56, 56
+  orig: 58, 59
+  offset: 1, 2
+  index: -1
+cdupX20007
+  rotate: false
+  xy: 524, 6
+  size: 53, 54
+  orig: 58, 59
+  offset: 2, 3
+  index: -1
+cdupX20008
+  rotate: false
+  xy: 2, 2
+  size: 57, 58
+  orig: 58, 59
+  offset: 0, 1
+  index: -1
+cdupX20009
+  rotate: false
+  xy: 352, 4
+  size: 56, 56
+  orig: 58, 59
+  offset: 1, 3
+  index: -1
+cdupX20010
+  rotate: false
+  xy: 467, 5
+  size: 55, 55
+  orig: 58, 59
+  offset: 1, 2
+  index: -1
+cdupX20011
+  rotate: false
+  xy: 579, 8
+  size: 52, 52
+  orig: 58, 59
+  offset: 3, 4
+  index: -1
+cdupX20012
+  rotate: false
+  xy: 633, 12
+  size: 48, 48
+  orig: 58, 59
+  offset: 5, 6
+  index: -1
+cdupX20013
+  rotate: true
+  xy: 683, 16
+  size: 44, 43
+  orig: 58, 59
+  offset: 7, 8
+  index: -1
+ziup
+  rotate: true
+  xy: 728, 25
+  size: 35, 16
+  orig: 38, 19
+  offset: 0, 2
+  index: -1

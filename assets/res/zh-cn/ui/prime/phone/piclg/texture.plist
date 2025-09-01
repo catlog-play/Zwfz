@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/phone/piclg/b1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,150},{250,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{250,82}</string>
+			</dict>
+			<key>zh-cn/ui/prime/phone/piclg/b2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{253,150},{250,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{250,82}</string>
+			</dict>
+			<key>zh-cn/ui/prime/phone/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{389,147}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{389,147}</string>
+			</dict>
+			<key>zh-cn/ui/prime/phone/piclg/c1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{392,1},{250,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{250,82}</string>
+			</dict>
+			<key>zh-cn/ui/prime/phone/piclg/c2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{644,1},{250,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{250,82}</string>
+			</dict>
+			<key>zh-cn/ui/prime/phone/piclg/m1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{896,1},{250,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{250,82}</string>
+			</dict>
+			<key>zh-cn/ui/prime/phone/piclg/m2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{505,112},{250,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{250,82}</string>
+			</dict>
+			<key>zh-cn/ui/prime/phone/piclg/saewae.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{392,85},{383,25}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{383,25}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{979,252}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>979</integer>
+			<key>height</key>
+			<integer>252</integer>
+		</dict>
+	</dict>
+</plist>

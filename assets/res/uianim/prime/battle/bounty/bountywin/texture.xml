@@ -1,0 +1,10 @@
+<TextureAtlas name="uianim/prime/battle/bounty/bountywin" imagePath="texture.png">
+ <SubTexture name="hxzcvdfhsdh" x="670" y="344" width="270" height="255"/>
+ <SubTexture name="odxlcbxdsd" x="316" y="348" width="230" height="169"/>
+ <SubTexture name="jldfsd" x="182" y="519" width="235" height="123"/>
+ <SubTexture name="ubldzfwadfb" x="419" y="519" width="167" height="125"/>
+ <SubTexture name="jkundikfasd" x="0" y="394" width="180" height="183"/>
+ <SubTexture name="iixcjsdkgads" x="316" y="0" width="352" height="346"/>
+ <SubTexture name="uoixcvdjkbsdh" x="0" y="0" width="314" height="392"/>
+ <SubTexture name="jcvbftghfth" x="670" y="0" width="334" height="342"/>
+</TextureAtlas>

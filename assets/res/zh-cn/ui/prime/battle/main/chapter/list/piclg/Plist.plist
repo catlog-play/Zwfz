@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/fanwai.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{134,1},{82,129}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{82,129}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/fanwai-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,85},{82,129}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{82,129}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/fjq.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,503},{60,76}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{60,76}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/zhuxian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{132,132},{82,129}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{82,129}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/zhuxian-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,169},{82,129}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{82,129}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/huodong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,420},{81,104}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{81,104}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/huodong-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,253},{81,129}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{81,129}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/huodongshijian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,336},{105,82}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{105,82}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/teshu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{107,477},{81,104}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{81,104}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/teshu-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{132,263},{81,129}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{81,129}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/zhuanji-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{82,131}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{82,131}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/chapter/list/piclg/zhuanji.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{108,394},{81,106}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{81,106}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{217,564}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>217</integer>
+			<key>height</key>
+			<integer>564</integer>
+		</dict>
+	</dict>
+</plist>

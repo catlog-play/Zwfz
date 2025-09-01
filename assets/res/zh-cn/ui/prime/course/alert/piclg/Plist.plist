@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/course/alert/piclg/biaoti1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,120},{216,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{216,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/alert/piclg/biaoti2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{239,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{239,61}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/alert/piclg/biaoti3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,64},{212,54}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{212,54}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/alert/piclg/teshuguize.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,172},{128,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{128,44}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{241,217}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>241</integer>
+			<key>height</key>
+			<integer>217</integer>
+		</dict>
+	</dict>
+</plist>

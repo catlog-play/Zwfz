@@ -1,0 +1,74 @@
+<dragonBones name="toast" frameRate="24" version="2.3">
+ <armature name="toast_armature">
+  <bone name="bg">
+   <transform x="0" y="0" skX="0" skY="0" scX="2.03" scY="0.07"/>
+  </bone>
+  <bone name="content">
+   <transform x="0" y="0" skX="0" skY="0" scX="2.03" scY="0.07"/>
+  </bone>
+  <bone name="effect">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="bg" parent="bg" z="0">
+    <display name="items/sadjgnaskgarg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="251.15" pY="75.15"/>
+    </display>
+   </slot>
+   <slot name="content" parent="content" z="1">
+    <display name="items/sadjgnaskgarg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="251.15" pY="75.15"/>
+    </display>
+   </slot>
+   <slot name="effect" parent="effect" z="2">
+    <display name="items/sdgansrglaserh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="588.65" pY="17.55"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="begin" fadeInTime="0" duration="31" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="bg" scale="1" offset="0">
+    <frame duration="1" displayIndex="-1"/>
+    <frame z="0" tweenEasing="1" duration="5">
+     <transform x="0" y="0" skX="0" skY="0" scX="2.03" scY="0.07" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.93" scY="1.2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1.03" scY="0.9" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="20">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="content" scale="1" offset="0">
+    <frame duration="1" displayIndex="-1"/>
+    <frame z="1" tweenEasing="1" duration="5">
+     <transform x="0" y="0" skX="0" skY="0" scX="2.03" scY="0.07" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="1" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.93" scY="1.2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="1" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1.03" scY="0.9" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="20">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect" scale="1" offset="0">
+    <frame duration="1" displayIndex="-1"/>
+    <frame z="2" tweenEasing="1" duration="4">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="80" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.51" scY="2.03" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="25" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

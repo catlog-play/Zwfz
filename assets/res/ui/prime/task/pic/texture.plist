@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/task/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{623,135}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{623,135}</string>
+			</dict>
+			<key>ui/prime/task/pic/di2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{185,1},{165,70}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{165,70}</string>
+			</dict>
+			<key>ui/prime/task/pic/shu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{138,168},{65,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{65,63}</string>
+			</dict>
+			<key>ui/prime/task/pic/wanchengdi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,626},{395,182}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{395,182}</string>
+			</dict>
+			<key>ui/prime/task/pic/xiaodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{138,1},{83,27}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{83,27}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{256,1022}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>256</integer>
+			<key>height</key>
+			<integer>1022</integer>
+		</dict>
+	</dict>
+</plist>

@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/scratch/main/pic/01.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{446,692},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/3456.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{446,439},{251,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{251,34}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/345678.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,727},{303,466}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{303,466}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/56.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{446,1},{51,436}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{51,436}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{724,443}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{724,443}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/x.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{471,772},{30,30}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{30,30}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/x-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{471,734},{36,36}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{36,36}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{387,727},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{429,734},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/circle.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{306,727},{79,79}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{79,79}</string>
+			</dict>
+			<key>ui/prime/activity/scratch/main/pic/sacle.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{387,769},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{508,1194}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>508</integer>
+			<key>height</key>
+			<integer>1194</integer>
+		</dict>
+	</dict>
+</plist>

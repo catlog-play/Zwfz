@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>type</key>
+		<integer>4</integer>
+		<key>path</key>
+		<string>remote/remote_%i/anim</string>
+		<key>sources</key>
+		<array>
+			<dict>
+				<key>action</key>
+				<string>0</string>
+				<key>id</key>
+				<integer>1</integer>
+				<key>remark</key>
+				<string>Fly</string>
+				<key>loop</key>
+				<true />
+				<key>duration</key>
+				<integer>11</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>1</string>
+				<key>id</key>
+				<integer>2</integer>
+				<key>remark</key>
+				<string>Bomb</string>
+				<key>loop</key>
+				<false/>
+				<key>duration</key>
+				<integer>25</integer>
+			</dict>
+		</array>
+		<key>fusions</key>
+		<array />
+	</dict>
+</plist>

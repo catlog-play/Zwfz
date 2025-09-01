@@ -1,0 +1,4 @@
+<TextureAtlas name="dot" imagePath="texture.png">
+ <SubTexture name="items/jsdhujsdcvxjgasrg" x="0" y="43" width="22" height="25"/>
+ <SubTexture name="items/jxgcyvhnsdghdsgjixsg 副本 2" x="0" y="0" width="40" height="42"/>
+</TextureAtlas>

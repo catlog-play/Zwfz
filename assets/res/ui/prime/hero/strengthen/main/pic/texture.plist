@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/strengthen/main/pic/02.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{972,283},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/06.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{688,445},{37,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{37,37}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/jiantou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{935,1},{83,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{83,84}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/plus.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{935,86},{76,76}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{76,76}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/010.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{646,335},{108,108}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{108,108}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/03.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{972,325},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/09.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{646,445},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/EXP.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{935,230},{114,35}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{114,35}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/exp11.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{548,1},{51,332}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{51,332}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/exp12.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{882,1},{332,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{332,51}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/logo.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{935,164},{64,68}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{64,68}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/xuanzhoing.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{548,335},{168,96}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{168,96}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/shengjiechenggong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{545,497}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{545,497}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/wupinkuang-xiaodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1005,164},{44,18}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{44,18}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/star.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{727,445},{29,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{29,28}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/main/pic/plus2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{972,230},{51,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{51,51}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{1024,504}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1024</integer>
+			<key>height</key>
+			<integer>504</integer>
+		</dict>
+	</dict>
+</plist>

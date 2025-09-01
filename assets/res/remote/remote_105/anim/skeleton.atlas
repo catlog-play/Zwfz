@@ -1,0 +1,83 @@
+
+skeleton.png
+size: 584,584
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/pugong/feixing/0000
+  rotate: false
+  xy: 512, 131
+  size: 70, 227
+  orig: 81, 252
+  offset: 5, 20
+  index: -1
+images/pugong/feixing/0002
+  rotate: true
+  xy: 2, 7
+  size: 70, 229
+  orig: 81, 252
+  offset: 5, 19
+  index: -1
+images/pugong/feixing/0004
+  rotate: true
+  xy: 234, 47
+  size: 71, 217
+  orig: 81, 252
+  offset: 6, 32
+  index: -1
+images/pugong/feixing/0006
+  rotate: false
+  xy: 465, 360
+  size: 67, 222
+  orig: 81, 252
+  offset: 8, 25
+  index: -1
+images/pugong/feixing/0008
+  rotate: true
+  xy: 2, 79
+  size: 68, 230
+  orig: 81, 252
+  offset: 8, 18
+  index: -1
+images/pugong/feixing/0009
+  rotate: false
+  xy: 239, 120
+  size: 73, 235
+  orig: 81, 252
+  offset: 4, 14
+  index: -1
+images/pugong/shouji/ww0000
+  rotate: false
+  xy: 453, 7
+  size: 122, 122
+  orig: 243, 243
+  offset: 55, 62
+  index: -1
+images/pugong/shouji/ww0001
+  rotate: true
+  xy: 239, 357
+  size: 225, 224
+  orig: 243, 243
+  offset: 9, 10
+  index: -1
+images/pugong/shouji/ww0003
+  rotate: false
+  xy: 2, 349
+  size: 235, 233
+  orig: 243, 243
+  offset: 4, 6
+  index: -1
+images/pugong/shouji/ww0005
+  rotate: false
+  xy: 2, 149
+  size: 179, 198
+  orig: 243, 243
+  offset: 17, 28
+  index: -1
+images/pugong/shouji/ww0006
+  rotate: true
+  xy: 314, 178
+  size: 177, 196
+  orig: 243, 243
+  offset: 17, 29
+  index: -1

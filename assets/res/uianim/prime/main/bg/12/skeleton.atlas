@@ -1,0 +1,27 @@
+
+skeleton.png
+size: 96,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+picc/lizi0001
+  rotate: false
+  xy: 2, 2
+  size: 71, 72
+  orig: 71, 72
+  offset: 0, 0
+  index: -1
+picc/lizi0002
+  rotate: false
+  xy: 75, 56
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+picc/lizi0003
+  rotate: false
+  xy: 75, 47
+  size: 8, 7
+  orig: 8, 7
+  offset: 0, 0
+  index: -1

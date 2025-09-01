@@ -1,0 +1,67 @@
+<dragonBones name="腐蚀预言 七杀技能(导图)" frameRate="30" version="2.3">
+ <armature name="effect/effect_157/anim">
+  <bone name="图层 3">
+   <transform x="-24.95" y="9.45" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 2">
+   <transform x="-2.35" y="-13.3" skX="0" skY="0" scX="0.61" scY="0.61"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="dcvzva" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="174.05" pY="102.75"/>
+    </display>
+    <display name="dasv" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="186.3" pY="118.15"/>
+    </display>
+    <display name="dakvl" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="187.45" pY="125.1"/>
+    </display>
+    <display name="dvl" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="151.05" pY="118.8"/>
+    </display>
+    <display name="vl" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="126.35" pY="122.6"/>
+    </display>
+   </slot>
+   <slot name="图层 2" parent="图层 2" z="1">
+    <display name="xhcvnzsdlgesard" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="65.6" pY="73.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="11" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-24.95" y="9.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="2.3" y="17.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="12.55" y="34.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="27.7" y="34.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="51.45" y="42.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="-2.35" y="-13.3" skX="0" skY="0" scX="0.61" scY="0.61" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="1" duration="6">
+     <transform x="-2.35" y="-13.3" skX="0" skY="0" scX="1.84" scY="1.84" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="-2.35" y="-13.3" skX="0" skY="0" scX="2.21" scY="2.21" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

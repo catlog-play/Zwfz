@@ -1,0 +1,83 @@
+
+atk1.png
+size: 335,335
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk1bomb0001
+  rotate: false
+  xy: 2, 133
+  size: 170, 200
+  orig: 199, 245
+  offset: 17, 23
+  index: -1
+atk1bomb0002
+  rotate: false
+  xy: 2, 6
+  size: 97, 125
+  orig: 199, 245
+  offset: 47, 62
+  index: -1
+atk1bomb0003
+  rotate: false
+  xy: 174, 236
+  size: 97, 97
+  orig: 199, 245
+  offset: 47, 82
+  index: -1
+atk1bomb0004
+  rotate: false
+  xy: 174, 141
+  size: 88, 93
+  orig: 199, 245
+  offset: 47, 89
+  index: -1
+atk1bomb0005
+  rotate: false
+  xy: 101, 35
+  size: 79, 96
+  orig: 199, 245
+  offset: 57, 88
+  index: -1
+atk1fly0001
+  rotate: false
+  xy: 273, 272
+  size: 60, 61
+  orig: 94, 95
+  offset: 15, 19
+  index: -1
+atk1fly0002
+  rotate: true
+  xy: 182, 19
+  size: 57, 60
+  orig: 94, 95
+  offset: 18, 20
+  index: -1
+atk1fly0003
+  rotate: true
+  xy: 273, 213
+  size: 57, 59
+  orig: 94, 95
+  offset: 18, 20
+  index: -1
+atk1fly0004
+  rotate: false
+  xy: 244, 82
+  size: 56, 57
+  orig: 94, 95
+  offset: 19, 21
+  index: -1
+atk1fly0005
+  rotate: false
+  xy: 264, 152
+  size: 56, 59
+  orig: 94, 95
+  offset: 18, 20
+  index: -1
+atk1fly0006
+  rotate: false
+  xy: 182, 78
+  size: 60, 61
+  orig: 94, 95
+  offset: 15, 19
+  index: -1

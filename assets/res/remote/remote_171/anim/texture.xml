@@ -1,0 +1,28 @@
+<TextureAtlas name="腐蚀预言 七杀技能(导图)" imagePath="texture.png">
+ <SubTexture name="位图 37" x="0" y="610" width="233" height="80"/>
+ <SubTexture name="位图 50" x="0" y="492" width="285" height="116"/>
+ <SubTexture name="位图 51" x="727" y="443" width="285" height="146"/>
+ <SubTexture name="位图 52" x="727" y="247" width="292" height="194"/>
+ <SubTexture name="位图 53" x="287" y="600" width="307" height="144"/>
+ <SubTexture name="位图 54" x="645" y="591" width="339" height="153"/>
+ <SubTexture name="位图 55" x="304" y="445" width="339" height="153"/>
+ <SubTexture name="xhcvasdgadshsdar" x="689" y="746" width="132" height="86"/>
+ <SubTexture name="重复项目文件夹/xcjvasgasgra" x="554" y="833" width="99" height="73"/>
+ <SubTexture name="dsajkl" x="655" y="834" width="96" height="47"/>
+ <SubTexture name="hjk" x="359" y="834" width="108" height="58"/>
+ <SubTexture name="dwqyhjfkdqw" x="132" y="785" width="125" height="68"/>
+ <SubTexture name="hqwjdkqlwd" x="823" y="746" width="131" height="77"/>
+ <SubTexture name="ghdjkqwl;" x="554" y="746" width="133" height="85"/>
+ <SubTexture name="hqwjdklqwd" x="132" y="692" width="142" height="91"/>
+ <SubTexture name="dwqyhjfdkl;" x="276" y="746" width="138" height="86"/>
+ <SubTexture name="dyhjkl;" x="416" y="746" width="136" height="86"/>
+ <SubTexture name="dhfjkvlcfasd" x="823" y="825" width="103" height="77"/>
+ <SubTexture name="djvkldqdqds" x="259" y="834" width="98" height="74"/>
+ <SubTexture name="dhjkl;" x="928" y="825" width="88" height="64"/>
+ <SubTexture name="重复项目文件夹/xhcvnzsdlgesard" x="0" y="692" width="130" height="147"/>
+ <SubTexture name="dcvzva" x="377" y="238" width="348" height="205"/>
+ <SubTexture name="dasv" x="377" y="0" width="373" height="236"/>
+ <SubTexture name="dakvl" x="0" y="0" width="375" height="250"/>
+ <SubTexture name="dvl" x="0" y="252" width="302" height="238"/>
+ <SubTexture name="vl" x="752" y="0" width="253" height="245"/>
+</TextureAtlas>

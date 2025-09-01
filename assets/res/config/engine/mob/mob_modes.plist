@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FadeIn</key>
+	<string>battle.model.pub.mob.mode.FadeInMobMode</string>
+	<key>Fog</key>
+	<string>battle.model.pub.mob.mode.FogMobMode</string>
+	<key>BackShow</key>
+	<string>battle.model.pub.mob.mode.BackShowMode</string>
+	<key>Static</key>
+	<string>battle.model.pub.mob.mode.StaticMode</string>
+	<key>Impact</key>
+	<string>battle.model.pub.mob.mode.ImpactMode</string>
+	<key>Gravity</key>
+	<string>battle.model.pub.mob.mode.GravityMode</string>
+	<key>Transport</key>
+	<string>battle.model.pub.mob.mode.TransportMode</string>
+	<key>Showing</key>
+	<string>battle.model.pub.mob.mode.ShowingMode</string>
+  <key>Summon</key>
+  <string>battle.model.pub.mob.mode.SummonMode</string>
+</dict>
+</plist>

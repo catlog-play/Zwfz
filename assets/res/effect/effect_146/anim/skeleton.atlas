@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 1221,1221
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dazhao1
+  rotate: false
+  xy: 999, 154
+  size: 219, 219
+  orig: 267, 262
+  offset: 25, 19
+  index: -1
+dazhao10
+  rotate: false
+  xy: 739, 14
+  size: 234, 179
+  orig: 530, 368
+  offset: 167, 24
+  index: -1
+dazhao11
+  rotate: true
+  xy: 386, 580
+  size: 318, 184
+  orig: 530, 368
+  offset: 142, 28
+  index: -1
+dazhao12
+  rotate: true
+  xy: 261, 173
+  size: 405, 217
+  orig: 530, 368
+  offset: 78, 28
+  index: -1
+dazhao13
+  rotate: true
+  xy: 2, 155
+  size: 423, 257
+  orig: 530, 368
+  offset: 44, 28
+  index: -1
+dazhao14
+  rotate: false
+  xy: 418, 935
+  size: 401, 284
+  orig: 530, 368
+  offset: 65, 28
+  index: -1
+dazhao15
+  rotate: false
+  xy: 2, 914
+  size: 414, 305
+  orig: 530, 368
+  offset: 52, 26
+  index: -1
+dazhao16
+  rotate: false
+  xy: 2, 580
+  size: 382, 332
+  orig: 530, 368
+  offset: 88, 34
+  index: -1
+dazhao17
+  rotate: true
+  xy: 821, 900
+  size: 319, 321
+  orig: 530, 368
+  offset: 181, 45
+  index: -1
+dazhao18
+  rotate: true
+  xy: 975, 15
+  size: 137, 152
+  orig: 530, 368
+  offset: 280, 216
+  index: -1
+dazhao2
+  rotate: false
+  xy: 480, 3
+  size: 257, 257
+  orig: 303, 301
+  offset: 19, 20
+  index: -1
+dazhao3
+  rotate: false
+  xy: 757, 195
+  size: 240, 178
+  orig: 264, 194
+  offset: 14, 3
+  index: -1
+dazhao4
+  rotate: true
+  xy: 572, 660
+  size: 273, 203
+  orig: 294, 228
+  offset: 8, 7
+  index: -1
+dazhao5
+  rotate: true
+  xy: 480, 262
+  size: 316, 275
+  orig: 342, 297
+  offset: 15, 10
+  index: -1
+dazhao6
+  rotate: false
+  xy: 777, 646
+  size: 350, 252
+  orig: 369, 269
+  offset: 9, 8
+  index: -1
+dazhao7
+  rotate: false
+  xy: 757, 375
+  size: 312, 269
+  orig: 323, 286
+  offset: 5, 9
+  index: -1
+dazhao8
+  rotate: false
+  xy: 2, 19
+  size: 177, 134
+  orig: 530, 368
+  offset: 196, 21
+  index: -1
+dazhao9
+  rotate: false
+  xy: 261, 2
+  size: 217, 169
+  orig: 530, 368
+  offset: 179, 24
+  index: -1
+xiaozhao8
+  rotate: false
+  xy: 1071, 520
+  size: 124, 124
+  orig: 163, 175
+  offset: 20, 25
+  index: -1

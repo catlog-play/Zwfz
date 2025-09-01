@@ -1,0 +1,6 @@
+<TextureAtlas name="gift" imagePath="texture.png">
+ <SubTexture name="items/jxcgasrgasrg" x="0" y="0" width="120" height="118"/>
+ <SubTexture name="items/sudfjasdgzdrh" x="122" y="71" width="66" height="66"/>
+ <SubTexture name="items/uscvkxzgsadr" x="190" y="71" width="58" height="54"/>
+ <SubTexture name="items/hsudvhjsdhfgawe 副本 2" x="122" y="0" width="73" height="69"/>
+</TextureAtlas>

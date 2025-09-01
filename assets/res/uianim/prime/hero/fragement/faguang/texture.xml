@@ -1,0 +1,3 @@
+<TextureAtlas name="碎片转化动画" imagePath="texture.png">
+ <SubTexture name="xxdgbzdsf" x="0" y="0" width="100" height="100"/>
+</TextureAtlas>

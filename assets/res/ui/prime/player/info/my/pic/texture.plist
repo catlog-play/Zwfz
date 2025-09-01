@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/player/info/my/pic/jindutiao-di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{113,105},{329,27}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{329,27}</string>
+			</dict>
+			<key>ui/prime/player/info/my/pic/kuang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{162,110}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{162,110}</string>
+			</dict>
+			<key>ui/prime/player/info/my/pic/left_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{372,56},{47,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{47,49}</string>
+			</dict>
+			<key>ui/prime/player/info/my/pic/tiao2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,210},{331,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{331,29}</string>
+			</dict>
+			<key>ui/prime/player/info/my/pic/xian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,165},{369,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{369,43}</string>
+			</dict>
+			<key>ui/prime/player/info/my/pic/xiugai.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{334,210},{48,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{48,43}</string>
+			</dict>
+			<key>ui/prime/player/info/my/pic/xue.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{372,1},{94,53}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{94,53}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{467,254}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>467</integer>
+			<key>height</key>
+			<integer>254</integer>
+		</dict>
+	</dict>
+</plist>

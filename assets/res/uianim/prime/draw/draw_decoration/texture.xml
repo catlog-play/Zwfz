@@ -1,0 +1,19 @@
+<TextureAtlas name="cvjvx123" imagePath="texture.png">
+ <SubTexture name="5werf8er_1_0" x="256" y="0" width="141" height="119"/>
+ <SubTexture name="djsakl;f'vfxzvc" x="0" y="0" width="254" height="238"/>
+ <SubTexture name="5sdrg65aes3dra6_2_0" x="78" y="320" width="68" height="73"/>
+ <SubTexture name="5sdrg65aes3dra6_2_1" x="410" y="304" width="76" height="74"/>
+ <SubTexture name="5sdrg65aes3dra6_2_3" x="238" y="302" width="74" height="78"/>
+ <SubTexture name="5sdrg65aes3dra6_2_4" x="0" y="240" width="76" height="88"/>
+ <SubTexture name="5sdrg65aes3dra6_2_5" x="256" y="121" width="75" height="97"/>
+ <SubTexture name="5sdrg65aes3dra6_2_6" x="333" y="209" width="75" height="97"/>
+ <SubTexture name="5sdrg65aes3dra6_2_12" x="314" y="308" width="73" height="74"/>
+ <SubTexture name="5sdrg65aes3dra6_2_13" x="78" y="240" width="79" height="78"/>
+ <SubTexture name="5sdrg65aes3dra6_1_6" x="159" y="319" width="69" height="76"/>
+ <SubTexture name="5sdrg65aes3dra6_1_7" x="159" y="240" width="77" height="77"/>
+ <SubTexture name="5sdrg65aes3dra6_1_9" x="256" y="220" width="73" height="80"/>
+ <SubTexture name="5sdrg65aes3dra6_1_10" x="410" y="209" width="74" height="93"/>
+ <SubTexture name="5sdrg65aes3dra6_1_11" x="399" y="0" width="73" height="102"/>
+ <SubTexture name="5sdrg65aes3dra6_1_12" x="399" y="104" width="72" height="103"/>
+ <SubTexture name="yvasdvsa" x="333" y="121" width="38" height="68"/>
+</TextureAtlas>

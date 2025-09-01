@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/practice/ability/pic/56.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1045,1},{393,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{393,42}</string>
+			</dict>
+			<key>ui/prime/hero/practice/ability/pic/di2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1147,45},{148,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{148,29}</string>
+			</dict>
+			<key>ui/prime/hero/practice/ability/pic/mask.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1045,45},{100,100}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{100,100}</string>
+			</dict>
+			<key>ui/prime/hero/practice/ability/pic/34.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1366,45},{40,21}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,21}</string>
+			</dict>
+			<key>ui/prime/hero/practice/ability/pic/67543.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1440,1},{101,100}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{101,100}</string>
+			</dict>
+			<key>ui/prime/hero/practice/ability/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{1042,381}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{1042,381}</string>
+			</dict>
+			<key>ui/prime/hero/practice/ability/pic/tb.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1297,45},{58,67}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{58,67}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{1542,383}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1542</integer>
+			<key>height</key>
+			<integer>383</integer>
+		</dict>
+	</dict>
+</plist>

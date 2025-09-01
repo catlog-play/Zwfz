@@ -1,0 +1,34 @@
+
+attack1.png
+size: 274,274
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huoqiu0001
+  rotate: true
+  xy: 159, 142
+  size: 130, 113
+  orig: 173, 173
+  offset: 25, 27
+  index: -1
+huoqiu0002
+  rotate: true
+  xy: 150, 2
+  size: 138, 109
+  orig: 173, 173
+  offset: 17, 26
+  index: -1
+huoqiu0003
+  rotate: false
+  xy: 2, 153
+  size: 155, 119
+  orig: 173, 173
+  offset: 14, 24
+  index: -1
+huoqiu0004
+  rotate: false
+  xy: 2, 36
+  size: 146, 115
+  orig: 173, 173
+  offset: 9, 27
+  index: -1

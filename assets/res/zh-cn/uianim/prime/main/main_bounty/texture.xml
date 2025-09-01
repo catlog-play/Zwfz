@@ -1,0 +1,9 @@
+<TextureAtlas name="赏金目标龙骨" imagePath="texture.png">
+ <SubTexture name="5.png" x="0" y="0" width="212" height="196"/>
+ <SubTexture name="7.png" x="214" y="192" width="169" height="178"/>
+ <SubTexture name="rdtgyfglg" x="158" y="372" width="127" height="125"/>
+ <SubTexture name="ddshk" x="214" y="0" width="176" height="190"/>
+ <SubTexture name="rdfghkl]" x="0" y="323" width="156" height="150"/>
+ <SubTexture name="dfgh" x="0" y="198" width="192" height="123"/>
+ <SubTexture name="星星闪亮1" x="392" y="0" width="15" height="14"/>
+</TextureAtlas>

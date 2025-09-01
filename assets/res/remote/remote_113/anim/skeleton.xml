@@ -1,0 +1,44 @@
+<dragonBones name="remote_113_1" frameRate="30" version="2.3">
+ <armature name="remote/remote_113/anim">
+  <bone name="图层 5">
+   <transform x="-0.4" y="1.1" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 5" parent="图层 5" z="0">
+    <display name="xhcvsadgsdrh" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="22.9" pY="16.3"/>
+    </display>
+    <display name=".cxvsds" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="19.25" pY="27.5"/>
+    </display>
+    <display name=".cxvsds 副本" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="38.85" pY="32.9"/>
+    </display>
+    <display name=".cxvsds 副本 2" type="image">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="51.25" pY="35.9"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="6" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame z="0" duration="6">
+     <transform x="-0.4" y="1.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+  <animation name="1" fadeInTime="0" duration="6" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame z="0" displayIndex="1" duration="1">
+     <transform x="-7.15" y="2.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="1">
+     <transform x="-7.15" y="2.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-7.15" y="2.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>creators</key>
+	<array>
+		<dict>
+			<key>name</key>
+			<string>DictionaryPlist</string>
+			<key>path</key>
+			<string>lib.res.creator.DictionaryPlistCreator</string>
+			<key>type</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>ArrayPlist</string>
+			<key>path</key>
+			<string>lib.res.creator.ArrayPlistCreator</string>
+			<key>type</key>
+			<integer>4</integer>
+		</dict>
+	</array>
+	<key>loaders</key>
+	<array>
+	</array>
+</dict>
+</plist>

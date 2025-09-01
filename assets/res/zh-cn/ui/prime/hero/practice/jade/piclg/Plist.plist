@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/hero/practice/jade/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1393,1},{175,67}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{175,67}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/jade/piclg/ditu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{1390,640}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{1390,640}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/jade/piclg/lianshang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1890,1},{99,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{99,34}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/jade/piclg/xinxi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1991,1},{99,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{99,34}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/jade/piclg/bihu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1570,1},{158,52}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{158,52}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/jade/piclg/mingke.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1730,1},{158,52}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{158,52}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/jade/piclg/yixiangqian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1890,37},{48,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{48,48}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{2026,642}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>2026</integer>
+			<key>height</key>
+			<integer>642</integer>
+		</dict>
+	</dict>
+</plist>

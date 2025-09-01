@@ -1,0 +1,58 @@
+<dragonBones name="uianim/prime/draw/box/tick" frameRate="30" version="2.3">
+ <armature name="uianim/prime/draw/box/tick">
+  <bone name="图层 1">
+   <transform x="0" y="0" skX="0" skY="0" scX="4.59" scY="4.59"/>
+  </bone>
+  <bone name="图层 2">
+   <transform x="-3.5" y="-0.5" skX="-2.72" skY="-2.72" scX="0.81" scY="0.81"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="sdrtfuyhp[" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="46.5" pY="41"/>
+    </display>
+   </slot>
+   <slot name="图层 2" parent="图层 2" z="1" blendMode="add">
+    <display name="sdrtfuyhp[" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="46.5" pY="41"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="31" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="4.59" scY="4.59" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="2">
+     <transform x="-3.5" y="-0.5" skX="-2.72" skY="-2.72" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="0" y="0" skX="2.95" skY="2.95" scX="1.39" scY="1.39" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="23">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame duration="3" displayIndex="-1"/>
+    <frame z="1" duration="1">
+     <transform x="-3.5" y="-0.5" skX="-2.72" skY="-2.72" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="-1.55" y="-1.5" skX="1.89" skY="1.89" scX="1.29" scY="1.29" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="2" y="-3.5" skX="4.81" skY="4.81" scX="1.78" scY="1.78" pX="0" pY="0"/>
+    </frame>
+    <frame duration="25" displayIndex="-1"/>
+   </timeline>
+  </animation>
+  <animation name="1" fadeInTime="0" duration="1" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

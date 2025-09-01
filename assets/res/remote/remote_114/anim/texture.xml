@@ -1,0 +1,25 @@
+<TextureAtlas name="remote_114_1" imagePath="texture.png">
+ <SubTexture name="jkxfgkd;fhsd" x="749" y="615" width="152" height="77"/>
+ <SubTexture name="dxfgksdtjhsr" x="0" y="618" width="152" height="64"/>
+ <SubTexture name="cfjbksdfhds" x="0" y="531" width="152" height="85"/>
+ <SubTexture name="jxcjidkfsdfh" x="386" y="259" width="152" height="101"/>
+ <SubTexture name="jkxjgikdstu" x="749" y="527" width="152" height="86"/>
+ <SubTexture name="xcjgkaesga" x="297" y="572" width="152" height="77"/>
+ <SubTexture name="hxcvhuasdkfwsdfxgdsg" x="0" y="0" width="590" height="154"/>
+ <SubTexture name="2s5dgf_0_0" x="540" y="259" width="44" height="79"/>
+ <SubTexture name="2s5dgf_0_2" x="154" y="531" width="141" height="92"/>
+ <SubTexture name="2s5dgf_0_4" x="386" y="156" width="204" height="101"/>
+ <SubTexture name="2s5dgf_0_6" x="454" y="527" width="293" height="103"/>
+ <SubTexture name="2s5dgf_0_8" x="584" y="400" width="360" height="125"/>
+ <SubTexture name="2s5dgf_0_10" x="586" y="272" width="380" height="126"/>
+ <SubTexture name="2s5dgf_0_12" x="0" y="156" width="384" height="127"/>
+ <SubTexture name="3sd2fase5a_0_0" x="968" y="272" width="51" height="87"/>
+ <SubTexture name="3sd2fase5a_0_2" x="303" y="472" width="149" height="98"/>
+ <SubTexture name="3sd2fase5a_0_4" x="370" y="362" width="212" height="108"/>
+ <SubTexture name="3sd2fase5a_0_6" x="0" y="419" width="301" height="110"/>
+ <SubTexture name="3sd2fase5a_0_8" x="0" y="285" width="368" height="132"/>
+ <SubTexture name="3sd2fase5a_0_10" x="592" y="136" width="388" height="134"/>
+ <SubTexture name="3sd2fase5a_0_12" x="592" y="0" width="392" height="134"/>
+ <SubTexture name="jxcvasfgtfbn" x="982" y="136" width="40" height="38"/>
+ <SubTexture name="dvasdfasrg" x="968" y="361" width="46" height="44"/>
+</TextureAtlas>

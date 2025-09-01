@@ -1,0 +1,43 @@
+<dragonBones name="自动按钮动画(导图)" frameRate="30" version="2.3">
+ <armature name="uianim/battle/auto_btn">
+  <bone name="6g26asd3g.png">
+   <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="6ws6ef2w.png">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="6g26asd3g.png" parent="6g26asd3g.png" z="0" blendMode="add">
+    <display name="xcvjdfbdafh" type="image">
+     <transform x="-0.45" y="-1.5" skX="0" skY="0" scX="1" scY="1" pX="18.4" pY="18.2"/>
+    </display>
+   </slot>
+   <slot name="6ws6ef2w.png" parent="6ws6ef2w.png" z="1" blendMode="add">
+    <display name="jhdfgvjafbsdfh" type="image">
+     <transform x="0.45" y="-2.55" skX="0" skY="0" scX="1" scY="1" pX="28.95" pY="26.6"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="70" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="6g26asd3g.png" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" tweenRotate="2" duration="35">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" tweenRotate="2" duration="34">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="6ws6ef2w.png" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" tweenRotate="-2" duration="69">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

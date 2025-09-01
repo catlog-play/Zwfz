@@ -1,0 +1,36 @@
+<TextureAtlas name="怒气恢复动画" imagePath="texture.png">
+ <SubTexture name="wqdqqq" x="699" y="608" width="134" height="128"/>
+ <SubTexture name="j1q21" x="0" y="612" width="134" height="128"/>
+ <SubTexture name="eqwjke" x="462" y="613" width="134" height="128"/>
+ <SubTexture name="dejkelq" x="835" y="608" width="134" height="128"/>
+ <SubTexture name="ewjkeq" x="190" y="515" width="134" height="128"/>
+ <SubTexture name="qk" x="326" y="515" width="134" height="128"/>
+ <SubTexture name="qwedqwd" x="272" y="645" width="134" height="128"/>
+ <SubTexture name="dsahjdk" x="136" y="645" width="134" height="128"/>
+ <SubTexture name="dsadsad" x="246" y="775" width="142" height="80"/>
+ <SubTexture name="dsakdlasdwdwqd" x="390" y="831" width="142" height="80"/>
+ <SubTexture name="dquwqeq" x="102" y="857" width="142" height="80"/>
+ <SubTexture name="edqweq" x="828" y="848" width="142" height="80"/>
+ <SubTexture name="daqqwq" x="102" y="775" width="142" height="80"/>
+ <SubTexture name="dsadasda" x="246" y="857" width="100" height="116"/>
+ <SubTexture name="dsakdlasd" x="726" y="856" width="100" height="116"/>
+ <SubTexture name="fqwjkf" x="0" y="742" width="100" height="116"/>
+ <SubTexture name="daskdlasd" x="534" y="865" width="100" height="116"/>
+ <SubTexture name="dauskdqw" x="726" y="738" width="100" height="116"/>
+ <SubTexture name="djsakdlsa" x="0" y="860" width="100" height="116"/>
+ <SubTexture name="dsadsadasddqwd" x="840" y="161" width="170" height="130"/>
+ <SubTexture name="vvv" x="0" y="490" width="188" height="120"/>
+ <SubTexture name="dsavvv" x="796" y="476" width="188" height="130"/>
+ <SubTexture name="dkasldasd" x="408" y="743" width="150" height="86"/>
+ <SubTexture name="dsakdasdasd" x="545" y="495" width="152" height="116"/>
+ <SubTexture name="djsafdvv" x="828" y="738" width="142" height="108"/>
+ <SubTexture name="daskdl" x="598" y="738" width="126" height="125"/>
+ <SubTexture name="dask" x="840" y="0" width="153" height="159"/>
+ <SubTexture name="dfsaj" x="796" y="293" width="191" height="181"/>
+ <SubTexture name="djask" x="0" y="270" width="227" height="218"/>
+ <SubTexture name="dasjkqwdq" x="545" y="260" width="249" height="233"/>
+ <SubTexture name="qdjq]" x="275" y="254" width="268" height="259"/>
+ <SubTexture name="dqj" x="275" y="0" width="284" height="252"/>
+ <SubTexture name="jge" x="0" y="0" width="273" height="268"/>
+ <SubTexture name="daj" x="561" y="0" width="277" height="258"/>
+</TextureAtlas>

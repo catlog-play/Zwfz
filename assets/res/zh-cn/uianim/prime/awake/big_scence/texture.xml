@@ -1,0 +1,7 @@
+<TextureAtlas name="通用过场动画(导图)" imagePath="texture.png">
+ <SubTexture name="cxkbdthtdfjdj" x="1822" y="0" width="114" height="64"/>
+ <SubTexture name="cuvbkshrtjh" x="1139" y="328" width="569" height="320"/>
+ <SubTexture name="jvsadgadsrh" x="0" y="0" width="1137" height="331"/>
+ <SubTexture name="xhcvsdfgsdh" x="1139" y="0" width="583" height="326"/>
+ <SubTexture name="sdgaksdg,asd" x="1724" y="0" width="96" height="96"/>
+</TextureAtlas>

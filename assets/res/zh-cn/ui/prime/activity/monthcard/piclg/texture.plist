@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/content_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{234,77}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{234,77}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/content_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,237},{229,75}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{229,75}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/content_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{78,237},{222,77}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{222,77}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/dashao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{80,1},{173,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{173,48}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/di5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,468},{268,33}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{268,33}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/lingqu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{80,176},{173,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{173,48}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/m.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{187,387},{31,20}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{31,20}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/mai.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{130,1},{173,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{173,48}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/nandu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{157,387},{63,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{63,28}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/title_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{180,1},{159,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{159,45}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/title_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{227,1},{159,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{159,45}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/monthcard/piclg/title_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{157,226},{159,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{159,45}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{273,502}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>273</integer>
+			<key>height</key>
+			<integer>502</integer>
+		</dict>
+	</dict>
+</plist>

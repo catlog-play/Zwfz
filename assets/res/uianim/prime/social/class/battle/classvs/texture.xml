@@ -1,0 +1,16 @@
+<TextureAtlas name="aaa1" imagePath="texture.png">
+ <SubTexture name="位图 17" x="1732" y="0" width="265" height="298"/>
+ <SubTexture name="位图 18" x="956" y="0" width="418" height="473"/>
+ <SubTexture name="位图 19" x="510" y="0" width="444" height="555"/>
+ <SubTexture name="位图 20" x="0" y="0" width="508" height="508"/>
+ <SubTexture name="位图 21" x="1376" y="0" width="354" height="484"/>
+ <SubTexture name="位图 22" x="956" y="475" width="335" height="298"/>
+ <SubTexture name="afdg" x="1732" y="300" width="230" height="210"/>
+ <SubTexture name="srytudyivub" x="1620" y="512" width="132" height="48"/>
+ <SubTexture name="dguhgh" x="1435" y="486" width="183" height="73"/>
+ <SubTexture name="rdtyfug" x="1293" y="486" width="140" height="188"/>
+ <SubTexture name="adztxfgchvb" x="499" y="557" width="451" height="132"/>
+ <SubTexture name="fxhgchvbn" x="1435" y="562" width="483" height="152"/>
+ <SubTexture name="srdytyfugh" x="0" y="510" width="497" height="160"/>
+ <SubTexture name="rxytucivb" x="0" y="672" width="497" height="130"/>
+</TextureAtlas>

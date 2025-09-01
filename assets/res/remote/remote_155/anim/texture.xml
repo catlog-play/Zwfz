@@ -1,0 +1,5 @@
+<TextureAtlas name="冰雪之舞" imagePath="texture.png">
+ <SubTexture name="aesrdtfg" x="0" y="0" width="963" height="678"/>
+ <SubTexture name="asdfgh" x="0" y="679" width="65" height="71"/>
+ <SubTexture name="wretrty" x="964" y="0" width="7" height="7"/>
+</TextureAtlas>

@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/biaoti1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{44,384},{133,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{133,28}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/max.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,384},{153,41}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{153,41}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/shenqi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{141,144}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{141,144}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/suo.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,293},{89,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{89,89}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/suo2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,147},{141,144}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{141,144}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/tishidi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,539},{64,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{64,64}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/xiaobiaoshi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{44,519},{14,14}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{14,14}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/youxiaodi21.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,605},{40,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{40,34}</string>
+			</dict>
+			<key>ui/prime/hero/practice/jade/info/piclg/youxiaodi3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,647},{36,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{36,34}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{143,684}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>143</integer>
+			<key>height</key>
+			<integer>684</integer>
+		</dict>
+	</dict>
+</plist>

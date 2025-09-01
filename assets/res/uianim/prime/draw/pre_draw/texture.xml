@@ -1,0 +1,132 @@
+<TextureAtlas name="pre_draw(1318版本)" imagePath="texture.png">
+ <SubTexture name="items/5d1g5e_19_0" x="2014" y="472" width="17" height="51"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_19_0" x="2014" y="525" width="17" height="51"/>
+ <SubTexture name="items/5d1g5e_18_0" x="1780" y="745" width="36" height="15"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_18_0" x="1780" y="762" width="36" height="15"/>
+ <SubTexture name="items/5d1g5e_17_0" x="1830" y="568" width="22" height="37"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_17_0" x="1830" y="529" width="22" height="37"/>
+ <SubTexture name="items/5d1g5e_16_0" x="1956" y="724" width="25" height="27"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_16_0" x="1780" y="716" width="25" height="27"/>
+ <SubTexture name="items/5d1g5e_15_0" x="1854" y="426" width="102" height="157"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_15_0" x="1680" y="529" width="102" height="157"/>
+ <SubTexture name="items/5d1g5e_14_0" x="1955" y="778" width="17" height="23"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_14_0" x="1818" y="777" width="17" height="23"/>
+ <SubTexture name="items/5d1g5e_13_0" x="1828" y="679" width="20" height="29"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_13_0" x="1818" y="746" width="20" height="29"/>
+ <SubTexture name="items/5d1g5e_12_0" x="940" y="1662" width="71" height="47"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_12_0" x="1807" y="1641" width="71" height="47"/>
+ <SubTexture name="items/5d1g5e_11_0" x="1828" y="643" width="17" height="34"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_11_0" x="1830" y="607" width="17" height="34"/>
+ <SubTexture name="items/5d1g5e_10_0" x="321" y="1497" width="93" height="59"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_10_0" x="1818" y="1516" width="93" height="59"/>
+ <SubTexture name="items/5d1g5e_9_0" x="1819" y="710" width="25" height="34"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_9_0" x="1956" y="688" width="25" height="34"/>
+ <SubTexture name="items/5d1g5e_8_0" x="1822" y="1350" width="93" height="81"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_8_0" x="1818" y="1433" width="93" height="81"/>
+ <SubTexture name="items/5d1g5e_7_0" x="2016" y="298" width="24" height="85"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_7_0" x="2016" y="385" width="24" height="85"/>
+ <SubTexture name="items/5d1g5e_6_0" x="1917" y="1398" width="110" height="72"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_6_0" x="1922" y="1324" width="110" height="72"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_5_0 副本" x="321" y="1615" width="66" height="55"/>
+ <SubTexture name="items/dsajkdlasdasd" x="732" y="903" width="320" height="320"/>
+ <SubTexture name="items/dasjdksaldsad" x="1784" y="680" width="33" height="34"/>
+ <SubTexture name="items/dadacaas" x="1803" y="1817" width="203" height="142"/>
+ <SubTexture name="items/dsacxda" x="1594" y="1675" width="207" height="144"/>
+ <SubTexture name="items/dajcvxa" x="1619" y="1084" width="204" height="142"/>
+ <SubTexture name="items/dhjckzaa" x="1594" y="1529" width="211" height="144"/>
+ <SubTexture name="items/dahjckzxa" x="386" y="1763" width="208" height="138"/>
+ <SubTexture name="items/djvklsa" x="1600" y="1377" width="216" height="150"/>
+ <SubTexture name="items/dahjcvzaa" x="1054" y="1146" width="218" height="150"/>
+ <SubTexture name="items/dsahjcsa" x="1053" y="1298" width="220" height="147"/>
+ <SubTexture name="items/dahjcfada" x="713" y="1748" width="224" height="147"/>
+ <SubTexture name="items/dhvjsa" x="1038" y="1595" width="225" height="155"/>
+ <SubTexture name="items/dnvca" x="1053" y="1447" width="218" height="146"/>
+ <SubTexture name="items/dhjvkcvxz" x="1054" y="998" width="222" height="146"/>
+ <SubTexture name="items/dahjczada" x="1600" y="1228" width="220" height="147"/>
+ <SubTexture name="items/dhasjkdlsadas" x="1278" y="1130" width="320" height="320"/>
+ <SubTexture name="items/vcadadzxcz" x="1913" y="1513" width="122" height="41"/>
+ <SubTexture name="items/vadacxzcz" x="1416" y="1898" width="144" height="54"/>
+ <SubTexture name="items/dshajkdl;'" x="1864" y="0" width="100" height="240"/>
+ <SubTexture name="items/dsajkdasdasd" x="1966" y="0" width="64" height="160"/>
+ <SubTexture name="items/dyshajkdasdasd" x="1290" y="0" width="572" height="423"/>
+ <SubTexture name="items/vcjsakdfasdasdas" x="288" y="1956" width="396" height="51"/>
+ <SubTexture name="items/5d1g5e_4_0" x="1265" y="1701" width="264" height="174"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_4_0" x="0" y="1724" width="264" height="174"/>
+ <SubTexture name="items/5d1g5e_3_0" x="1913" y="1556" width="79" height="55"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_3_0" x="321" y="1558" width="79" height="55"/>
+ <SubTexture name="items/5d1g5e_2_0" x="321" y="1672" width="73" height="44"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_2_0" x="1803" y="1690" width="73" height="44"/>
+ <SubTexture name="items/5d1g5e_1_0" x="1934" y="1225" width="98" height="97"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_1_0" x="1822" y="1251" width="98" height="97"/>
+ <SubTexture name="items/5d1g5e_0_0" x="1784" y="637" width="42" height="41"/>
+ <SubTexture name="items/重复项目文件夹/5d1g5e_0_0" x="2000" y="678" width="42" height="41"/>
+ <SubTexture name="items/dhvjksadsad" x="596" y="1763" width="68" height="29"/>
+ <SubTexture name="items/djvsadas" x="1913" y="1472" width="129" height="39"/>
+ <SubTexture name="items/cvhasjkl;sadasd" x="1562" y="1898" width="156" height="40"/>
+ <SubTexture name="items/dfhfjkasdlasdas" x="596" y="1897" width="184" height="57"/>
+ <SubTexture name="items/dhjcfkasdasd" x="1241" y="1877" width="173" height="82"/>
+ <SubTexture name="items/dghvjkaslddzcz" x="782" y="1897" width="142" height="80"/>
+ <SubTexture name="items/vsahjczcda" x="1826" y="961" width="137" height="93"/>
+ <SubTexture name="items/dchnvjkdcassdad" x="1878" y="1718" width="140" height="97"/>
+ <SubTexture name="items/dhjkcflas" x="940" y="1588" width="96" height="28"/>
+ <SubTexture name="items/dvczxcaasa" x="0" y="1900" width="150" height="46"/>
+ <SubTexture name="items/djcfsadas" x="939" y="1880" width="181" height="72"/>
+ <SubTexture name="items/dajcasa" x="1842" y="847" width="122" height="112"/>
+ <SubTexture name="items/dhvjksadsdsa" x="1947" y="1117" width="94" height="106"/>
+ <SubTexture name="items/dsajdasdasd" x="1619" y="815" width="58" height="49"/>
+ <SubTexture name="items/fghvnjaskdasd" x="940" y="1530" width="90" height="56"/>
+ <SubTexture name="items/dgvhjasdk" x="1680" y="806" width="98" height="108"/>
+ <SubTexture name="items/vgbjda" x="1854" y="585" width="100" height="148"/>
+ <SubTexture name="items/dfhvjkas" x="1864" y="242" width="100" height="182"/>
+ <SubTexture name="items/dhvjsad" x="1974" y="793" width="70" height="106"/>
+ <SubTexture name="items/vgasdhjdfaqw" x="2000" y="578" width="40" height="98"/>
+ <SubTexture name="items/fvghjaskl" x="1784" y="529" width="44" height="106"/>
+ <SubTexture name="items/vghsajkdl" x="1958" y="578" width="40" height="108"/>
+ <SubTexture name="items/dvhjkdla" x="1966" y="298" width="48" height="148"/>
+ <SubTexture name="items/fgvhasjkld" x="1958" y="448" width="54" height="128"/>
+ <SubTexture name="items/hvjaksldas" x="1966" y="162" width="72" height="134"/>
+ <SubTexture name="items/dgvhjaksldsadasd" x="337" y="1182" width="82" height="92"/>
+ <SubTexture name="items/vbnasmdsadas" x="1680" y="688" width="98" height="116"/>
+ <SubTexture name="items/vghajskldsad" x="940" y="1618" width="78" height="42"/>
+ <SubTexture name="items/DASDASDAS" x="1531" y="1821" width="189" height="75"/>
+ <SubTexture name="items/duafvzxcvasd" x="152" y="1900" width="134" height="58"/>
+ <SubTexture name="items/djsakl;f'vfxzvc" x="421" y="1230" width="269" height="282"/>
+ <SubTexture name="items/djkl;cv'sa" x="1290" y="425" width="388" height="388"/>
+ <SubTexture name="items/dhjvka" x="1619" y="916" width="205" height="166"/>
+ <SubTexture name="items/位图 105" x="479" y="761" width="251" height="204"/>
+ <SubTexture name="items/位图 106" x="416" y="1514" width="295" height="247"/>
+ <SubTexture name="items/位图 108" x="0" y="1488" width="319" height="234"/>
+ <SubTexture name="items/dfhasjk" x="1273" y="1452" width="319" height="247"/>
+ <SubTexture name="items/位图 111" x="726" y="1225" width="325" height="303"/>
+ <SubTexture name="items/dgashjfkasld" x="0" y="1182" width="335" height="304"/>
+ <SubTexture name="items/dsaghjdka" x="422" y="967" width="302" height="261"/>
+ <SubTexture name="items/dhjfksafzx" x="713" y="1530" width="225" height="216"/>
+ <SubTexture name="items/dcvxzcas" x="0" y="946" width="420" height="234"/>
+ <SubTexture name="items/dsahjdasdasd" x="1807" y="1577" width="72" height="62"/>
+ <SubTexture name="items/dsahjvkasdsad" x="1983" y="721" width="62" height="70"/>
+ <SubTexture name="items/djadasdas" x="1780" y="802" width="60" height="70"/>
+ <SubTexture name="items/dsaghdasda" x="734" y="556" width="330" height="346"/>
+ <SubTexture name="items/fjsaklfa;dasd" x="1065" y="556" width="212" height="232"/>
+ <SubTexture name="hcxdfghfghrt" x="0" y="0" width="732" height="759"/>
+ <SubTexture name="hcxdfghfghrt 副本" x="734" y="0" width="554" height="554"/>
+ <SubTexture name="hxfbczxfhfgh" x="1065" y="790" width="212" height="206"/>
+ <SubTexture name="ujxcbsdtfh" x="0" y="761" width="477" height="183"/>
+ <SubTexture name="dfcbdzsgd" x="1005" y="1752" width="234" height="126"/>
+ <SubTexture name="items/choukai_0015_图层-16.png" x="1803" y="1736" width="63" height="48"/>
+ <SubTexture name="items/位图 6" x="1966" y="901" width="80" height="70"/>
+ <SubTexture name="items/位图 5" x="1965" y="1045" width="80" height="70"/>
+ <SubTexture name="items/位图 4" x="337" y="1276" width="82" height="70"/>
+ <SubTexture name="items/位图 3" x="1965" y="973" width="80" height="70"/>
+ <SubTexture name="items/位图 2" x="337" y="1348" width="80" height="70"/>
+ <SubTexture name="__dbTextures/items/5d1g5e_5_0/图层 1_71" x="940" y="1711" width="63" height="48"/>
+ <SubTexture name="items/sprite 45" x="1825" y="1160" width="107" height="89"/>
+ <SubTexture name="items/sprite 48" x="1846" y="735" width="107" height="110"/>
+ <SubTexture name="items/sprite 50" x="1826" y="1056" width="119" height="102"/>
+ <SubTexture name="items/sprite 52" x="1881" y="1613" width="150" height="103"/>
+ <SubTexture name="items/sprite 54" x="1680" y="425" width="172" height="102"/>
+ <SubTexture name="items/星星闪亮1" x="1955" y="753" width="23" height="23"/>
+ <SubTexture name="__dbTextures/items/重复项目文件夹/5d1g5e_5_0/图层 1_0" x="321" y="1718" width="63" height="48"/>
+ <SubTexture name="__dbTextures/items/重复项目文件夹/5d1g5e_5_0/图层 1_71" x="939" y="1761" width="63" height="48"/>
+ <SubTexture name="位图 5" x="1279" y="815" width="338" height="313"/>
+ <SubTexture name="hxcbsdtjfyjj" x="337" y="1420" width="75" height="75"/>
+</TextureAtlas>

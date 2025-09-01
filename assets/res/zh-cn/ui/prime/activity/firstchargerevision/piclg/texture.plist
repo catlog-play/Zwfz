@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/desc_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,110},{656,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{656,45}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/desc_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,157},{546,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{546,45}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/desc_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{656,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{656,48}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/task1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{747,1},{85,108}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{85,108}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/task2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{834,1},{86,106}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{86,106}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/task3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{659,1},{86,107}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{86,107}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/tip_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,51},{499,57}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{499,57}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/firstchargerevision/piclg/tip_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,204},{574,26}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{574,26}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{921,231}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>921</integer>
+			<key>height</key>
+			<integer>231</integer>
+		</dict>
+	</dict>
+</plist>

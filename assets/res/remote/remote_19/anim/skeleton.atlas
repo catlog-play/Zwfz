@@ -1,0 +1,118 @@
+
+skeleton.png
+size: 427,427
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atack1 tx/feixing_xl_00
+  rotate: true
+  xy: 61, 2
+  size: 173, 52
+  orig: 225, 125
+  offset: 11, 53
+  index: -1
+atack1 tx/feixing_xl_01
+  rotate: true
+  xy: 72, 177
+  size: 172, 54
+  orig: 225, 125
+  offset: 17, 52
+  index: -1
+atack1 tx/feixing_xl_02
+  rotate: true
+  xy: 2, 6
+  size: 172, 57
+  orig: 225, 125
+  offset: 22, 52
+  index: -1
+atack1 tx/feixing_xl_03
+  rotate: false
+  xy: 172, 361
+  size: 171, 64
+  orig: 225, 125
+  offset: 27, 46
+  index: -1
+atack1 tx/feixing_xl_04
+  rotate: true
+  xy: 2, 180
+  size: 169, 68
+  orig: 225, 125
+  offset: 32, 41
+  index: -1
+atack1 tx/feixing_xl_05
+  rotate: false
+  xy: 2, 351
+  size: 168, 74
+  orig: 225, 125
+  offset: 37, 37
+  index: -1
+atack1 tx/shouji_xl_00
+  rotate: false
+  xy: 345, 377
+  size: 45, 48
+  orig: 125, 115
+  offset: 40, 34
+  index: -1
+atack1 tx/shouji_xl_01
+  rotate: true
+  xy: 224, 236
+  size: 123, 112
+  orig: 125, 115
+  offset: 0, 2
+  index: -1
+atack1 tx/shouji_xl_03
+  rotate: true
+  xy: 128, 224
+  size: 125, 94
+  orig: 125, 115
+  offset: 0, 12
+  index: -1
+atack1 tx/shouji_xl_05
+  rotate: false
+  xy: 128, 125
+  size: 125, 97
+  orig: 125, 115
+  offset: 0, 10
+  index: -1
+atack1 tx/shouji_xl_07
+  rotate: false
+  xy: 115, 30
+  size: 117, 93
+  orig: 125, 115
+  offset: 8, 13
+  index: -1
+atack1 tx/shouji_xl_08
+  rotate: true
+  xy: 338, 243
+  size: 116, 87
+  orig: 125, 115
+  offset: 9, 14
+  index: -1
+atack1 tx/shouji_xl_09
+  rotate: true
+  xy: 340, 145
+  size: 96, 84
+  orig: 125, 115
+  offset: 11, 16
+  index: -1
+atack1 tx/shouji_xl_10
+  rotate: true
+  xy: 255, 135
+  size: 99, 83
+  orig: 125, 115
+  offset: 21, 17
+  index: -1
+atack1 tx/shouji_xl_11
+  rotate: true
+  xy: 234, 44
+  size: 79, 69
+  orig: 125, 115
+  offset: 25, 30
+  index: -1
+atack1 tx/zhayao
+  rotate: false
+  xy: 115, 16
+  size: 45, 12
+  orig: 45, 12
+  offset: 0, 0
+  index: -1

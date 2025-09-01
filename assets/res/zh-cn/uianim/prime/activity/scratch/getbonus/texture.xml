@@ -1,0 +1,17 @@
+<TextureAtlas name="getbonus" imagePath="texture.png">
+ <SubTexture name="lq.png" x="0" y="0" width="118" height="171"/>
+ <SubTexture name="dfghjk" x="489" y="13" width="6" height="11"/>
+ <SubTexture name="fghjkl;'-" x="479" y="0" width="8" height="13"/>
+ <SubTexture name="fghjkl" x="489" y="0" width="9" height="11"/>
+ <SubTexture name="dfghjkl" x="500" y="0" width="6" height="11"/>
+ <SubTexture name="dfg" x="120" y="0" width="110" height="110"/>
+ <SubTexture name="fghj" x="351" y="126" width="117" height="38"/>
+ <SubTexture name="fghjklsfs" x="120" y="127" width="117" height="38"/>
+ <SubTexture name="dfghjkl;fsfsa" x="239" y="166" width="117" height="38"/>
+ <SubTexture name="dfghjkl;fsfas" x="232" y="85" width="117" height="40"/>
+ <SubTexture name="dfghjklad" x="351" y="86" width="118" height="38"/>
+ <SubTexture name="fghjkl;" x="353" y="44" width="118" height="40"/>
+ <SubTexture name="dfghjfsaf" x="232" y="0" width="122" height="41"/>
+ <SubTexture name="rwqeyur" x="356" y="0" width="121" height="42"/>
+ <SubTexture name="dfghjkl;fsfaf" x="232" y="43" width="119" height="40"/>
+</TextureAtlas>

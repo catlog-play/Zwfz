@@ -1,0 +1,533 @@
+<dragonBones name="艾飒技能导图" frameRate="30" version="2.3">
+ <armature name="effect/effect_128/anim">
+  <bone name="图层 4">
+   <transform x="-0.25" y="2.5" skX="0" skY="0" scX="1" scY="0.35"/>
+  </bone>
+  <bone name="vzxvzxvz">
+   <transform x="-77.45" y="-62.05" skX="0" skY="0" scX="-0.77" scY="0.77"/>
+  </bone>
+  <bone name="vzxvzxvz_0">
+   <transform x="78.4" y="-62.05" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="图层 13">
+   <transform x="3.05" y="37.05" skX="0" skY="0" scX="1.65" scY="1.65"/>
+  </bone>
+  <bone name="cxzcvzx">
+   <transform x="-5.4" y="-48.55" skX="0" skY="0" scX="0.95" scY="0.95"/>
+  </bone>
+  <bone name="图层 5">
+   <transform x="-34.35" y="-115.95" skX="-34.12" skY="-34.12" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 15">
+   <transform x="0.75" y="-77.45" skX="-2.24" skY="-2.24" scX="0.79" scY="0.72"/>
+  </bone>
+  <bone name="图层 6">
+   <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 4" parent="图层 4" z="0">
+    <display name="重复项目文件夹/djczxvcvcz" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="vzxvzxvz" parent="vzxvzxvz" z="1">
+    <display name="vzxvzxvz" type="image">
+     <transform x="0.6" y="1.45" skX="0" skY="0" scX="1" scY="1" pX="44.95" pY="73"/>
+    </display>
+   </slot>
+   <slot name="vzxvzxvz_0" parent="vzxvzxvz_0" z="2">
+    <display name="vzxvzxvz" type="image">
+     <transform x="1.5" y="0.9" skX="0" skY="0" scX="1" scY="1" pX="44.95" pY="73"/>
+    </display>
+   </slot>
+   <slot name="图层 13" parent="图层 13" z="3">
+    <display name="vcu cl" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="cxzcvzx" parent="cxzcvzx" z="4">
+    <display name="cxzcvzx" type="image">
+     <transform x="0" y="0.1" skX="0" skY="0" scX="1" scY="1" pX="60.1" pY="77.8"/>
+    </display>
+   </slot>
+   <slot name="图层 5" parent="图层 5" z="5">
+    <display name="重复项目文件夹/xzj" type="armature">
+     <transform x="-892.55" y="-203.9" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 15" parent="图层 15" z="6">
+    <display name="cxjzcz" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="164.9" pY="151.55"/>
+    </display>
+   </slot>
+   <slot name="图层 6" parent="图层 6" z="7" blendMode="add">
+    <display name="元件 12" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 13" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 14" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 15" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 16" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 17" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 19" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 25" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 26" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 27" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 28" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 29" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 30" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 31" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 32" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 34" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 35" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+    <display name="元件 36" type="image">
+     <transform x="-106.35" y="-96.35" skX="0" skY="0" scX="1" scY="1" pX="3" pY="3"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="40" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame z="0" duration="40">
+     <transform x="-0.25" y="2.5" skX="0" skY="0" scX="1" scY="0.35" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="vzxvzxvz" scale="1" offset="0">
+    <frame z="1" duration="4">
+     <transform x="-77.45" y="-62.05" skX="0" skY="0" scX="-0.77" scY="0.77" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0.1" duration="15">
+     <transform x="-77.45" y="-62.05" skX="0" skY="0" scX="-0.77" scY="0.77" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="3">
+     <transform x="-70.2" y="-56.6" skX="0" skY="0" scX="-0.71" scY="0.77" pX="-0.1" pY="0.05"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="17">
+     <transform x="-70.2" y="-56.6" skX="0" skY="0" scX="-0.71" scY="0.77" pX="-0.1" pY="0.05"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="-77.45" y="-62.05" skX="0" skY="0" scX="-0.77" scY="0.77" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="vzxvzxvz_0" scale="1" offset="0">
+    <frame z="2" duration="4">
+     <transform x="78.4" y="-62.05" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0.1" duration="15">
+     <transform x="78.4" y="-62.05" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="3">
+     <transform x="59" y="-69.2" skX="0" skY="0" scX="0.82" scY="0.76" pX="0" pY="-0.05"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="17">
+     <transform x="59" y="-69.2" skX="0" skY="0" scX="0.82" scY="0.76" pX="0" pY="-0.05"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="78.4" y="-62.05" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 13" scale="1" offset="0">
+    <frame z="3" duration="39">
+     <transform x="3.05" y="37.05" skX="0" skY="0" scX="1.65" scY="1.65" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="1">
+     <transform x="3.05" y="37.05" skX="0" skY="0" scX="1.65" scY="1.65" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="cxzcvzx" scale="1" offset="0">
+    <frame z="4" duration="4">
+     <transform x="-5.4" y="-48.55" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="58" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="4" tweenEasing="0.1" duration="15">
+     <transform x="-5.4" y="-48.55" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="58" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="4" duration="3">
+     <transform x="4.8" y="-47.25" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="-0.1"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="58" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="17">
+     <transform x="4.8" y="-47.25" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="-0.1"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="58" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="4" duration="1">
+     <transform x="-5.4" y="-48.55" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="58" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame z="5" duration="40">
+     <transform x="-34.35" y="-115.95" skX="-34.12" skY="-34.12" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 15" scale="1" offset="0">
+    <frame z="6" tweenEasing="0" duration="14">
+     <transform x="0.75" y="-77.45" skX="-2.24" skY="-2.24" scX="0.79" scY="0.72" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="6" duration="4">
+     <transform x="0.75" y="-77.45" skX="-2.24" skY="-2.24" scX="0.79" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" tweenEasing="0" duration="18">
+     <transform x="0.75" y="-77.45" skX="-2.24" skY="-2.24" scX="0.79" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" duration="3">
+     <transform x="0.75" y="-77.45" skX="-2.24" skY="-2.24" scX="0.79" scY="0.72" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="6" duration="1">
+     <transform x="0.75" y="-77.45" skX="-2.24" skY="-2.24" scX="0.79" scY="0.72" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 6" scale="1" offset="0">
+    <frame z="7" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="1" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="2" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="3" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="4" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="5" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="6" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="7" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="8" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="9" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="10" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="11" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="12" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="13" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="14" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="15" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="16" duration="2">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="7" displayIndex="17" duration="6">
+     <transform x="2" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="72" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="重复项目文件夹/djczxvcvcz">
+  <bone name="图层 1">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="重复项目文件夹/daskczxvczx" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="81.5" pY="81.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="40" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" tweenRotate="2" duration="39">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="1">
+     <transform x="0" y="0" skX="-18.02" skY="-18.02" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="vcu cl">
+  <bone name="图层 2">
+   <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 2" parent="图层 2" z="0" blendMode="add">
+    <display name="Graphic/shape 4" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-71" pY="-67"/>
+    </display>
+    <display name="Graphic/shape 6" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-69" pY="-63"/>
+    </display>
+    <display name="Graphic/shape 8" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-66" pY="-58"/>
+    </display>
+    <display name="Graphic/shape 10" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-63" pY="-57"/>
+    </display>
+    <display name="Graphic/shape 12" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-58" pY="-54"/>
+    </display>
+    <display name="Graphic/shape 14" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-55" pY="-55"/>
+    </display>
+    <display name="Graphic/shape 16" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-87" pY="-59"/>
+    </display>
+    <display name="Graphic/shape 18" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-86" pY="-71"/>
+    </display>
+    <display name="Graphic/shape 20" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-82" pY="-81"/>
+    </display>
+    <display name="Graphic/shape 22" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-75" pY="-73"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="1" blendMode="add">
+    <display name="usdgxcbsdfh 副本" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="62.85" pY="62.9"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="unnamed" fadeInTime="0" duration="40" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="-148.9" y="-210" skX="0" skY="0" scX="0.81" scY="0.81" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1.2" scY="1.2" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1.2" scY="1.2" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1.2" scY="1.2" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="4">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1.2" scY="1.2" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-0.25" y="-64.05" skX="0" skY="0" scX="1.04" scY="1.04" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="重复项目文件夹/xzj">
+  <bone name="图层 5">
+   <transform x="860.15" y="275.65" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="966.2" y="226.6" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 5" parent="图层 5" z="0">
+    <display name="重复项目文件夹/dsadasddasdazc" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="41.95" pY="55.3"/>
+    </display>
+    <display name="重复项目文件夹/dasdasda" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="78.4" pY="95.9"/>
+    </display>
+    <display name="重复项目文件夹/dsadasd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="97.45" pY="75.85"/>
+    </display>
+    <display name="重复项目文件夹/dasdasd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="94.3" pY="75.9"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="1">
+    <display name="重复项目文件夹/dasdasda" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="78.4" pY="95.9"/>
+    </display>
+    <display name="重复项目文件夹/dsadasd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="97.45" pY="75.85"/>
+    </display>
+    <display name="重复项目文件夹/dasdasd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="94.3" pY="75.9"/>
+    </display>
+    <display name="重复项目文件夹/dsadasddasdazc" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="41.95" pY="55.3"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="unnamed" fadeInTime="0" duration="16" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="860.15" y="275.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="4">
+     <transform x="966.2" y="226.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="4">
+     <transform x="904.55" y="264.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="4">
+     <transform x="857.8" y="282.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="860.15" y="275.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="1" duration="4">
+     <transform x="966.2" y="226.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="1" duration="4">
+     <transform x="904.55" y="264.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="2" duration="4">
+     <transform x="857.8" y="282.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="3" duration="4">
+     <transform x="860.15" y="275.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/draw/piclg/34568.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{344,473},{83,71}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{83,71}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/5zhezhong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{429,473},{63,54}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{63,54}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/9zhezhong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{429,529},{63,54}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{63,54}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{407,130},{204,62}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{204,62}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/draw_img_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{236,345},{134,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{134,51}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/draw_img_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{183,213},{154,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{154,51}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/gear_img_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{289,434},{110,53}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{110,53}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/gear_img_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{295,312},{120,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{120,61}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/gear_img_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{358,336},{120,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{120,61}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/gear_img_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{236,213},{130,57}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{130,57}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/juexingqiyue1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{166,110}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{166,110}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/juexingqiyue2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{169,1},{166,110}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{166,110}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/naniutubiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{337,1},{135,127}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{135,127}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/sc.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{474,1},{245,36}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{245,36}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/youqingqiyue1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,113},{163,98}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{163,98}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/youqingqiyue2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{166,113},{163,98}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{163,98}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/zhigaoqiyue1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{331,130},{180,74}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{180,74}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/zhigaoqiyue2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,213},{180,74}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{180,74}</string>
+			</dict>
+			<key>zh-cn/ui/prime/draw/piclg/8zhe.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{358,399},{101,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{101,72}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{511,584}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>511</integer>
+			<key>height</key>
+			<integer>584</integer>
+		</dict>
+	</dict>
+</plist>

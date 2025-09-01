@@ -1,0 +1,8 @@
+<TextureAtlas name="贝尔 普攻" imagePath="texture.png">
+ <SubTexture name="ghbj" x="85" y="154" width="86" height="44"/>
+ <SubTexture name="t6yrutf" x="176" y="0" width="63" height="60"/>
+ <SubTexture name="fgdh" x="85" y="117" width="101" height="35"/>
+ <SubTexture name="tyfugty" x="0" y="101" width="83" height="94"/>
+ <SubTexture name="yfughij" x="103" y="0" width="71" height="115"/>
+ <SubTexture name="uihjok" x="0" y="0" width="101" height="99"/>
+</TextureAtlas>

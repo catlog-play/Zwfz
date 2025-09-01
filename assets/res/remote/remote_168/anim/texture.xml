@@ -1,0 +1,4 @@
+<TextureAtlas name="remote_168_1" imagePath="texture.png">
+ <SubTexture name="hjxcvbdsgasdr" x="0" y="0" width="36" height="35"/>
+ <SubTexture name="hxcvjxdshagsd" x="0" y="36" width="36" height="35"/>
+</TextureAtlas>

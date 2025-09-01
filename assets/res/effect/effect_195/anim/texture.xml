@@ -1,0 +1,24 @@
+<TextureAtlas name="潘多拉 第二形态 技能光效" imagePath="texture.png">
+ <SubTexture name="huohua0001.png" x="113" y="531" width="251" height="94"/>
+ <SubTexture name="huohua0002.png" x="366" y="435" width="251" height="94"/>
+ <SubTexture name="huohua0003.png" x="366" y="627" width="251" height="94"/>
+ <SubTexture name="huohua0004.png" x="366" y="339" width="251" height="94"/>
+ <SubTexture name="huohua0005.png" x="619" y="531" width="251" height="94"/>
+ <SubTexture name="huohua0006.png" x="619" y="435" width="251" height="94"/>
+ <SubTexture name="huohua0007.png" x="0" y="723" width="251" height="94"/>
+ <SubTexture name="huohua0008.png" x="619" y="627" width="251" height="94"/>
+ <SubTexture name="huohua0009.png" x="366" y="531" width="251" height="94"/>
+ <SubTexture name="huohua0010.png" x="619" y="339" width="251" height="94"/>
+ <SubTexture name="huohua0011.png" x="113" y="435" width="251" height="94"/>
+ <SubTexture name="huohua0012.png" x="113" y="627" width="251" height="94"/>
+ <SubTexture name="huohua0014.png" x="113" y="339" width="251" height="94"/>
+ <SubTexture name="位图 63" x="116" y="0" width="114" height="337"/>
+ <SubTexture name="位图 64" x="464" y="0" width="114" height="337"/>
+ <SubTexture name="位图 65" x="0" y="0" width="114" height="337"/>
+ <SubTexture name="位图 66" x="580" y="0" width="114" height="337"/>
+ <SubTexture name="shandian10005.png" x="0" y="339" width="111" height="334"/>
+ <SubTexture name="位图 67" x="348" y="0" width="114" height="337"/>
+ <SubTexture name="位图 68" x="696" y="0" width="114" height="337"/>
+ <SubTexture name="位图 69" x="232" y="0" width="114" height="337"/>
+ <SubTexture name="位图 70" x="812" y="0" width="114" height="337"/>
+</TextureAtlas>

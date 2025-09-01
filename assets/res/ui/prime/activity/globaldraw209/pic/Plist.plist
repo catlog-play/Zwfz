@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/globaldraw209/pic/bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{809,444}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{809,444}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/box_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{934,1},{60,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{60,49}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/box_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{934,52},{60,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{60,49}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/count_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{812,411},{56,15}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{56,15}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/tick.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{934,103},{42,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{42,32}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/cell_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,522},{262,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{262,84}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/192.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{812,1},{120,120}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{120,120}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/draw_title_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,447},{773,73}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{773,73}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/icon_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{812,123},{94,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{94,94}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/icon_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{908,137},{94,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{94,94}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/icon_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{812,219},{94,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{94,94}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/icon_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{908,233},{94,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{94,94}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/icon_5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{812,315},{94,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{94,94}</string>
+			</dict>
+			<key>ui/prime/activity/globaldraw209/pic/icon_6.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{908,329},{94,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{94,94}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{1003,607}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1003</integer>
+			<key>height</key>
+			<integer>607</integer>
+		</dict>
+	</dict>
+</plist>

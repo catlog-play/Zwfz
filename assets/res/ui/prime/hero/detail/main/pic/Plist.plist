@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/detail/main/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{545,613}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{545,613}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/huanbi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{521,928},{64,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{64,48}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/mingzidi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,862},{518,128}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{518,128}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/slider.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{435,992},{59,15}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{59,15}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/slider_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,992},{432,21}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{432,21}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/xingxing.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{571,976},{42,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{42,43}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/xingxingan.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{571,928},{46,46}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{46,46}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/laba.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{521,862},{64,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{64,64}</string>
+			</dict>
+			<key>ui/prime/hero/detail/main/pic/duihua2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,616},{562,244}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{562,244}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{618,1020}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>618</integer>
+			<key>height</key>
+			<integer>1020</integer>
+		</dict>
+	</dict>
+</plist>

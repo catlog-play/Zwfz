@@ -1,0 +1,82 @@
+<dragonBones name="图标回血动画导图提交版" frameRate="30" version="2.3">
+ <armature name="effect/effect_104/anim">
+  <bone name="图层 2">
+   <transform x="2.8" y="-3.8" skX="2.99" skY="0" scX="0.62" scY="0.26"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="2.8" y="-3.8" skX="2.99" skY="0" scX="0.62" scY="0.26"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 2" parent="图层 2" z="0">
+    <display name="宠物制作_215_青龙_第三状态_v1.0_元件 49" type="image">
+     <transform x="-0.1" y="119.15" skX="0" skY="0" scX="1" scY="1" pX="123.65" pY="253.85"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="1">
+    <display name="宠物制作_215_青龙_第三状态_v1.0_元件 49" type="image">
+     <transform x="-0.1" y="119.15" skX="0" skY="0" scX="1" scY="1" pX="123.65" pY="253.85"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="38" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="2.8" y="-3.8" skX="2.99" skY="0" scX="0.62" scY="0.26" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="30" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="2.95" y="-4.4" skX="-48.89" skY="-12.18" scX="0.57" scY="0.36" pX="-0.15" pY="-0.85"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="5.15" y="-5.3" skX="-75.35" skY="-36.55" scX="0.38" scY="0.57" pX="-0.15" pY="-0.15"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="4.55" y="-5.65" skX="-87.46" skY="-81.59" scX="0.27" scY="0.64" pX="-0.95" pY="-0.65"/>
+    </frame>
+    <frame duration="30" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame duration="8" displayIndex="-1"/>
+    <frame z="1" duration="2">
+     <transform x="2.8" y="-3.8" skX="2.99" skY="0" scX="0.62" scY="0.26" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="2.95" y="-4.4" skX="-48.89" skY="-12.18" scX="0.57" scY="0.36" pX="-0.15" pY="-0.85"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="5.15" y="-5.3" skX="-75.35" skY="-36.55" scX="0.38" scY="0.57" pX="-0.15" pY="-0.15"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="4.55" y="-5.65" skX="-87.46" skY="-81.59" scX="0.27" scY="0.64" pX="-0.95" pY="-0.65"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="2.8" y="-3.8" skX="2.99" skY="0" scX="0.62" scY="0.26" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="2.95" y="-4.4" skX="-48.89" skY="-12.18" scX="0.57" scY="0.36" pX="-0.15" pY="-0.85"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="5.15" y="-5.3" skX="-75.35" skY="-36.55" scX="0.38" scY="0.57" pX="-0.15" pY="-0.15"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="4.55" y="-5.65" skX="-87.46" skY="-81.59" scX="0.27" scY="0.64" pX="-0.95" pY="-0.65"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="2.8" y="-3.8" skX="2.99" skY="0" scX="0.62" scY="0.26" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="2.95" y="-4.4" skX="-48.89" skY="-12.18" scX="0.57" scY="0.36" pX="-0.15" pY="-0.85"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="5.15" y="-5.3" skX="-75.35" skY="-36.55" scX="0.38" scY="0.57" pX="-0.15" pY="-0.15"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="57" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="2">
+     <transform x="4.55" y="-5.65" skX="-87.46" skY="-81.59" scX="0.27" scY="0.64" pX="-0.95" pY="-0.65"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="31" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="6" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

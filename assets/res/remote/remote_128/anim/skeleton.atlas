@@ -1,0 +1,41 @@
+
+skeleton.png
+size: 476,476
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+edgf/dao0001_00000
+  rotate: false
+  xy: 135, 93
+  size: 262, 128
+  orig: 1581, 889
+  offset: 668, 374
+  index: -1
+edgf/dao0001_00001
+  rotate: false
+  xy: 2, 231
+  size: 270, 125
+  orig: 1581, 889
+  offset: 660, 374
+  index: -1
+edgf/dao0001_00002
+  rotate: true
+  xy: 2, 2
+  size: 227, 131
+  orig: 1581, 889
+  offset: 661, 374
+  index: -1
+edgf/dao0001_00003
+  rotate: false
+  xy: 2, 358
+  size: 272, 116
+  orig: 1581, 889
+  offset: 660, 389
+  index: -1
+edgf/dao0001_00004
+  rotate: true
+  xy: 276, 223
+  size: 251, 131
+  orig: 1581, 889
+  offset: 679, 374
+  index: -1

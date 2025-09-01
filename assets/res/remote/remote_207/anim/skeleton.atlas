@@ -1,0 +1,41 @@
+
+skeleton.png
+size: 153,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha1
+  rotate: false
+  xy: 81, 60
+  size: 33, 32
+  orig: 116, 111
+  offset: 42, 36
+  index: -1
+baozha2
+  rotate: false
+  xy: 2, 3
+  size: 71, 70
+  orig: 116, 111
+  offset: 27, 22
+  index: -1
+baozha3
+  rotate: false
+  xy: 2, 75
+  size: 77, 76
+  orig: 116, 111
+  offset: 22, 17
+  index: -1
+baozha4
+  rotate: false
+  xy: 81, 94
+  size: 57, 57
+  orig: 116, 111
+  offset: 33, 28
+  index: -1
+csdao2
+  rotate: true
+  xy: 140, 57
+  size: 94, 11
+  orig: 101, 27
+  offset: 6, 7
+  index: -1

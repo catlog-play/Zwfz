@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/common/avatar/hero/pic/hero_star_img.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,556},{22,24}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{22,24}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_11.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_12.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,32},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_13.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,63},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_21.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,94},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_22.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,466},{26,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_23.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,125},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_31.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,496},{25,28}}</string>
+				<key>offset</key>
+				<string>{-1,-1}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_32.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,526},{25,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_33.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,156},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_41.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,187},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_42.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,218},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_43.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,249},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_51.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,280},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_52.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,311},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_53.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,342},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_61.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,373},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_62.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,404},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+			<key>ui/common/avatar/hero/pic/suffix_63.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,435},{26,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,29}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{28,581}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>28</integer>
+			<key>height</key>
+			<integer>581</integer>
+		</dict>
+	</dict>
+</plist>

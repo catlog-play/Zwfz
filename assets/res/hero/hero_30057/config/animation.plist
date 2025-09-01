@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>type</key>
+		<integer>5</integer>
+		<key>path</key>
+		<string>hero/hero_%i/anim/skeleton</string>
+		<key>sources</key>
+		<array>
+			<dict>
+				<key>action</key>
+				<string>stand</string>
+				<key>id</key>
+				<integer>1</integer>
+				<key>remark</key>
+				<string>stand</string>
+				<key>loop</key>
+				<true/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>67</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>walk</string>
+				<key>id</key>
+				<integer>2</integer>
+				<key>remark</key>
+				<string>walk</string>
+				<key>loop</key>
+				<true/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>55</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>hit</string>
+				<key>id</key>
+				<integer>3</integer>
+				<key>remark</key>
+				<string>hit</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>35</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>attack_101</string>
+				<key>id</key>
+				<integer>4</integer>
+				<key>remark</key>
+				<string>attack_101</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>73</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>attack_102</string>
+				<key>id</key>
+				<integer>5</integer>
+				<key>remark</key>
+				<string>attack_102</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array>
+					<dict>
+						<key>frame</key>
+						<integer>47</integer>
+						<key>name</key>
+						<string>CreateTeleport_3005710201</string>
+					</dict>
+				</array>
+				<key>duration</key>
+				<integer>93</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>die</string>
+				<key>id</key>
+				<integer>6</integer>
+				<key>remark</key>
+				<string>die</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>63</integer>
+			</dict>
+		</array>
+		<key>fusions</key>
+		<array />
+	</dict>
+</plist>

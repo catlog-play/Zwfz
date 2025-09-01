@@ -1,0 +1,32 @@
+<TextureAtlas name="潘多拉 被动删减帧" imagePath="texture.png">
+ <SubTexture name="小技能_命中下层18.png" x="551" y="372" width="549" height="370"/>
+ <SubTexture name="小技能_命中下层19.png" x="551" y="744" width="549" height="370"/>
+ <SubTexture name="小技能_命中下层20.png" x="0" y="744" width="549" height="370"/>
+ <SubTexture name="小技能_命中下层21.png" x="0" y="372" width="549" height="370"/>
+ <SubTexture name="小技能_命中下层22.png" x="1102" y="372" width="549" height="370"/>
+ <SubTexture name="小技能_命中下层23.png" x="1102" y="0" width="549" height="370"/>
+ <SubTexture name="小技能_命中下层24.png" x="551" y="0" width="549" height="370"/>
+ <SubTexture name="小技能_命中下层26.png" x="0" y="0" width="549" height="370"/>
+ <SubTexture name="重复项目文件夹/jxcvsdgasgf" x="1653" y="529" width="201" height="52"/>
+ <SubTexture name="重复项目文件夹/kixjcjkaskdgas" x="1776" y="457" width="126" height="70"/>
+ <SubTexture name="重复项目文件夹/jkuixckasdg" x="1825" y="0" width="140" height="155"/>
+ <SubTexture name="重复项目文件夹/jk8ujxbcjas" x="1825" y="157" width="124" height="150"/>
+ <SubTexture name="重复项目文件夹/i9jxjasdgasg" x="1653" y="193" width="124" height="147"/>
+ <SubTexture name="重复项目文件夹/i9iujxkasdggd" x="1779" y="309" width="124" height="146"/>
+ <SubTexture name="重复项目文件夹/i9jcuiegasge" x="1653" y="342" width="121" height="143"/>
+ <SubTexture name="重复项目文件夹/i9ixuiasdgrhrh" x="1905" y="399" width="98" height="146"/>
+ <SubTexture name="重复项目文件夹/9jxhuaskdasg" x="1951" y="157" width="93" height="121"/>
+ <SubTexture name="重复项目文件夹/i9iuqusdawg" x="1951" y="280" width="84" height="117"/>
+ <SubTexture name="重复项目文件夹/o98xujalxfgr" x="1967" y="0" width="70" height="54"/>
+ <SubTexture name="小技能_命中上层17.png" x="924" y="1116" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层19.png" x="0" y="1488" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层21.png" x="0" y="1116" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层22.png" x="1102" y="744" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层23.png" x="462" y="1488" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层24.png" x="924" y="1488" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层25.png" x="462" y="1116" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层26.png" x="1386" y="1488" width="460" height="370"/>
+ <SubTexture name="小技能_命中上层27.png" x="1386" y="1116" width="460" height="370"/>
+ <SubTexture name="dsafsaf" x="1564" y="744" width="460" height="370"/>
+ <SubTexture name="位图 25" x="1653" y="0" width="170" height="191"/>
+</TextureAtlas>

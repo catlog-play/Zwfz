@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/haremwelfare/pic/bantouming-di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{630,1},{80,80}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{80,80}</string>
+			</dict>
+			<key>ui/prime/activity/haremwelfare/pic/biankuang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{383,1},{134,141}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{134,141}</string>
+			</dict>
+			<key>ui/prime/activity/haremwelfare/pic/empty.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{526,1},{103,102}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{103,102}</string>
+			</dict>
+			<key>ui/prime/activity/haremwelfare/pic/kuang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{380,139}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{380,139}</string>
+			</dict>
+			<key>ui/prime/activity/haremwelfare/pic/wenhao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{346,189},{37,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{37,63}</string>
+			</dict>
+			<key>ui/prime/activity/haremwelfare/pic/xiaodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,142},{343,102}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{343,102}</string>
+			</dict>
+			<key>ui/prime/activity/haremwelfare/pic/xiaodi-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{346,142},{439,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{439,45}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{786,253}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>786</integer>
+			<key>height</key>
+			<integer>253</integer>
+		</dict>
+	</dict>
+</plist>

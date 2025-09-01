@@ -1,0 +1,228 @@
+
+attack4(shang)2.png
+size: 1028,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hhhh0005
+  rotate: false
+  xy: 2, 324
+  size: 331, 351
+  orig: 354, 364
+  offset: 5, 13
+  index: -1
+images/hhhh0006
+  rotate: false
+  xy: 338, 677
+  size: 328, 349
+  orig: 354, 364
+  offset: 9, 15
+  index: -1
+images/hhhh0007
+  rotate: true
+  xy: 668, 468
+  size: 273, 352
+  orig: 354, 364
+  offset: 51, 12
+  index: -1
+images/hhhh0009
+  rotate: false
+  xy: 353, 2
+  size: 283, 339
+  orig: 354, 364
+  offset: 41, 12
+  index: -1
+images/hhhh0012
+  rotate: true
+  xy: 666, 183
+  size: 283, 350
+  orig: 354, 364
+  offset: 39, 14
+  index: -1
+images/hhhh0014
+  rotate: true
+  xy: 668, 743
+  size: 283, 352
+  orig: 354, 364
+  offset: 39, 12
+  index: -1
+images/hhhh0015
+  rotate: true
+  xy: 2, 36
+  size: 286, 349
+  orig: 354, 364
+  offset: 36, 15
+  index: -1
+images/hhhh0016
+  rotate: false
+  xy: 2, 677
+  size: 334, 349
+  orig: 354, 364
+  offset: 3, 15
+  index: -1
+images/hhhh0017
+  rotate: true
+  xy: 335, 343
+  size: 332, 329
+  orig: 354, 364
+  offset: 7, 15
+  index: -1
+images/hy0005
+  rotate: false
+  xy: 638, 23
+  size: 373, 158
+  orig: 385, 177
+  offset: 5, 8
+  index: -1
+
+attack4(shang)22.png
+size: 1028,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hhhh0002
+  rotate: true
+  xy: 285, 4
+  size: 330, 71
+  orig: 354, 364
+  offset: 16, 19
+  index: -1
+images/hhhh0003
+  rotate: true
+  xy: 818, 14
+  size: 328, 85
+  orig: 354, 364
+  offset: 15, 15
+  index: -1
+images/hhhh0004
+  rotate: false
+  xy: 288, 680
+  size: 277, 346
+  orig: 354, 364
+  offset: 37, 12
+  index: -1
+images/hhhh0008
+  rotate: false
+  xy: 2, 2
+  size: 281, 332
+  orig: 354, 364
+  offset: 33, 12
+  index: -1
+images/hhhh0010
+  rotate: false
+  xy: 287, 364
+  size: 283, 314
+  orig: 354, 364
+  offset: 39, 11
+  index: -1
+images/hhhh0011
+  rotate: false
+  xy: 2, 680
+  size: 284, 346
+  orig: 354, 364
+  offset: 40, 16
+  index: -1
+images/hhhh0013
+  rotate: false
+  xy: 2, 336
+  size: 283, 342
+  orig: 354, 364
+  offset: 41, 16
+  index: -1
+images/hhhh0018
+  rotate: false
+  xy: 567, 691
+  size: 281, 335
+  orig: 354, 364
+  offset: 41, 16
+  index: -1
+images/hhhh0019
+  rotate: false
+  xy: 572, 375
+  size: 291, 314
+  orig: 354, 364
+  offset: 31, 11
+  index: -1
+images/hhhh0020
+  rotate: true
+  xy: 905, 44
+  size: 298, 90
+  orig: 354, 364
+  offset: 26, 4
+  index: -1
+images/hy0003
+  rotate: true
+  xy: 865, 344
+  size: 366, 152
+  orig: 385, 177
+  offset: 13, 8
+  index: -1
+images/hy0007
+  rotate: true
+  xy: 652, 12
+  size: 361, 164
+  orig: 385, 177
+  offset: 15, 4
+  index: -1
+images/hy0008
+  rotate: true
+  xy: 850, 712
+  size: 314, 164
+  orig: 385, 177
+  offset: 20, 6
+  index: -1
+images/hy0009
+  rotate: true
+  xy: 358, 12
+  size: 350, 152
+  orig: 385, 177
+  offset: 27, 8
+  index: -1
+images/hy0010
+  rotate: true
+  xy: 512, 16
+  size: 346, 138
+  orig: 385, 177
+  offset: 31, 8
+  index: -1
+
+attack4(shang)23.png
+size: 477,477
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hhhh0001
+  rotate: true
+  xy: 372, 214
+  size: 261, 52
+  orig: 354, 364
+  offset: 49, 21
+  index: -1
+images/hy0001
+  rotate: false
+  xy: 239, 21
+  size: 236, 139
+  orig: 385, 177
+  offset: 142, 8
+  index: -1
+images/hy0002
+  rotate: false
+  xy: 2, 19
+  size: 235, 141
+  orig: 385, 177
+  offset: 143, 6
+  index: -1
+images/hy0004
+  rotate: false
+  xy: 2, 162
+  size: 367, 153
+  orig: 385, 177
+  offset: 13, 8
+  index: -1
+images/hy0006
+  rotate: false
+  xy: 2, 317
+  size: 368, 158
+  orig: 385, 177
+  offset: 9, 8
+  index: -1

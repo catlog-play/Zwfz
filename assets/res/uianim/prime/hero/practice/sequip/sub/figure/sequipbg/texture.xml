@@ -1,0 +1,36 @@
+<TextureAtlas name="0aaa1" imagePath="texture.png">
+ <SubTexture name="fgsrdtryty" x="704" y="804" width="234" height="234"/>
+ <SubTexture name="faegsrhdtfugi" x="1274" y="802" width="234" height="238"/>
+ <SubTexture name="tgesrdtfyguiho" x="468" y="799" width="234" height="244"/>
+ <SubTexture name="yhtdugiho" x="1036" y="794" width="236" height="250"/>
+ <SubTexture name="yt4wt" x="1036" y="536" width="244" height="256"/>
+ <SubTexture name="ghrdtguih" x="267" y="536" width="252" height="260"/>
+ <SubTexture name="gesrdtfyguhk" x="1666" y="270" width="260" height="262"/>
+ <SubTexture name="uhyguhijok" x="1108" y="270" width="262" height="264"/>
+ <SubTexture name="8iudtfyguhij" x="267" y="270" width="268" height="264"/>
+ <SubTexture name="jfyguhio" x="1392" y="266" width="272" height="264"/>
+ <SubTexture name="jdfyguhiop[" x="837" y="0" width="278" height="264"/>
+ <SubTexture name="jdfygkui" x="1392" y="0" width="276" height="264"/>
+ <SubTexture name="9ijfyguio" x="0" y="0" width="278" height="268"/>
+ <SubTexture name="qa3sdrtfgh" x="280" y="0" width="277" height="268"/>
+ <SubTexture name="3aes45t7" x="559" y="0" width="276" height="268"/>
+ <SubTexture name="3esrdtuio" x="1117" y="0" width="273" height="268"/>
+ <SubTexture name="4srd5tui" x="1670" y="0" width="271" height="268"/>
+ <SubTexture name="4srdtfyguhi" x="837" y="266" width="269" height="268"/>
+ <SubTexture name="trt68" x="0" y="270" width="265" height="268"/>
+ <SubTexture name="5yf6guio" x="537" y="270" width="259" height="268"/>
+ <SubTexture name="uhtgyuio" x="1372" y="532" width="253" height="268"/>
+ <SubTexture name="fg" x="1627" y="534" width="245" height="268"/>
+ <SubTexture name="tghu" x="798" y="536" width="236" height="266"/>
+ <SubTexture name="gfhdg" x="0" y="540" width="232" height="262"/>
+ <SubTexture name="fgdhu" x="521" y="540" width="232" height="257"/>
+ <SubTexture name="fdfgdfyhj" x="234" y="798" width="232" height="250"/>
+ <SubTexture name="fgh" x="1943" y="231" width="56" height="107"/>
+ <SubTexture name="vtfyguhj" x="1983" y="340" width="53" height="106"/>
+ <SubTexture name="fghdfyguhi" x="1928" y="340" width="53" height="109"/>
+ <SubTexture name="ghdguhijo" x="1943" y="116" width="49" height="112"/>
+ <SubTexture name="ghgkuhlij;o" x="1994" y="116" width="45" height="113"/>
+ <SubTexture name="ghghijo" x="1996" y="0" width="48" height="114"/>
+ <SubTexture name="ghdgiop" x="1943" y="0" width="51" height="114"/>
+ <SubTexture name="ghdghijop" x="1983" y="448" width="54" height="103"/>
+</TextureAtlas>

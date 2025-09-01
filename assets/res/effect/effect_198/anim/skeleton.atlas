@@ -1,0 +1,27 @@
+
+skeleton.png
+size: 89,89
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biaoji1
+  rotate: false
+  xy: 2, 47
+  size: 42, 40
+  orig: 42, 40
+  offset: 0, 0
+  index: -1
+biaoji2
+  rotate: false
+  xy: 46, 47
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1
+biaoji3
+  rotate: false
+  xy: 2, 4
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1

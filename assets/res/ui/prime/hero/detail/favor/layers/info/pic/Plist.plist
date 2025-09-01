@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/detail/favor/layers/info/pic/lv.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{185,404},{92,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{92,61}</string>
+			</dict>
+			<key>ui/prime/hero/detail/favor/layers/info/pic/tiao1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{155,1},{401,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{401,29}</string>
+			</dict>
+			<key>ui/prime/hero/detail/favor/layers/info/pic/tiao2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{155,404},{397,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{397,28}</string>
+			</dict>
+			<key>ui/prime/hero/detail/favor/layers/info/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{453,152}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{453,152}</string>
+			</dict>
+			<key>ui/prime/hero/detail/favor/layers/info/pic/zhezhao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,803},{102,103}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{102,103}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{247,907}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>247</integer>
+			<key>height</key>
+			<integer>907</integer>
+		</dict>
+	</dict>
+</plist>

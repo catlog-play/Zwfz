@@ -1,0 +1,21 @@
+<dragonBones name="uianim/prime/activity/turntable/box_select" frameRate="30" version="2.3">
+ <armature name="uianim/prime/activity/turntable/box_select">
+  <bone name="图层 1">
+   <transform x="2.1" y="-5.6" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="位图 1" type="image">
+     <transform x="-76" y="-80" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0.3" duration="1" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="2.1" y="-5.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,181 @@
+
+skeleton.png
+size: 1180,1180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack1
+  rotate: true
+  xy: 1064, 214
+  size: 349, 109
+  orig: 349, 109
+  offset: 0, 0
+  index: -1
+attack10
+  rotate: false
+  xy: 505, 190
+  size: 36, 33
+  orig: 37, 33
+  offset: 0, 0
+  index: -1
+attack11
+  rotate: false
+  xy: 452, 150
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+attack12
+  rotate: true
+  xy: 452, 103
+  size: 45, 35
+  orig: 45, 35
+  offset: 0, 0
+  index: -1
+attack13
+  rotate: false
+  xy: 2, 2
+  size: 21, 12
+  orig: 22, 12
+  offset: 0, 0
+  index: -1
+attack14
+  rotate: false
+  xy: 1147, 1158
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+attack15
+  rotate: true
+  xy: 554, 818
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+attack16
+  rotate: false
+  xy: 452, 191
+  size: 51, 32
+  orig: 51, 32
+  offset: 0, 0
+  index: -1
+attack17
+  rotate: false
+  xy: 59, 20
+  size: 49, 32
+  orig: 49, 32
+  offset: 0, 0
+  index: -1
+attack18
+  rotate: false
+  xy: 2, 16
+  size: 55, 36
+  orig: 55, 36
+  offset: 0, 0
+  index: -1
+attack19
+  rotate: false
+  xy: 1169, 1173
+  size: 7, 5
+  orig: 8, 6
+  offset: 0, 1
+  index: -1
+attack2
+  rotate: false
+  xy: 554, 349
+  size: 508, 244
+  orig: 509, 244
+  offset: 0, 0
+  index: -1
+attack20
+  rotate: true
+  xy: 1095, 565
+  size: 328, 72
+  orig: 328, 72
+  offset: 0, 0
+  index: -1
+attack21
+  rotate: false
+  xy: 548, 100
+  size: 496, 247
+  orig: 496, 247
+  offset: 0, 0
+  index: -1
+attack22
+  rotate: false
+  xy: 580, 595
+  size: 513, 298
+  orig: 513, 298
+  offset: 0, 0
+  index: -1
+attack23
+  rotate: false
+  xy: 2, 54
+  size: 448, 169
+  orig: 449, 169
+  offset: 0, 0
+  index: -1
+attack24
+  rotate: false
+  xy: 2, 225
+  size: 544, 297
+  orig: 544, 297
+  offset: 0, 0
+  index: -1
+attack3
+  rotate: false
+  xy: 2, 524
+  size: 550, 319
+  orig: 550, 320
+  offset: 0, 1
+  index: -1
+attack4
+  rotate: false
+  xy: 2, 845
+  size: 576, 333
+  orig: 576, 333
+  offset: 0, 0
+  index: -1
+attack6
+  rotate: false
+  xy: 580, 895
+  size: 565, 283
+  orig: 565, 283
+  offset: 0, 0
+  index: -1
+attack7
+  rotate: false
+  xy: 452, 39
+  size: 438, 59
+  orig: 438, 59
+  offset: 0, 0
+  index: -1
+attack8
+  rotate: false
+  xy: 892, 29
+  size: 192, 69
+  orig: 192, 70
+  offset: 0, 0
+  index: -1
+attack9
+  rotate: true
+  xy: 110, 18
+  size: 34, 35
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+ggxss
+  rotate: false
+  xy: 1064, 568
+  size: 13, 25
+  orig: 15, 27
+  offset: 1, 1
+  index: -1
+nvcrthhh
+  rotate: false
+  xy: 1079, 570
+  size: 14, 23
+  orig: 16, 25
+  offset: 1, 1
+  index: -1

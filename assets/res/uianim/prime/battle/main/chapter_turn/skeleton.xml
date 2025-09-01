@@ -1,0 +1,43 @@
+<dragonBones name="chapter_turn" frameRate="30" version="2.3">
+ <armature name="uianim/prime/battle/main/chapter_turn">
+  <bone name="card">
+   <transform x="-569" y="-320" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="card" parent="card" z="0">
+    <display name="items/hjsdvdsfhfstj 副本" type="image">
+     <transform x="569" y="320" skX="0" skY="0" scX="1" scY="1" pX="569" pY="320"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="19" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="card" scale="1" offset="0">
+    <frame z="0" tweenEasing="1" duration="4">
+     <transform x="-569" y="-320" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="-1" duration="13">
+     <transform x="-569" y="-320" skX="5.72" skY="5.72" scX="1" scY="1" pX="-0.1" pY="-0.05"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="-1107.15" y="-432" skX="-89.02" skY="-89.02" scX="1" scY="1" pX="-0.05" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+  <animation name="1" fadeInTime="0" duration="19" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="card" scale="1" offset="0">
+    <frame z="0" tweenEasing="1" duration="9">
+     <transform x="-1108" y="-42" skX="-5.46" skY="-5.46" scX="1" scY="1" pX="-569" pY="-320"/>
+    </frame>
+    <frame z="0" tweenEasing="-1" duration="4">
+     <transform x="52" y="-42" skX="-5.46" skY="-5.46" scX="1" scY="1" pX="-569" pY="-320"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="4">
+     <transform x="26.05" y="-21" skX="-2.56" skY="-2.56" scX="1" scY="1" pX="-569" pY="-320"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-569" pY="-320"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

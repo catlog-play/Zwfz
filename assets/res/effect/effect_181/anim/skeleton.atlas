@@ -1,0 +1,41 @@
+
+skeleton.png
+size: 248,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bufflbao1
+  rotate: false
+  xy: 105, 2
+  size: 64, 62
+  orig: 195, 198
+  offset: 79, 70
+  index: -1
+bufflbao2
+  rotate: false
+  xy: 106, 153
+  size: 91, 93
+  orig: 195, 198
+  offset: 59, 52
+  index: -1
+bufflbao3
+  rotate: false
+  xy: 2, 140
+  size: 102, 106
+  orig: 195, 198
+  offset: 51, 48
+  index: -1
+bufflbao4
+  rotate: true
+  xy: 2, 34
+  size: 104, 101
+  orig: 195, 198
+  offset: 52, 53
+  index: -1
+bufflbao5
+  rotate: true
+  xy: 106, 66
+  size: 85, 97
+  orig: 195, 198
+  offset: 69, 53
+  index: -1

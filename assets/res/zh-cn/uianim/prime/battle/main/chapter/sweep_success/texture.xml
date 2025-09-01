@@ -1,0 +1,9 @@
+<TextureAtlas name="扫荡成功(导图)" imagePath="texture.png">
+ <SubTexture name="hdxfbaedrh" x="0" y="0" width="564" height="123"/>
+ <SubTexture name="yugyyoui 副本 2" x="0" y="125" width="564" height="123"/>
+ <SubTexture name="tyfytgygvhh" x="566" y="0" width="385" height="131"/>
+ <SubTexture name="sudfjasdgzdrh" x="566" y="133" width="254" height="261"/>
+ <SubTexture name="sudfjasdgzdrh 副本 4" x="512" y="396" width="254" height="261"/>
+ <SubTexture name="sudfjasdgzdrh 副本 3" x="256" y="250" width="254" height="261"/>
+ <SubTexture name="sudfjasdgzdrh 副本 2" x="0" y="250" width="254" height="261"/>
+</TextureAtlas>

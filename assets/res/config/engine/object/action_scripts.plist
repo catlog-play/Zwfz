@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>AddSpeed</key>
+		<string>battle.model.pub.obj.act.script.AddSpeedScript</string>
+    <key>Gravity</key>
+    <string>battle.model.pub.obj.act.script.GravityScript</string>
+    <key>InVisible</key>
+    <string>battle.model.pub.obj.act.script.InVisibleScript</string>
+		<key>SwitchBodyStatus</key>
+		<string>battle.model.pub.obj.act.script.SwitchBodyStatusScript</string>
+		<key>CreateRemote</key>
+		<string>battle.model.pub.obj.act.script.CreateRemoteScript</string>
+		<key>PlaySound</key>
+		<string>battle.model.pub.obj.act.script.PlaySoundScript</string>
+		<key>SkillBehaviour</key>
+		<string>battle.model.pub.obj.act.script.SkillBehaviourScript</string>
+		<key>TargetAction</key>
+		<string>battle.model.pub.obj.act.script.TargetActionScript</string>
+		<key>SystemEvent</key>
+		<string>battle.model.pub.obj.act.script.SystemEventScript</string>
+		<key>RemoveRemote</key>
+		<string>battle.model.pub.obj.act.script.RemoveRemoteScript</string>
+		<key>CreateEffect</key>
+		<string>battle.model.pub.obj.act.script.CreateEffectScript</string>
+		<key>CreateBuffer</key>
+		<string>battle.model.pub.obj.act.script.CreateBufferScript</string>
+		<key>Summon</key>
+		<string>battle.model.pub.obj.act.script.SummonScript</string>
+		<key>EntityEvent</key>
+		<string>battle.model.pub.obj.act.script.EntityEventScript</string>
+		<key>SceneShake</key>
+		<string>battle.model.pub.obj.act.script.SceneShakeScript</string>
+    <key>SuperArmor</key>
+    <string>battle.model.pub.obj.act.script.SuperArmorScript</string>
+	</dict>
+</plist>

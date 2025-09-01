@@ -1,0 +1,24 @@
+<TextureAtlas name="潘多拉 第二形态 技能光效" imagePath="texture.png">
+ <SubTexture name="6486511_0_0" x="74" y="382" width="74" height="60"/>
+ <SubTexture name="6486511_0_1" x="0" y="444" width="137" height="58"/>
+ <SubTexture name="6486511_0_2" x="355" y="270" width="152" height="61"/>
+ <SubTexture name="6486511_0_3" x="0" y="234" width="162" height="58"/>
+ <SubTexture name="6486511_0_4" x="337" y="396" width="168" height="61"/>
+ <SubTexture name="6486511_0_5" x="337" y="333" width="171" height="61"/>
+ <SubTexture name="6486511_0_6" x="0" y="161" width="167" height="71"/>
+ <SubTexture name="6486511_0_7" x="214" y="401" width="109" height="71"/>
+ <SubTexture name="6486511_0_8" x="139" y="474" width="101" height="66"/>
+ <SubTexture name="6486511_0_9" x="325" y="459" width="120" height="49"/>
+ <SubTexture name="sprite 14" x="74" y="294" width="88" height="86"/>
+ <SubTexture name="sprite 16" x="0" y="504" width="90" height="75"/>
+ <SubTexture name="udfovpzdfh" x="150" y="390" width="62" height="42"/>
+ <SubTexture name="xcbdfgdfg" x="220" y="320" width="115" height="79"/>
+ <SubTexture name="y8ucxoisdfg" x="355" y="142" width="144" height="126"/>
+ <SubTexture name="uyxcvh9uosgd" x="254" y="0" width="202" height="140"/>
+ <SubTexture name="ydhaksd" x="0" y="0" width="252" height="159"/>
+ <SubTexture name="uxjcvzdfg" x="164" y="295" width="54" height="93"/>
+ <SubTexture name="hjcivzsfg" x="254" y="142" width="99" height="176"/>
+ <SubTexture name="hi8dkfb zxfg" x="169" y="161" width="75" height="132"/>
+ <SubTexture name="huixncvsdf" x="0" y="294" width="72" height="126"/>
+ <SubTexture name="j8jxcvszdfg" x="458" y="0" width="50" height="88"/>
+</TextureAtlas>

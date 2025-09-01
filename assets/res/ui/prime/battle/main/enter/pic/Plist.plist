@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/battle/main/enter/pic/D.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{410,1},{62,68}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{62,68}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/jia.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,209},{45,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{45,45}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/nengliang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{48,209},{44,46}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,46}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/garde_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{345,142},{63,67}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{63,67}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/xingxing.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{140,209},{40,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{40,37}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/zhangjiedi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{94,209},{45,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{45,44}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/zidi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{342,206}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{342,206}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/garde_0.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{410,71},{60,69}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{60,69}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/garde_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{345,1},{63,69}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{63,69}</string>
+			</dict>
+			<key>ui/prime/battle/main/enter/pic/garde_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{345,72},{63,68}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{63,68}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{473,256}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>473</integer>
+			<key>height</key>
+			<integer>256</integer>
+		</dict>
+	</dict>
+</plist>

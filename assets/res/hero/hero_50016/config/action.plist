@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>actions</key>
+		<dict>
+			<key>Stand</key>
+			<integer>1</integer>
+		</dict>
+		<key>sources</key>
+		<array>
+			<dict>
+				<key>id</key>
+				<integer>1</integer>
+				<key>anime</key>
+				<integer>1</integer>
+				<key>continue</key>
+				<true/>
+				<key>remark</key>
+				<string>stand</string>
+				<key>finish</key>
+				<false/>
+				<key>events</key>
+				<dict>
+					<key>ready</key>
+					<string>100001141</string>
+				</dict>
+			</dict>
+		</array>
+	</dict>
+</plist>

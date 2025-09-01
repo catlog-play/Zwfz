@@ -1,0 +1,279 @@
+
+skeleton.png
+size: 1559,1559
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2b (1)
+  rotate: false
+  xy: 1078, 157
+  size: 147, 111
+  orig: 315, 315
+  offset: 85, 103
+  index: -1
+2b (2)
+  rotate: true
+  xy: 824, 655
+  size: 312, 231
+  orig: 315, 315
+  offset: 0, 43
+  index: -1
+2b (3)
+  rotate: false
+  xy: 435, 223
+  size: 250, 176
+  orig: 315, 315
+  offset: 33, 82
+  index: -1
+2b (4)
+  rotate: true
+  xy: 687, 215
+  size: 184, 174
+  orig: 315, 315
+  offset: 67, 81
+  index: -1
+2b (5)
+  rotate: false
+  xy: 861, 8
+  size: 199, 194
+  orig: 315, 315
+  offset: 59, 69
+  index: -1
+2b (6)
+  rotate: false
+  xy: 1078, 270
+  size: 193, 184
+  orig: 315, 315
+  offset: 59, 74
+  index: -1
+2b (7)
+  rotate: true
+  xy: 1409, 1361
+  size: 196, 146
+  orig: 315, 315
+  offset: 57, 91
+  index: -1
+2b (8)
+  rotate: true
+  xy: 1356, 775
+  size: 205, 153
+  orig: 315, 315
+  offset: 52, 88
+  index: -1
+3b (1)
+  rotate: true
+  xy: 1057, 456
+  size: 254, 290
+  orig: 525, 350
+  offset: 271, 45
+  index: -1
+3b (10)
+  rotate: false
+  xy: 2, 11
+  size: 412, 262
+  orig: 525, 350
+  offset: 30, 88
+  index: -1
+3b (11)
+  rotate: false
+  xy: 501, 969
+  size: 404, 267
+  orig: 525, 350
+  offset: 27, 83
+  index: -1
+3b (12)
+  rotate: false
+  xy: 416, 16
+  size: 241, 205
+  orig: 525, 350
+  offset: 85, 112
+  index: -1
+3b (13)
+  rotate: true
+  xy: 659, 14
+  size: 199, 200
+  orig: 525, 350
+  offset: 98, 120
+  index: -1
+3b (2)
+  rotate: false
+  xy: 496, 663
+  size: 326, 304
+  orig: 525, 350
+  offset: 192, 19
+  index: -1
+3b (3)
+  rotate: false
+  xy: 2, 275
+  size: 431, 321
+  orig: 525, 350
+  offset: 81, 0
+  index: -1
+3b (4)
+  rotate: false
+  xy: 2, 904
+  size: 492, 316
+  orig: 525, 350
+  offset: 12, 0
+  index: -1
+3b (5)
+  rotate: false
+  xy: 501, 1238
+  size: 464, 319
+  orig: 525, 350
+  offset: 30, 0
+  index: -1
+3b (6)
+  rotate: false
+  xy: 2, 1222
+  size: 497, 335
+  orig: 525, 350
+  offset: 28, 0
+  index: -1
+3b (7)
+  rotate: false
+  xy: 2, 598
+  size: 468, 304
+  orig: 525, 350
+  offset: 49, 45
+  index: -1
+3b (8)
+  rotate: false
+  xy: 967, 1258
+  size: 440, 299
+  orig: 525, 350
+  offset: 72, 51
+  index: -1
+3b (9)
+  rotate: false
+  xy: 967, 982
+  size: 442, 274
+  orig: 525, 350
+  offset: 56, 76
+  index: -1
+chibangyou
+  rotate: true
+  xy: 1356, 730
+  size: 43, 69
+  orig: 43, 69
+  offset: 0, 0
+  index: -1
+chibangyou2
+  rotate: true
+  xy: 1409, 1283
+  size: 76, 105
+  orig: 76, 105
+  offset: 0, 0
+  index: -1
+chibangzuo
+  rotate: false
+  xy: 907, 1160
+  size: 47, 76
+  orig: 47, 76
+  offset: 0, 0
+  index: -1
+chibangzuo2
+  rotate: false
+  xy: 1411, 1093
+  size: 88, 78
+  orig: 88, 78
+  offset: 0, 0
+  index: -1
+dajineng1
+  rotate: false
+  xy: 1062, 12
+  size: 143, 143
+  orig: 201, 201
+  offset: 29, 29
+  index: -1
+dajineng2
+  rotate: false
+  xy: 1273, 268
+  size: 187, 186
+  orig: 200, 200
+  offset: 7, 8
+  index: -1
+dajineng3
+  rotate: false
+  xy: 863, 204
+  size: 213, 213
+  orig: 225, 225
+  offset: 6, 6
+  index: -1
+dajineng4
+  rotate: false
+  xy: 761, 419
+  size: 272, 234
+  orig: 274, 265
+  offset: 0, 5
+  index: -1
+dajineng5
+  rotate: false
+  xy: 472, 401
+  size: 287, 260
+  orig: 289, 265
+  offset: 0, 1
+  index: -1
+dajineng6
+  rotate: false
+  xy: 1057, 712
+  size: 297, 268
+  orig: 302, 276
+  offset: 1, 2
+  index: -1
+jiaoyou
+  rotate: false
+  xy: 472, 869
+  size: 18, 33
+  orig: 18, 33
+  offset: 0, 0
+  index: -1
+jiaozuo
+  rotate: false
+  xy: 435, 548
+  size: 25, 48
+  orig: 25, 48
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 1227, 202
+  size: 66, 44
+  orig: 66, 44
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1516, 1323
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+toufa
+  rotate: false
+  xy: 1411, 1038
+  size: 46, 53
+  orig: 46, 54
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 1411, 1173
+  size: 105, 108
+  orig: 105, 108
+  offset: 0, 0
+  index: -1
+zuiba1
+  rotate: false
+  xy: 1035, 626
+  size: 20, 27
+  orig: 20, 27
+  offset: 0, 0
+  index: -1
+zuiba2
+  rotate: true
+  xy: 416, 2
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1

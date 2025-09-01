@@ -1,0 +1,97 @@
+<dragonBones name="四个评分+一个盖章动画(导图) (3)" frameRate="30" version="2.3">
+ <armature name="uianim/prime/fb/ending/s">
+  <bone name="评分.png">
+   <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="评分.png_0">
+   <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="评分.png" parent="评分.png" z="0">
+    <display name="hfvbadsfhahdr" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="171" pY="179"/>
+    </display>
+   </slot>
+   <slot name="评分.png_0" parent="评分.png_0" z="1" blendMode="add">
+    <display name="hfvbadsfhahdr" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="171" pY="179"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="2" blendMode="add">
+    <display name="hfvbadsfhahdr" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="171" pY="179"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="41" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="评分.png" scale="1" offset="0">
+    <frame duration="6" displayIndex="-1"/>
+    <frame z="0" tweenEasing="0" duration="6">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="29">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="评分.png_0" scale="1" offset="0">
+    <frame duration="6" displayIndex="-1"/>
+    <frame z="1" tweenEasing="0" duration="6">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="14">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="50" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="14">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="15" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="50" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="12">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="255" gO="255" bO="255" aM="0" rM="0" gM="0" bM="0"/>
+    </frame>
+    <frame z="2" tweenEasing="1" duration="14">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="255" gO="255" bO="255" aM="100" rM="0" gM="0" bM="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="255" gO="255" bO="255" aM="0" rM="0" gM="0" bM="0"/>
+    </frame>
+    <frame duration="14" displayIndex="-1"/>
+   </timeline>
+  </animation>
+  <animation name="xunhuan" fadeInTime="0" duration="28" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="评分.png" scale="1" offset="0">
+    <frame z="0" duration="28">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="评分.png_0" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="13">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="50" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="14">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="15" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="50" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

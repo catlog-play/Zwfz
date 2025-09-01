@@ -1,0 +1,258 @@
+
+skeleton.png
+size: 188,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 97, 24
+  size: 16, 32
+  orig: 19, 32
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 139, 103
+  size: 24, 36
+  orig: 25, 38
+  offset: 0, 1
+  index: -1
+3
+  rotate: true
+  xy: 59, 37
+  size: 19, 36
+  orig: 20, 36
+  offset: 0, 0
+  index: -1
+touying
+  rotate: false
+  xy: 66, 99
+  size: 71, 28
+  orig: 95, 34
+  offset: 13, 5
+  index: -1
+xiaomonv_0000_-----27
+  rotate: true
+  xy: 111, 79
+  size: 18, 31
+  orig: 18, 31
+  offset: 0, 0
+  index: -1
+xiaomonv_0008_-----2
+  rotate: true
+  xy: 66, 76
+  size: 21, 43
+  orig: 21, 43
+  offset: 0, 0
+  index: -1
+xiaomonv_0009_-----30
+  rotate: true
+  xy: 59, 21
+  size: 14, 36
+  orig: 14, 36
+  offset: 0, 0
+  index: -1
+xiaomonv_0010_-----6
+  rotate: true
+  xy: 66, 58
+  size: 16, 42
+  orig: 16, 42
+  offset: 0, 0
+  index: -1
+xiaomonv_0011_-----25
+  rotate: false
+  xy: 20, 3
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+xiaomonv_0012_-----37-----
+  rotate: false
+  xy: 168, 68
+  size: 10, 9
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+xiaomonv_0013_-----37
+  rotate: false
+  xy: 2, 2
+  size: 16, 13
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+xiaomonv_0014_-----7
+  rotate: false
+  xy: 115, 22
+  size: 15, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+xiaomonv_0015_-----38
+  rotate: true
+  xy: 160, 66
+  size: 12, 6
+  orig: 12, 6
+  offset: 0, 0
+  index: -1
+xiaomonv_0016_-----10
+  rotate: true
+  xy: 139, 63
+  size: 14, 7
+  orig: 14, 7
+  offset: 0, 0
+  index: -1
+xiaomonv_0017_-----9
+  rotate: false
+  xy: 2, 63
+  size: 62, 64
+  orig: 62, 64
+  offset: 0, 0
+  index: -1
+xiaomonv_0018_-----12
+  rotate: true
+  xy: 64, 3
+  size: 16, 26
+  orig: 16, 26
+  offset: 0, 0
+  index: -1
+xiaomonv_0019_-----11
+  rotate: false
+  xy: 148, 64
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+xiaomonv_0020_-----16
+  rotate: false
+  xy: 115, 39
+  size: 16, 22
+  orig: 16, 22
+  offset: 0, 0
+  index: -1
+xiaomonv_0021_-----13
+  rotate: false
+  xy: 2, 129
+  size: 131, 57
+  orig: 131, 63
+  offset: 0, 0
+  index: -1
+xiaomonv_0022_-----17
+  rotate: false
+  xy: 2, 17
+  size: 31, 44
+  orig: 31, 44
+  offset: 0, 0
+  index: -1
+xiaomonv_0023_-----23
+  rotate: false
+  xy: 35, 21
+  size: 22, 40
+  orig: 22, 40
+  offset: 0, 0
+  index: -1
+xiaomonv_0024_-----35
+  rotate: false
+  xy: 168, 79
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+xiaomonv_0025_---2------2
+  rotate: false
+  xy: 144, 80
+  size: 22, 21
+  orig: 23, 22
+  offset: 0, 1
+  index: -1
+xiaomonv_0026_-----21
+  rotate: false
+  xy: 173, 159
+  size: 13, 27
+  orig: 13, 27
+  offset: 0, 0
+  index: -1
+xiaomonv_0027_-----36
+  rotate: true
+  xy: 180, 70
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+xiaomonv_0028_-----20
+  rotate: false
+  xy: 132, 17
+  size: 10, 20
+  orig: 10, 20
+  offset: 0, 0
+  index: -1
+xiaomonv_0029_-----19-----
+  rotate: false
+  xy: 173, 131
+  size: 10, 26
+  orig: 10, 26
+  offset: 0, 0
+  index: -1
+xiaomonv_0030_-----20-----
+  rotate: false
+  xy: 133, 39
+  size: 8, 22
+  orig: 8, 22
+  offset: 0, 0
+  index: -1
+xiaomonv_0031_-----19
+  rotate: true
+  xy: 111, 63
+  size: 14, 26
+  orig: 14, 26
+  offset: 0, 0
+  index: -1
+xiaomonv_0032_-----18
+  rotate: true
+  xy: 35, 5
+  size: 14, 27
+  orig: 14, 27
+  offset: 0, 0
+  index: -1
+xiaomonv_0033_-----26
+  rotate: false
+  xy: 143, 40
+  size: 6, 21
+  orig: 6, 21
+  offset: 0, 0
+  index: -1
+xiaomonv_0034_-----4
+  rotate: false
+  xy: 144, 17
+  size: 7, 21
+  orig: 7, 21
+  offset: 0, 0
+  index: -1
+xiaomonv_0035_-----15
+  rotate: false
+  xy: 151, 48
+  size: 7, 14
+  orig: 7, 14
+  offset: 0, 0
+  index: -1
+xiaomonv_0036_-----14
+  rotate: false
+  xy: 177, 109
+  size: 9, 20
+  orig: 9, 20
+  offset: 0, 0
+  index: -1
+xiaomonv_0037_-----8
+  rotate: false
+  xy: 160, 54
+  size: 7, 10
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+xiaomonv_0039_-----22
+  rotate: true
+  xy: 135, 129
+  size: 57, 36
+  orig: 58, 36
+  offset: 1, 0
+  index: -1

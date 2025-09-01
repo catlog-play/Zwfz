@@ -1,0 +1,3 @@
+<TextureAtlas name="四个评分+一个盖章动画(导图) (3)" imagePath="texture.png">
+ <SubTexture name="ujdgvdsarh" x="0" y="0" width="260" height="256"/>
+</TextureAtlas>

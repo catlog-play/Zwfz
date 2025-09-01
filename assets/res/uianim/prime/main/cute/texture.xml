@@ -1,0 +1,19 @@
+<TextureAtlas name="主界面装饰动画(导图)" imagePath="texture.png">
+ <SubTexture name="h8is3i4fdgj" x="404" y="116" width="106" height="99"/>
+ <SubTexture name="j8i0sorgldgj" x="288" y="0" width="136" height="114"/>
+ <SubTexture name="h8nxfvbsdth" x="145" y="0" width="141" height="120"/>
+ <SubTexture name="j8jhxcosdh" x="0" y="0" width="143" height="120"/>
+ <SubTexture name="uxjcvdstjt" x="404" y="217" width="101" height="89"/>
+ <SubTexture name="jixcsdthsdh" x="232" y="334" width="109" height="94"/>
+ <SubTexture name="mjsidxfklhs" x="0" y="333" width="112" height="97"/>
+ <SubTexture name="jisodgsdth" x="0" y="231" width="114" height="100"/>
+ <SubTexture name="jhxdvuidrohfsdfj" x="116" y="231" width="112" height="98"/>
+ <SubTexture name="jhsdrgsdndryi" x="116" y="331" width="114" height="95"/>
+ <SubTexture name="jueujdfbsdothkth" x="348" y="308" width="118" height="98"/>
+ <SubTexture name="jsrigdfnsdth" x="426" y="0" width="72" height="53"/>
+ <SubTexture name="jksaeu4gkdsrh" x="426" y="55" width="22" height="24"/>
+ <SubTexture name="hyuisorgdth" x="116" y="122" width="114" height="107"/>
+ <SubTexture name="j9cfkhrtj" x="0" y="122" width="114" height="107"/>
+ <SubTexture name="mikhrthse" x="288" y="116" width="114" height="107"/>
+ <SubTexture name="j8iosddht" x="232" y="225" width="114" height="107"/>
+</TextureAtlas>

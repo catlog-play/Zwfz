@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/duihuanma.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{404,1},{144,55}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{144,55}</string>
+			</dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/exit.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{257,157},{145,55}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{145,55}</string>
+			</dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/gerenxinxi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{212,74}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{212,74}</string>
+			</dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/huanzhu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{77,1},{169,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{169,64}</string>
+			</dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/yinxiaooff.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{77,172},{178,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{178,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/yinxiaoon.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{143,1},{178,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{178,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/yinyueoff.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{143,53},{178,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{178,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/player/info/my/piclg/yinyueon.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{143,105},{178,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{178,50}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{460,223}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>460</integer>
+			<key>height</key>
+			<integer>223</integer>
+		</dict>
+	</dict>
+</plist>

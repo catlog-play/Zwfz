@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/chat/main/pic/345.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,11},{47,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{47,84}</string>
+			</dict>
+			<key>ui/prime/chat/main/pic/aview.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{87,11},{93,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{93,37}</string>
+			</dict>
+			<key>ui/prime/chat/main/pic/forbidden.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{309,11},{32,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{32,32}</string>
+			</dict>
+			<key>ui/prime/chat/main/pic/gray.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{267,11},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/chat/main/pic/jiantou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{227,11},{38,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{38,44}</string>
+			</dict>
+			<key>ui/prime/chat/main/pic/jindutiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{490,1},{55,4}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{55,4}</string>
+			</dict>
+			<key>ui/prime/chat/main/pic/jindutiaodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{487,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{487,8}</string>
+			</dict>
+			<key>ui/prime/chat/main/pic/up.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{182,11},{43,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{43,43}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{495,59}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>495</integer>
+			<key>height</key>
+			<integer>59</integer>
+		</dict>
+	</dict>
+</plist>

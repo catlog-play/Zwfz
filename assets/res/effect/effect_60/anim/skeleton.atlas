@@ -1,0 +1,170 @@
+
+skeleton.png
+size: 1012,1012
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shuipaogongji/shouji/0047
+  rotate: false
+  xy: 2, 435
+  size: 597, 575
+  orig: 720, 675
+  offset: 65, 60
+  index: -1
+images/shuipaogongji/shouji/0051
+  rotate: false
+  xy: 601, 518
+  size: 390, 492
+  orig: 720, 675
+  offset: 168, 77
+  index: -1
+images/shuipaogongji/shouji/0053
+  rotate: true
+  xy: 2, 2
+  size: 431, 495
+  orig: 720, 675
+  offset: 127, 68
+  index: -1
+images/shuipaogongji/shouji/0057
+  rotate: true
+  xy: 499, 4
+  size: 429, 458
+  orig: 720, 675
+  offset: 128, 90
+  index: -1
+
+skeleton2.png
+size: 1017,1017
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shuipaogongji/shouji/0040
+  rotate: true
+  xy: 600, 542
+  size: 473, 406
+  orig: 720, 675
+  offset: 118, 157
+  index: -1
+images/shuipaogongji/shouji/0049
+  rotate: false
+  xy: 2, 464
+  size: 596, 551
+  orig: 720, 675
+  offset: 66, 86
+  index: -1
+images/shuipaogongji/shouji/0055
+  rotate: true
+  xy: 2, 36
+  size: 426, 490
+  orig: 720, 675
+  offset: 131, 66
+  index: -1
+images/shuipaogongji/shouji/0059
+  rotate: false
+  xy: 494, 2
+  size: 428, 460
+  orig: 720, 675
+  offset: 130, 81
+  index: -1
+
+skeleton3.png
+size: 1022,1022
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shuipaogongji/shouji/0029
+  rotate: false
+  xy: 588, 306
+  size: 404, 345
+  orig: 720, 675
+  offset: 183, 181
+  index: -1
+images/shuipaogongji/shouji/0031
+  rotate: false
+  xy: 588, 653
+  size: 390, 367
+  orig: 720, 675
+  offset: 187, 169
+  index: -1
+images/shuipaogongji/shouji/0039
+  rotate: false
+  xy: 2, 82
+  size: 389, 375
+  orig: 720, 675
+  offset: 201, 197
+  index: -1
+images/shuipaogongji/shouji/0045
+  rotate: false
+  xy: 2, 459
+  size: 584, 561
+  orig: 720, 675
+  offset: 72, 67
+  index: -1
+images/shuipaogongji/shouji/0064
+  rotate: false
+  xy: 393, 2
+  size: 336, 302
+  orig: 720, 675
+  offset: 136, 189
+  index: -1
+
+skeleton4.png
+size: 1021,1021
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shuipaogongji/shouji/0027
+  rotate: true
+  xy: 666, 28
+  size: 321, 320
+  orig: 720, 675
+  offset: 220, 183
+  index: -1
+images/shuipaogongji/shouji/0033
+  rotate: false
+  xy: 606, 351
+  size: 402, 327
+  orig: 720, 675
+  offset: 178, 196
+  index: -1
+images/shuipaogongji/shouji/0035
+  rotate: false
+  xy: 606, 680
+  size: 398, 339
+  orig: 720, 675
+  offset: 181, 194
+  index: -1
+images/shuipaogongji/shouji/0037
+  rotate: true
+  xy: 2, 84
+  size: 397, 316
+  orig: 720, 675
+  offset: 187, 211
+  index: -1
+images/shuipaogongji/shouji/0043
+  rotate: false
+  xy: 2, 483
+  size: 602, 536
+  orig: 720, 675
+  offset: 49, 90
+  index: -1
+images/shuipaogongji/shouji/0061
+  rotate: true
+  xy: 320, 2
+  size: 347, 344
+  orig: 720, 675
+  offset: 129, 193
+  index: -1
+
+skeleton5.png
+size: 562,562
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shuipaogongji/shouji/0041
+  rotate: false
+  xy: 2, 72
+  size: 558, 488
+  orig: 720, 675
+  offset: 85, 126
+  index: -1

@@ -1,0 +1,6 @@
+<TextureAtlas name="人物升阶(导图) (2)" imagePath="texture.png">
+ <SubTexture name="ujxckvsdfgsdfuihksed" x="511" y="344" width="315" height="313"/>
+ <SubTexture name="ujxcbscbsedfbdrg" x="0" y="0" width="509" height="467"/>
+ <SubTexture name="jcbjdfhcvbth" x="511" y="0" width="336" height="342"/>
+ <SubTexture name="uxjvjdxclbfdjfe" x="828" y="344" width="185" height="185"/>
+</TextureAtlas>

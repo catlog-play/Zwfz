@@ -1,0 +1,48 @@
+<TextureAtlas name="艾飒技能导图" imagePath="texture.png">
+ <SubTexture name="重复项目文件夹/cxzxcz" x="613" y="688" width="290" height="90"/>
+ <SubTexture name="56 295" x="1224" y="758" width="248" height="93"/>
+ <SubTexture name="56 299" x="1492" y="700" width="273" height="101"/>
+ <SubTexture name="56 302" x="1496" y="595" width="297" height="103"/>
+ <SubTexture name="56 305" x="628" y="574" width="322" height="112"/>
+ <SubTexture name="56 308" x="548" y="780" width="347" height="111"/>
+ <SubTexture name="56 311" x="156" y="851" width="372" height="101"/>
+ <SubTexture name="56 314" x="1474" y="803" width="396" height="89"/>
+ <SubTexture name="重复项目文件夹/dasdasdas" x="657" y="322" width="250" height="250"/>
+ <SubTexture name="重复项目文件夹/dasdasdasd" x="352" y="324" width="226" height="226"/>
+ <SubTexture name="重复项目文件夹/vajsfasdas" x="0" y="0" width="354" height="314"/>
+ <SubTexture name="重复项目文件夹/vadsjkdfas" x="1122" y="690" width="100" height="92"/>
+ <SubTexture name="重复项目文件夹/fasjk" x="1122" y="577" width="83" height="111"/>
+ <SubTexture name="重复项目文件夹/dsajk" x="197" y="622" width="50" height="62"/>
+ <SubTexture name="重复项目文件夹/fqyhj" x="548" y="646" width="63" height="74"/>
+ <SubTexture name="重复项目文件夹/sj" x="260" y="445" width="86" height="113"/>
+ <SubTexture name="重复项目文件夹/ajdsk" x="249" y="673" width="83" height="55"/>
+ <SubTexture name="重复项目文件夹/adjsk" x="1444" y="663" width="46" height="64"/>
+ <SubTexture name="重复项目文件夹/qejk" x="1956" y="686" width="61" height="43"/>
+ <SubTexture name="重复项目文件夹/efhj" x="1444" y="570" width="50" height="91"/>
+ <SubTexture name="重复项目文件夹/fj" x="580" y="324" width="54" height="116"/>
+ <SubTexture name="重复项目文件夹/jfv" x="260" y="316" width="90" height="127"/>
+ <SubTexture name="重复项目文件夹/vasjfdasd" x="580" y="545" width="46" height="99"/>
+ <SubTexture name="重复项目文件夹/dsadkasdasva" x="580" y="442" width="50" height="101"/>
+ <SubTexture name="重复项目文件夹/vzasda" x="2019" y="309" width="28" height="29"/>
+ <SubTexture name="重复项目文件夹/dsadasddasdazc 副本" x="260" y="560" width="84" height="111"/>
+ <SubTexture name="重复项目文件夹/dasdasda 副本" x="1797" y="592" width="157" height="192"/>
+ <SubTexture name="重复项目文件夹/dsadasd 副本" x="0" y="622" width="195" height="152"/>
+ <SubTexture name="重复项目文件夹/dasdasd 副本" x="905" y="772" width="189" height="152"/>
+ <SubTexture name="位图 18" x="1226" y="570" width="216" height="186"/>
+ <SubTexture name="位图 19" x="156" y="776" width="179" height="73"/>
+ <SubTexture name="位图 20" x="0" y="776" width="154" height="181"/>
+ <SubTexture name="位图 21" x="955" y="318" width="269" height="257"/>
+ <SubTexture name="位图 22" x="1226" y="321" width="257" height="247"/>
+ <SubTexture name="重复项目文件夹/asdvcz" x="1956" y="592" width="76" height="92"/>
+ <SubTexture name="位图 47" x="952" y="577" width="168" height="193"/>
+ <SubTexture name="位图 48" x="348" y="552" width="198" height="240"/>
+ <SubTexture name="位图 64" x="1797" y="309" width="220" height="281"/>
+ <SubTexture name="位图 65" x="1797" y="0" width="245" height="307"/>
+ <SubTexture name="位图 66" x="0" y="316" width="258" height="304"/>
+ <SubTexture name="位图 67" x="1520" y="0" width="275" height="304"/>
+ <SubTexture name="位图 68" x="955" y="0" width="289" height="316"/>
+ <SubTexture name="位图 69" x="657" y="0" width="296" height="320"/>
+ <SubTexture name="位图 70" x="356" y="0" width="299" height="322"/>
+ <SubTexture name="位图 71" x="1246" y="0" width="272" height="319"/>
+ <SubTexture name="位图 72" x="1520" y="306" width="275" height="287"/>
+</TextureAtlas>

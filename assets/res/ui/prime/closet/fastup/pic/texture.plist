@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/closet/fastup/pic/di1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{623,267}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{623,267}</string>
+			</dict>
+			<key>ui/prime/closet/fastup/pic/jiahao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{786,1},{72,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{72,48}</string>
+			</dict>
+			<key>ui/prime/closet/fastup/pic/jianhao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{860,1},{72,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{72,48}</string>
+			</dict>
+			<key>ui/prime/closet/fastup/pic/tongyongdi2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{626,1},{158,158}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{158,158}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{933,269}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>933</integer>
+			<key>height</key>
+			<integer>269</integer>
+		</dict>
+	</dict>
+</plist>

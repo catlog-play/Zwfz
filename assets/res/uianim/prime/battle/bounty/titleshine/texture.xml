@@ -1,0 +1,3 @@
+<TextureAtlas name="uianim/prime/battle/bounty/titleshine" imagePath="texture.png">
+ <SubTexture name="asxfgc" x="0" y="0" width="1044" height="244"/>
+</TextureAtlas>

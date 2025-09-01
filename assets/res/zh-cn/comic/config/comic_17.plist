@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>contents</key>
+    <array>
+      <dict>
+        <key>id</key>
+        <integer>100</integer>
+        <key>type</key>
+        <string>spine</string>
+        <key>path</key>
+        <string>comic/spine/17-2/skeleton</string>
+      </dict>
+    </array>
+    <key>steps</key>
+    <array>
+
+      <array>
+        <dict>
+          <key>id</key>
+          <integer>100</integer>
+          <key>type</key>
+          <string>Add</string>
+          <key>cx</key>
+          <real>0.5</real>
+          <key>cy</key>
+          <real>0.5</real>
+        </dict>
+        <dict>
+          <key>id</key>
+          <integer>100</integer>
+          <key>type</key>
+          <string>PlaySpine</string>
+        </dict>
+      </array>
+
+      <array>
+        <dict>
+          <key>id</key>
+          <integer>100</integer>
+          <key>type</key>
+          <string>PlaySpine</string>
+        </dict>
+      </array>
+
+    </array>
+  </dict>
+</plist>

@@ -1,0 +1,12 @@
+<TextureAtlas name="野外探索光效" imagePath="texture.png">
+ <SubTexture name="位图 38" x="0" y="231" width="54" height="36"/>
+ <SubTexture name="位图 39" x="0" y="130" width="86" height="76"/>
+ <SubTexture name="位图 40" x="373" y="129" width="95" height="128"/>
+ <SubTexture name="位图 41" x="378" y="0" width="105" height="127"/>
+ <SubTexture name="位图 42" x="131" y="124" width="111" height="118"/>
+ <SubTexture name="位图 43" x="256" y="121" width="115" height="114"/>
+ <SubTexture name="位图 44" x="256" y="0" width="120" height="119"/>
+ <SubTexture name="位图 45" x="131" y="0" width="123" height="122"/>
+ <SubTexture name="位图 46" x="0" y="0" width="129" height="128"/>
+ <SubTexture name="位图 47" x="0" y="208" width="112" height="21"/>
+</TextureAtlas>

@@ -1,0 +1,13 @@
+<TextureAtlas name="dfghjkl;" imagePath="texture.png">
+ <SubTexture name="位图 10" x="200" y="37" width="51" height="18"/>
+ <SubTexture name="位图 9" x="204" y="0" width="48" height="19"/>
+ <SubTexture name="位图 8" x="143" y="43" width="36" height="14"/>
+ <SubTexture name="位图 7" x="143" y="59" width="26" height="13"/>
+ <SubTexture name="位图 6" x="219" y="57" width="29" height="10"/>
+ <SubTexture name="位图 5" x="181" y="57" width="36" height="13"/>
+ <SubTexture name="位图 4" x="204" y="21" width="46" height="14"/>
+ <SubTexture name="位图 3" x="143" y="22" width="55" height="19"/>
+ <SubTexture name="位图 2" x="143" y="0" width="59" height="20"/>
+ <SubTexture name="获得.png" x="0" y="0" width="77" height="88"/>
+ <SubTexture name="tghj" x="79" y="0" width="62" height="63"/>
+</TextureAtlas>

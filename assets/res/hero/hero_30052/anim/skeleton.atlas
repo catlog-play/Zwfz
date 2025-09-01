@@ -1,0 +1,375 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Image_1
+  rotate: false
+  xy: 981, 377
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+Image_2
+  rotate: false
+  xy: 948, 19
+  size: 69, 63
+  orig: 69, 63
+  offset: 0, 0
+  index: -1
+bao11
+  rotate: false
+  xy: 2, 16
+  size: 199, 105
+  orig: 199, 105
+  offset: 0, 0
+  index: -1
+bao12
+  rotate: false
+  xy: 737, 4
+  size: 111, 24
+  orig: 111, 24
+  offset: 0, 0
+  index: -1
+bao4
+  rotate: true
+  xy: 407, 123
+  size: 483, 399
+  orig: 483, 399
+  offset: 0, 0
+  index: -1
+bao6
+  rotate: false
+  xy: 2, 608
+  size: 476, 414
+  orig: 476, 414
+  offset: 0, 0
+  index: -1
+bao7
+  rotate: false
+  xy: 480, 611
+  size: 472, 411
+  orig: 472, 411
+  offset: 0, 0
+  index: -1
+bao8
+  rotate: true
+  xy: 2, 123
+  size: 483, 403
+  orig: 483, 403
+  offset: 0, 0
+  index: -1
+jn2
+  rotate: true
+  xy: 954, 649
+  size: 160, 58
+  orig: 160, 58
+  offset: 0, 0
+  index: -1
+jn4
+  rotate: false
+  xy: 737, 30
+  size: 209, 52
+  orig: 209, 52
+  offset: 0, 0
+  index: -1
+jn5
+  rotate: true
+  xy: 954, 811
+  size: 211, 52
+  orig: 211, 52
+  offset: 0, 0
+  index: -1
+jn6
+  rotate: true
+  xy: 983, 435
+  size: 212, 29
+  orig: 212, 29
+  offset: 0, 0
+  index: -1
+jn7
+  rotate: true
+  xy: 989, 162
+  size: 213, 28
+  orig: 213, 28
+  offset: 0, 0
+  index: -1
+shoushan
+  rotate: false
+  xy: 989, 120
+  size: 27, 40
+  orig: 27, 40
+  offset: 0, 0
+  index: -1
+shui11
+  rotate: true
+  xy: 808, 420
+  size: 189, 173
+  orig: 189, 173
+  offset: 0, 0
+  index: -1
+shui3
+  rotate: true
+  xy: 808, 84
+  size: 154, 179
+  orig: 154, 179
+  offset: 0, 0
+  index: -1
+shui6
+  rotate: false
+  xy: 808, 240
+  size: 171, 178
+  orig: 171, 178
+  offset: 0, 0
+  index: -1
+siwang5
+  rotate: false
+  xy: 565, 10
+  size: 170, 111
+  orig: 170, 111
+  offset: 0, 0
+  index: -1
+siwang6
+  rotate: false
+  xy: 385, 10
+  size: 178, 111
+  orig: 178, 111
+  offset: 0, 0
+  index: -1
+siwang7
+  rotate: false
+  xy: 203, 14
+  size: 180, 107
+  orig: 180, 107
+  offset: 0, 0
+  index: -1
+ying
+  rotate: false
+  xy: 737, 100
+  size: 53, 21
+  orig: 71, 26
+  offset: 10, 4
+  index: -1
+
+skeleton2.png
+size: 1023,1023
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Image_0
+  rotate: true
+  xy: 956, 556
+  size: 46, 49
+  orig: 46, 49
+  offset: 0, 0
+  index: -1
+bao2
+  rotate: true
+  xy: 2, 182
+  size: 442, 378
+  orig: 442, 378
+  offset: 0, 0
+  index: -1
+bao3
+  rotate: true
+  xy: 479, 78
+  size: 468, 377
+  orig: 468, 377
+  offset: 0, 0
+  index: -1
+bao5
+  rotate: false
+  xy: 2, 626
+  size: 479, 395
+  orig: 479, 395
+  offset: 0, 0
+  index: -1
+bao9
+  rotate: true
+  xy: 483, 548
+  size: 473, 397
+  orig: 473, 397
+  offset: 0, 0
+  index: -1
+jn1
+  rotate: true
+  xy: 967, 70
+  size: 97, 51
+  orig: 97, 51
+  offset: 0, 0
+  index: -1
+jn3
+  rotate: true
+  xy: 382, 13
+  size: 200, 58
+  orig: 200, 58
+  offset: 0, 0
+  index: -1
+shui1
+  rotate: true
+  xy: 733, 23
+  size: 53, 97
+  orig: 53, 97
+  offset: 0, 0
+  index: -1
+shui10
+  rotate: true
+  xy: 882, 661
+  size: 191, 135
+  orig: 191, 135
+  offset: 0, 0
+  index: -1
+shui12
+  rotate: false
+  xy: 858, 359
+  size: 160, 187
+  orig: 160, 187
+  offset: 0, 0
+  index: -1
+shui13
+  rotate: false
+  xy: 858, 169
+  size: 157, 188
+  orig: 157, 188
+  offset: 0, 0
+  index: -1
+shui2
+  rotate: true
+  xy: 442, 3
+  size: 73, 146
+  orig: 73, 146
+  offset: 0, 0
+  index: -1
+shui5
+  rotate: true
+  xy: 2, 13
+  size: 167, 169
+  orig: 167, 169
+  offset: 0, 0
+  index: -1
+shui7
+  rotate: true
+  xy: 173, 15
+  size: 165, 178
+  orig: 165, 178
+  offset: 0, 0
+  index: -1
+shui8
+  rotate: false
+  xy: 882, 854
+  size: 139, 167
+  orig: 139, 167
+  offset: 0, 0
+  index: -1
+siwang1
+  rotate: false
+  xy: 382, 215
+  size: 82, 86
+  orig: 82, 86
+  offset: 0, 0
+  index: -1
+siwang10
+  rotate: false
+  xy: 590, 7
+  size: 69, 69
+  orig: 69, 69
+  offset: 0, 0
+  index: -1
+siwang11
+  rotate: true
+  xy: 882, 590
+  size: 69, 72
+  orig: 69, 72
+  offset: 0, 0
+  index: -1
+siwang12
+  rotate: false
+  xy: 661, 8
+  size: 70, 68
+  orig: 70, 68
+  offset: 0, 0
+  index: -1
+siwang13
+  rotate: true
+  xy: 956, 604
+  size: 55, 54
+  orig: 55, 54
+  offset: 0, 0
+  index: -1
+siwang2
+  rotate: true
+  xy: 382, 303
+  size: 137, 84
+  orig: 137, 84
+  offset: 0, 0
+  index: -1
+siwang4
+  rotate: true
+  xy: 858, 7
+  size: 160, 107
+  orig: 160, 107
+  offset: 0, 0
+  index: -1
+siwang9
+  rotate: true
+  xy: 382, 442
+  size: 182, 95
+  orig: 182, 95
+  offset: 0, 0
+  index: -1
+
+skeleton3.png
+size: 688,688
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao1
+  rotate: false
+  xy: 2, 2
+  size: 389, 345
+  orig: 389, 345
+  offset: 0, 0
+  index: -1
+bao10
+  rotate: false
+  xy: 2, 349
+  size: 472, 337
+  orig: 472, 337
+  offset: 0, 0
+  index: -1
+shui14
+  rotate: false
+  xy: 476, 508
+  size: 154, 178
+  orig: 154, 178
+  offset: 0, 0
+  index: -1
+shui4
+  rotate: false
+  xy: 476, 333
+  size: 157, 173
+  orig: 157, 173
+  offset: 0, 0
+  index: -1
+shui9
+  rotate: false
+  xy: 393, 186
+  size: 176, 145
+  orig: 176, 145
+  offset: 0, 0
+  index: -1
+siwang3
+  rotate: true
+  xy: 496, 36
+  size: 148, 105
+  orig: 148, 105
+  offset: 0, 0
+  index: -1
+siwang8
+  rotate: true
+  xy: 393, 4
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1

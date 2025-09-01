@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/battle/globalBoss/main/pic/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{5,616},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/34567.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{944,444},{55,70}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{55,70}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/345678.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{5,5},{724,333}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{724,333}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/45678.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{915,239},{278,19}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{278,19}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{915,527},{79,79}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{79,79}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/bg_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{951,5},{45,273}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{45,273}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/bg_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{739,5},{131,472}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{131,472}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/fh.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{880,5},{224,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{224,61}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/jindutiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{880,239},{283,25}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{283,25}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/bg_i_btn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{944,288},{71,70}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{71,70}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/i_btn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{944,368},{67,66}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{67,66}</string>
+			</dict>
+			<key>ui/prime/battle/globalBoss/main/pic/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{5,532},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{1024,1024}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1024</integer>
+			<key>height</key>
+			<integer>1024</integer>
+		</dict>
+	</dict>
+</plist>

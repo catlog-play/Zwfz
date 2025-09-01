@@ -1,0 +1,71 @@
+<dragonBones name="crossgym_reddot_anim" frameRate="30" version="2.3">
+ <armature name="crossgym_reddot_anim">
+  <bone name="图层 1">
+   <transform x="2" y="27" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 3">
+   <transform x="0" y="29.3" skX="8.49" skY="8.49" scX="1" scY="0.78"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="-5" y="26.6" skX="12.47" skY="12.47" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="dfguopi[" type="image">
+     <transform x="-2" y="-28.5" skX="0" skY="0" scX="1" scY="1" pX="30" pY="29.5"/>
+    </display>
+   </slot>
+   <slot name="图层 3" parent="图层 3" z="1" blendMode="add">
+    <display name="dfguopi[" type="image">
+     <transform x="-0.1" y="-30.75" skX="0" skY="0" scX="1" scY="1" pX="30" pY="29.5"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="2" blendMode="add">
+    <display name="dfguopi[" type="image">
+     <transform x="1.25" y="-29.2" skX="0" skY="0" scX="1" scY="1" pX="30" pY="29.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="24" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="2" y="27" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="2" y="27" skX="8.73" skY="8.73" scX="1" scY="0.79" pX="-0.05" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="6">
+     <transform x="2.05" y="27" skX="8.81" skY="8.81" scX="1" scY="1.03" pX="-0.15" pY="-0.05"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="9">
+     <transform x="2" y="27.05" skX="-7.26" skY="-7.26" scX="1" scY="0.77" pX="-0.05" pY="-0.1"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="2" y="27" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame duration="4" displayIndex="-1"/>
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="0" y="29.3" skX="8.49" skY="8.49" scX="1" scY="0.78" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="0" y="29.25" skX="8.49" skY="8.49" scX="1.39" scY="1.19" pX="0.05" pY="-0.05"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="7" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="16" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame duration="9" displayIndex="-1"/>
+    <frame z="2" tweenEasing="0" duration="5">
+     <transform x="-5" y="26.6" skX="12.47" skY="12.47" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="-2.95" y="27.2" skX="-3.78" skY="-3.78" scX="1.25" scY="1.13" pX="-0.1" pY="-0.05"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="7" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="9" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

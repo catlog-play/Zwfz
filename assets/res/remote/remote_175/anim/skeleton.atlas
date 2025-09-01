@@ -1,0 +1,146 @@
+
+skeleton.png
+size: 416,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1bb0001
+  rotate: false
+  xy: 2, 224
+  size: 110, 88
+  orig: 110, 105
+  offset: 0, 11
+  index: -1
+images/1bb0002
+  rotate: false
+  xy: 2, 314
+  size: 110, 100
+  orig: 110, 105
+  offset: 0, 4
+  index: -1
+images/1bb0003
+  rotate: false
+  xy: 114, 315
+  size: 95, 99
+  orig: 110, 105
+  offset: 7, 4
+  index: -1
+images/1bb0004
+  rotate: false
+  xy: 2, 123
+  size: 95, 99
+  orig: 110, 105
+  offset: 7, 4
+  index: -1
+images/1bb0005
+  rotate: false
+  xy: 211, 315
+  size: 95, 99
+  orig: 110, 105
+  offset: 7, 4
+  index: -1
+images/1bb0006
+  rotate: false
+  xy: 2, 27
+  size: 91, 94
+  orig: 110, 105
+  offset: 9, 6
+  index: -1
+images/1bb0007
+  rotate: true
+  xy: 114, 222
+  size: 91, 94
+  orig: 110, 105
+  offset: 9, 6
+  index: -1
+images/1bb0008
+  rotate: false
+  xy: 210, 222
+  size: 89, 91
+  orig: 110, 105
+  offset: 10, 7
+  index: -1
+images/1bb0009
+  rotate: false
+  xy: 281, 91
+  size: 48, 45
+  orig: 110, 105
+  offset: 27, 34
+  index: -1
+images/1bb0010
+  rotate: false
+  xy: 331, 91
+  size: 47, 45
+  orig: 110, 105
+  offset: 27, 34
+  index: -1
+images/1bb0012
+  rotate: false
+  xy: 95, 2
+  size: 46, 44
+  orig: 110, 105
+  offset: 27, 34
+  index: -1
+images/pugong10021
+  rotate: false
+  xy: 308, 360
+  size: 106, 54
+  orig: 150, 71
+  offset: 22, 4
+  index: -1
+images/pugong10022
+  rotate: false
+  xy: 301, 246
+  size: 107, 54
+  orig: 150, 71
+  offset: 21, 6
+  index: -1
+images/pugong10023
+  rotate: false
+  xy: 301, 196
+  size: 104, 48
+  orig: 150, 71
+  offset: 23, 7
+  index: -1
+images/pugong10024
+  rotate: false
+  xy: 281, 138
+  size: 104, 56
+  orig: 150, 71
+  offset: 24, 4
+  index: -1
+images/pugong10025
+  rotate: false
+  xy: 308, 302
+  size: 105, 56
+  orig: 150, 71
+  offset: 24, 5
+  index: -1
+images/pugong10026
+  rotate: true
+  xy: 223, 111
+  size: 109, 56
+  orig: 150, 71
+  offset: 19, 3
+  index: -1
+images/pugong10027
+  rotate: false
+  xy: 99, 103
+  size: 122, 56
+  orig: 150, 71
+  offset: 7, 4
+  index: -1
+images/pugong10028
+  rotate: false
+  xy: 99, 161
+  size: 122, 59
+  orig: 150, 71
+  offset: 7, 3
+  index: -1
+images/pugong10029
+  rotate: false
+  xy: 95, 48
+  size: 123, 53
+  orig: 150, 71
+  offset: 8, 5
+  index: -1

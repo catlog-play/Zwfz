@@ -1,0 +1,154 @@
+<dragonBones name="uianim/prime/activity/quiz/game_answer_success" frameRate="30" version="2.3">
+ <armature name="uianim/prime/activity/quiz/game_answer_success">
+  <bone name="图层 5">
+   <transform x="-5" y="3.4" skX="0" skY="0" scX="0.41" scY="0.41"/>
+  </bone>
+  <bone name="afdgfkl">
+   <transform x="-74.6" y="-16.75" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="raetsydf">
+   <transform x="26.5" y="-18.95" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="asdfsg">
+   <transform x="-33.25" y="13.6" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="5estyufg">
+   <transform x="73.2" y="16.15" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 5" parent="图层 5" z="0">
+    <display name="aetsrdtfg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="121.3" pY="21.05"/>
+    </display>
+   </slot>
+   <slot name="afdgfkl" parent="afdgfkl" z="1">
+    <display name="afdgfkl" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="37.3" pY="20.9"/>
+    </display>
+   </slot>
+   <slot name="raetsydf" parent="raetsydf" z="2">
+    <display name="raetsydf" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="27.7" pY="20.7"/>
+    </display>
+   </slot>
+   <slot name="asdfsg" parent="asdfsg" z="3">
+    <display name="asdfsg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="30.55" pY="20.85"/>
+    </display>
+   </slot>
+   <slot name="5estyufg" parent="5estyufg" z="4">
+    <display name="5estyufg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="36" pY="21.4"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="a" fadeInTime="0.3" duration="35" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-5" y="3.4" skX="0" skY="0" scX="0.41" scY="0.41" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="-5" y="3.4" skX="0" skY="0" scX="1.05" scY="1.05" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="15">
+     <transform x="-5" y="3.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-5" y="3.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="-5" y="3.4" skX="0" skY="0" scX="1.02" scY="1.02" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-5" y="3.4" skX="0" skY="0" scX="0.41" scY="0.41" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="5" displayIndex="-1"/>
+   </timeline>
+   <timeline name="afdgfkl" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="-74.6" y="-16.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="4">
+     <transform x="-82.6" y="5.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="15">
+     <transform x="-81" y="0.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="-81" y="0.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="4">
+     <transform x="-83.8" y="0.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="-15" y="-0.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="5" displayIndex="-1"/>
+   </timeline>
+   <timeline name="raetsydf" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="3">
+     <transform x="26.5" y="-18.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="4">
+     <transform x="18.9" y="9.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="15">
+     <transform x="19.7" y="7.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="3">
+     <transform x="19.7" y="7.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="4">
+     <transform x="23.3" y="14.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="-2.1" y="1.5" skX="0" skY="0" scX="0.65" scY="0.65" pX="0" pY="0"/>
+    </frame>
+    <frame duration="5" displayIndex="-1"/>
+   </timeline>
+   <timeline name="asdfsg" scale="1" offset="0">
+    <frame z="3" tweenEasing="0" duration="3">
+     <transform x="-33.25" y="13.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="4">
+     <transform x="-23.65" y="-8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="15">
+     <transform x="-24.45" y="-4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="3">
+     <transform x="-24.45" y="-4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="4">
+     <transform x="-27.25" y="-8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="1">
+     <transform x="-6.6" y="0.7" skX="0" skY="0" scX="0.7" scY="0.7" pX="0" pY="0"/>
+    </frame>
+    <frame duration="5" displayIndex="-1"/>
+   </timeline>
+   <timeline name="5estyufg" scale="1" offset="0">
+    <frame z="4" tweenEasing="0" duration="3">
+     <transform x="73.2" y="16.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="4">
+     <transform x="78.8" y="-5.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="15">
+     <transform x="78" y="-1.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="3">
+     <transform x="78" y="-1.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="4">
+     <transform x="82.8" y="-1.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="1">
+     <transform x="12.8" y="-1.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="5" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

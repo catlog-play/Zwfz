@@ -1,0 +1,389 @@
+
+fenghuang.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk1bomb0002
+  rotate: true
+  xy: 445, 623
+  size: 399, 396
+  orig: 528, 528
+  offset: 68, 66
+  index: -1
+atk1bomb0003
+  rotate: false
+  xy: 2, 617
+  size: 441, 405
+  orig: 528, 528
+  offset: 49, 58
+  index: -1
+atk1bomb0004
+  rotate: true
+  xy: 445, 267
+  size: 354, 353
+  orig: 528, 528
+  offset: 88, 87
+  index: -1
+atk1bomb0005
+  rotate: false
+  xy: 2, 289
+  size: 323, 326
+  orig: 528, 528
+  offset: 103, 102
+  index: -1
+atk1bomb0007
+  rotate: true
+  xy: 843, 779
+  size: 243, 179
+  orig: 528, 528
+  offset: 141, 181
+  index: -1
+atk3bomb0001
+  rotate: true
+  xy: 843, 634
+  size: 143, 144
+  orig: 384, 342
+  offset: 131, 113
+  index: -1
+atk3bomb0008
+  rotate: false
+  xy: 2, 4
+  size: 322, 283
+  orig: 384, 342
+  offset: 33, 44
+  index: -1
+fly0001
+  rotate: true
+  xy: 327, 390
+  size: 225, 116
+  orig: 267, 140
+  offset: 22, 13
+  index: -1
+fly0007
+  rotate: true
+  xy: 873, 55
+  size: 228, 122
+  orig: 267, 140
+  offset: 15, 12
+  index: -1
+shenti
+  rotate: false
+  xy: 800, 285
+  size: 137, 54
+  orig: 138, 54
+  offset: 0, 0
+  index: -1
+weiba1
+  rotate: false
+  xy: 939, 290
+  size: 68, 49
+  orig: 68, 49
+  offset: 0, 0
+  index: -1
+xuli0001
+  rotate: true
+  xy: 800, 341
+  size: 280, 218
+  orig: 330, 298
+  offset: 25, 45
+  index: -1
+xuli0006
+  rotate: true
+  xy: 604, 4
+  size: 261, 267
+  orig: 330, 298
+  offset: 38, 15
+  index: -1
+xuli0007
+  rotate: true
+  xy: 326, 2
+  size: 263, 276
+  orig: 330, 298
+  offset: 35, 11
+  index: -1
+ying
+  rotate: true
+  xy: 374, 333
+  size: 55, 22
+  orig: 74, 27
+  offset: 10, 4
+  index: -1
+youjiao1
+  rotate: true
+  xy: 327, 354
+  size: 34, 32
+  orig: 34, 32
+  offset: 0, 0
+  index: -1
+youjiao2
+  rotate: false
+  xy: 326, 269
+  size: 46, 18
+  orig: 46, 18
+  offset: 0, 0
+  index: -1
+zuojiao1
+  rotate: false
+  xy: 398, 351
+  size: 33, 37
+  orig: 33, 37
+  offset: 0, 0
+  index: -1
+zuojiao2
+  rotate: true
+  xy: 374, 300
+  size: 31, 39
+  orig: 32, 41
+  offset: 0, 2
+  index: -1
+
+fenghuang2.png
+size: 1019,1019
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk3bomb0002
+  rotate: false
+  xy: 580, 128
+  size: 319, 254
+  orig: 384, 342
+  offset: 15, 45
+  index: -1
+atk3bomb0003
+  rotate: true
+  xy: 634, 734
+  size: 283, 287
+  orig: 384, 342
+  offset: 56, 22
+  index: -1
+atk3bomb0004
+  rotate: true
+  xy: 623, 384
+  size: 314, 293
+  orig: 384, 342
+  offset: 44, 20
+  index: -1
+atk3bomb0005
+  rotate: true
+  xy: 2, 412
+  size: 323, 297
+  orig: 384, 342
+  offset: 43, 23
+  index: -1
+atk3bomb0006
+  rotate: true
+  xy: 329, 700
+  size: 317, 303
+  orig: 384, 342
+  offset: 39, 22
+  index: -1
+atk3bomb0007
+  rotate: false
+  xy: 2, 737
+  size: 325, 280
+  orig: 384, 342
+  offset: 32, 43
+  index: -1
+atk3bomb0009
+  rotate: false
+  xy: 301, 425
+  size: 320, 273
+  orig: 384, 342
+  offset: 35, 56
+  index: -1
+atk3bomb0010
+  rotate: true
+  xy: 301, 120
+  size: 303, 277
+  orig: 384, 342
+  offset: 36, 54
+  index: -1
+atk3bomb0011
+  rotate: true
+  xy: 2, 120
+  size: 290, 275
+  orig: 384, 342
+  offset: 36, 55
+  index: -1
+fly0002
+  rotate: true
+  xy: 901, 160
+  size: 222, 116
+  orig: 267, 140
+  offset: 21, 13
+  index: -1
+fly0003
+  rotate: false
+  xy: 2, 2
+  size: 211, 116
+  orig: 267, 140
+  offset: 32, 13
+  index: -1
+fly0005
+  rotate: false
+  xy: 803, 10
+  size: 213, 116
+  orig: 267, 140
+  offset: 35, 13
+  index: -1
+fly0006
+  rotate: false
+  xy: 580, 4
+  size: 221, 122
+  orig: 267, 140
+  offset: 22, 12
+  index: -1
+fly0008
+  rotate: false
+  xy: 215, 2
+  size: 210, 116
+  orig: 267, 140
+  offset: 37, 13
+  index: -1
+weiba2
+  rotate: true
+  xy: 918, 384
+  size: 139, 82
+  orig: 139, 82
+  offset: 0, 0
+  index: -1
+weiba5
+  rotate: true
+  xy: 923, 785
+  size: 232, 94
+  orig: 232, 94
+  offset: 0, 0
+  index: -1
+weiba6
+  rotate: false
+  xy: 427, 15
+  size: 149, 103
+  orig: 150, 104
+  offset: 0, 0
+  index: -1
+youci
+  rotate: false
+  xy: 918, 525
+  size: 98, 207
+  orig: 98, 207
+  offset: 0, 0
+  index: -1
+
+fenghuang3.png
+size: 880,880
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk1bomb0001
+  rotate: false
+  xy: 401, 491
+  size: 102, 118
+  orig: 528, 528
+  offset: 214, 204
+  index: -1
+atk1bomb0006
+  rotate: false
+  xy: 458, 217
+  size: 232, 197
+  orig: 528, 528
+  offset: 142, 167
+  index: -1
+atk1bomb0008
+  rotate: true
+  xy: 666, 26
+  size: 189, 150
+  orig: 528, 528
+  offset: 144, 188
+  index: -1
+atk1bomb0009
+  rotate: false
+  xy: 257, 384
+  size: 118, 113
+  orig: 528, 528
+  offset: 204, 216
+  index: -1
+fly0004
+  rotate: true
+  xy: 692, 221
+  size: 193, 116
+  orig: 267, 140
+  offset: 50, 13
+  index: -1
+tou
+  rotate: true
+  xy: 262, 499
+  size: 110, 137
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+weiba3
+  rotate: true
+  xy: 774, 442
+  size: 243, 83
+  orig: 243, 85
+  offset: 0, 1
+  index: -1
+weiba4
+  rotate: true
+  xy: 772, 687
+  size: 191, 106
+  orig: 193, 106
+  offset: 1, 0
+  index: -1
+xuli0002
+  rotate: true
+  xy: 2, 66
+  size: 269, 225
+  orig: 330, 298
+  offset: 30, 43
+  index: -1
+xuli0003
+  rotate: false
+  xy: 514, 416
+  size: 258, 226
+  orig: 330, 298
+  offset: 36, 38
+  index: -1
+xuli0004
+  rotate: true
+  xy: 229, 86
+  size: 249, 227
+  orig: 330, 298
+  offset: 41, 35
+  index: -1
+xuli0005
+  rotate: false
+  xy: 514, 644
+  size: 256, 234
+  orig: 330, 298
+  offset: 48, 31
+  index: -1
+xuli0008
+  rotate: false
+  xy: 2, 605
+  size: 258, 273
+  orig: 330, 298
+  offset: 38, 13
+  index: -1
+xuli0009
+  rotate: false
+  xy: 262, 611
+  size: 250, 267
+  orig: 330, 298
+  offset: 42, 16
+  index: -1
+xuli0010
+  rotate: true
+  xy: 2, 337
+  size: 266, 253
+  orig: 330, 298
+  offset: 33, 25
+  index: -1
+zuoci
+  rotate: true
+  xy: 458, 23
+  size: 192, 206
+  orig: 193, 206
+  offset: 1, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+skeleton.png
+size: 284,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chengsebaozha (1)
+  rotate: false
+  xy: 237, 23
+  size: 23, 25
+  orig: 150, 150
+  offset: 64, 59
+  index: -1
+chengsebaozha (11)
+  rotate: false
+  xy: 204, 192
+  size: 71, 90
+  orig: 150, 150
+  offset: 40, 26
+  index: -1
+chengsebaozha (12)
+  rotate: true
+  xy: 101, 16
+  size: 69, 86
+  orig: 150, 150
+  offset: 42, 29
+  index: -1
+chengsebaozha (14)
+  rotate: true
+  xy: 204, 123
+  size: 67, 78
+  orig: 150, 150
+  offset: 43, 34
+  index: -1
+chengsebaozha (16)
+  rotate: true
+  xy: 2, 2
+  size: 62, 74
+  orig: 150, 150
+  offset: 46, 35
+  index: -1
+chengsebaozha (18)
+  rotate: true
+  xy: 189, 12
+  size: 36, 46
+  orig: 150, 150
+  offset: 52, 49
+  index: -1
+chengsebaozha (2)
+  rotate: true
+  xy: 198, 50
+  size: 71, 76
+  orig: 150, 150
+  offset: 35, 29
+  index: -1
+chengsebaozha (3)
+  rotate: true
+  xy: 102, 87
+  size: 88, 94
+  orig: 150, 150
+  offset: 27, 23
+  index: -1
+chengsebaozha (5)
+  rotate: false
+  xy: 2, 66
+  size: 97, 105
+  orig: 150, 150
+  offset: 24, 20
+  index: -1
+chengsebaozha (7)
+  rotate: false
+  xy: 2, 173
+  size: 98, 109
+  orig: 150, 150
+  offset: 23, 18
+  index: -1
+chengsebaozha (9)
+  rotate: false
+  xy: 102, 177
+  size: 100, 105
+  orig: 150, 150
+  offset: 22, 19
+  index: -1

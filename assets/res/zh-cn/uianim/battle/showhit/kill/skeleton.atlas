@@ -1,0 +1,13 @@
+
+skeleton.png
+size: 81,81
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jishahuifu
+  rotate: false
+  xy: 2, 58
+  size: 77, 21
+  orig: 79, 21
+  offset: 1, 0
+  index: -1

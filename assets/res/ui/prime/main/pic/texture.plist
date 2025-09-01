@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/main/pic/exp.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{166,469},{71,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{71,28}</string>
+			</dict>
+			<key>ui/prime/main/pic/exp1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{95,315},{329,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{329,50}</string>
+			</dict>
+			<key>ui/prime/main/pic/exp2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{95,367},{321,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{321,43}</string>
+			</dict>
+			<key>ui/prime/main/pic/lv.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{239,469},{46,25}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{46,25}</string>
+			</dict>
+			<key>ui/prime/main/pic/vip.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{95,469},{69,30}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{69,30}</string>
+			</dict>
+			<key>ui/prime/main/pic/chongwu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{287,412},{79,67}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{79,67}</string>
+			</dict>
+			<key>ui/prime/main/pic/duihua1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{426,315},{181,92}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{181,92}</string>
+			</dict>
+			<key>ui/prime/main/pic/close_btn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{356,412},{64,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{64,64}</string>
+			</dict>
+			<key>ui/prime/main/pic/345_.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{271,106}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{271,106}</string>
+			</dict>
+			<key>ui/prime/main/pic/vipdi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{95,412},{148,55}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{148,55}</string>
+			</dict>
+			<key>ui/prime/main/pic/bounty1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{245,412},{16,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{16,16}</string>
+			</dict>
+			<key>ui/prime/main/pic/bounty2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{263,412},{16,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{16,16}</string>
+			</dict>
+			<key>ui/prime/main/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,274},{572,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{572,39}</string>
+			</dict>
+			<key>ui/prime/main/pic/duihua.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,315},{186,92}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{186,92}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{574,502}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>574</integer>
+			<key>height</key>
+			<integer>502</integer>
+		</dict>
+	</dict>
+</plist>

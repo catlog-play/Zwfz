@@ -1,0 +1,21 @@
+<TextureAtlas name="灵魂塔拆出提交" imagePath="texture.png">
+ <SubTexture name="位图 5" x="0" y="414" width="363" height="238"/>
+ <SubTexture name="位图 6" x="1148" y="400" width="388" height="295"/>
+ <SubTexture name="位图 7" x="576" y="0" width="570" height="414"/>
+ <SubTexture name="位图 8" x="1148" y="0" width="462" height="398"/>
+ <SubTexture name="位图 9" x="0" y="0" width="574" height="412"/>
+ <SubTexture name="位图 10" x="1612" y="0" width="434" height="384"/>
+ <SubTexture name="位图 11" x="1612" y="386" width="408" height="372"/>
+ <SubTexture name="位图 12" x="525" y="416" width="281" height="294"/>
+ <SubTexture name="位图 13" x="808" y="416" width="217" height="195"/>
+ <SubTexture name="位图 14" x="365" y="414" width="158" height="155"/>
+ <SubTexture name="位图 15" x="1107" y="697" width="139" height="107"/>
+ <SubTexture name="位图 16" x="365" y="571" width="150" height="129"/>
+ <SubTexture name="位图 17" x="125" y="654" width="150" height="124"/>
+ <SubTexture name="位图 18" x="947" y="694" width="158" height="94"/>
+ <SubTexture name="位图 19" x="808" y="613" width="137" height="141"/>
+ <SubTexture name="位图 20" x="0" y="654" width="123" height="152"/>
+ <SubTexture name="位图 21" x="1027" y="416" width="111" height="139"/>
+ <SubTexture name="位图 22" x="1027" y="557" width="86" height="135"/>
+ <SubTexture name="位图 23" x="277" y="654" width="82" height="98"/>
+</TextureAtlas>

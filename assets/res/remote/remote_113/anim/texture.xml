@@ -1,0 +1,6 @@
+<TextureAtlas name="remote_113_1" imagePath="texture.png">
+ <SubTexture name="xhcvsadgsdrh" x="46" y="69" width="53" height="34"/>
+ <SubTexture name=".cxvsds" x="87" y="0" width="34" height="56"/>
+ <SubTexture name=".cxvsds 副本" x="46" y="0" width="40" height="68"/>
+ <SubTexture name=".cxvsds 副本 2" x="0" y="0" width="45" height="77"/>
+</TextureAtlas>

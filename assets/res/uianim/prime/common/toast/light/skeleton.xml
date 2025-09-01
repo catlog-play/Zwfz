@@ -1,0 +1,36 @@
+<dragonBones name="往上飘的元件" frameRate="30" version="2.3">
+ <armature name="uianim/prime/common/toast/light">
+  <bone name="content">
+   <transform x="0" y="49.3" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="content" parent="content" z="0">
+    <display name="uyxdgkbdzfhsdth" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="10.85" pY="10"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="56" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="content" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="7">
+     <transform x="0" y="49.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="28">
+     <transform x="0" y="-0.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="7">
+     <transform x="0" y="-0.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="1">
+     <transform x="0" y="-50.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="13" displayIndex="-1"/>
+   </timeline>
+   <frame duration="1"/>
+   <frame duration="54"/>
+   <frame duration="1"/>
+  </animation>
+ </armature>
+</dragonBones>

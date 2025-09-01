@@ -1,0 +1,48 @@
+
+skeleton.png
+size: 134,134
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yc1
+  rotate: false
+  xy: 100, 29
+  size: 28, 36
+  orig: 28, 37
+  offset: 0, 1
+  index: -1
+yc2
+  rotate: true
+  xy: 2, 10
+  size: 46, 59
+  orig: 46, 59
+  offset: 0, 0
+  index: -1
+yc3
+  rotate: false
+  xy: 62, 67
+  size: 53, 65
+  orig: 53, 65
+  offset: 0, 0
+  index: -1
+yc4
+  rotate: false
+  xy: 2, 58
+  size: 58, 74
+  orig: 58, 74
+  offset: 0, 0
+  index: -1
+yc5
+  rotate: false
+  xy: 63, 9
+  size: 35, 56
+  orig: 36, 57
+  offset: 1, 1
+  index: -1
+yc6
+  rotate: false
+  xy: 117, 92
+  size: 15, 40
+  orig: 15, 40
+  offset: 0, 0
+  index: -1

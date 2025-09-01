@@ -1,0 +1,132 @@
+
+buff.png
+size: 488,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cibangqiu0001
+  rotate: false
+  xy: 330, 103
+  size: 71, 73
+  orig: 210, 210
+  offset: 68, 65
+  index: -1
+cibangqiu0002
+  rotate: false
+  xy: 2, 280
+  size: 206, 206
+  orig: 210, 210
+  offset: 1, 3
+  index: -1
+cibangqiu0003
+  rotate: false
+  xy: 349, 359
+  size: 126, 127
+  orig: 210, 210
+  offset: 42, 41
+  index: -1
+cibangqiu0004
+  rotate: false
+  xy: 2, 2
+  size: 129, 130
+  orig: 210, 210
+  offset: 40, 40
+  index: -1
+cibangqiu0005
+  rotate: false
+  xy: 210, 348
+  size: 137, 138
+  orig: 210, 210
+  offset: 36, 36
+  index: -1
+cibangqiu0006
+  rotate: false
+  xy: 2, 134
+  size: 144, 144
+  orig: 210, 210
+  offset: 33, 33
+  index: -1
+cibangqiu0007
+  rotate: false
+  xy: 243, 90
+  size: 85, 77
+  orig: 210, 210
+  offset: 64, 65
+  index: -1
+cibangqiu0008
+  rotate: false
+  xy: 133, 12
+  size: 88, 81
+  orig: 210, 210
+  offset: 62, 63
+  index: -1
+cibangqiuheidi
+  rotate: false
+  xy: 148, 171
+  size: 96, 96
+  orig: 129, 132
+  offset: 13, 22
+  index: -1
+kongjubuff0001
+  rotate: false
+  xy: 148, 95
+  size: 93, 74
+  orig: 117, 99
+  offset: 7, 15
+  index: -1
+kongjubuff0002
+  rotate: true
+  xy: 246, 169
+  size: 98, 74
+  orig: 117, 99
+  offset: 4, 14
+  index: -1
+kongjubuff0003
+  rotate: false
+  xy: 210, 269
+  size: 101, 77
+  orig: 117, 99
+  offset: 4, 12
+  index: -1
+kongjubuff0004
+  rotate: true
+  xy: 398, 178
+  size: 85, 71
+  orig: 117, 99
+  offset: 13, 16
+  index: -1
+kongjubuff0005
+  rotate: true
+  xy: 223, 2
+  size: 86, 73
+  orig: 117, 99
+  offset: 13, 15
+  index: -1
+kongjubuff0006
+  rotate: true
+  xy: 322, 178
+  size: 90, 74
+  orig: 117, 99
+  offset: 12, 15
+  index: -1
+kongjubuff0007
+  rotate: false
+  xy: 313, 270
+  size: 92, 76
+  orig: 117, 99
+  offset: 11, 13
+  index: -1
+kongjubuff0008
+  rotate: true
+  xy: 407, 265
+  size: 92, 72
+  orig: 117, 99
+  offset: 10, 17
+  index: -1
+kongjubuff0009
+  rotate: true
+  xy: 298, 2
+  size: 86, 73
+  orig: 117, 99
+  offset: 11, 15
+  index: -1

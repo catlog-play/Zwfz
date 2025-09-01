@@ -1,0 +1,3 @@
+<TextureAtlas name="maxbackground" imagePath="texture.png">
+ <SubTexture name="adtsfydxucfgh" x="0" y="0" width="132" height="101"/>
+</TextureAtlas>

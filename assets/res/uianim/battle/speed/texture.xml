@@ -1,0 +1,4 @@
+<TextureAtlas name="加速按钮动画" imagePath="texture.png">
+ <SubTexture name="dfgadsfh" x="0" y="0" width="77" height="51"/>
+ <SubTexture name="jcbdmf;adrh" x="0" y="53" width="55" height="66"/>
+</TextureAtlas>

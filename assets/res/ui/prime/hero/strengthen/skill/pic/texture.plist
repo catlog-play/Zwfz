@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/strengthen/skill/pic/02.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,398},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/skill/pic/hengtiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{103,1},{495,2}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{495,2}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/skill/pic/012.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,440},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/skill/pic/sp.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,482},{44,23}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,23}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/skill/pic/xing-an.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{43,398},{38,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{38,37}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/skill/pic/X.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{43,438},{21,18}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{21,18}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/skill/pic/up-di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,324},{72,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{72,72}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/skill/pic/di00.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{321,100}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{321,100}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{106,506}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>106</integer>
+			<key>height</key>
+			<integer>506</integer>
+		</dict>
+	</dict>
+</plist>

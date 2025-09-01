@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/battle/ending/arena/best/pic/234.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{872,1},{180,110}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{180,110}</string>
+			</dict>
+			<key>ui/battle/ending/arena/best/pic/436.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{644,1},{181,226}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{181,226}</string>
+			</dict>
+			<key>ui/battle/ending/arena/best/pic/4567.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{641,269}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{641,269}</string>
+			</dict>
+			<key>ui/battle/ending/arena/best/pic/asdf.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{984,1},{21,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{21,37}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{1022,271}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1022</integer>
+			<key>height</key>
+			<integer>271</integer>
+		</dict>
+	</dict>
+</plist>

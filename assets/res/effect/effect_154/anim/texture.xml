@@ -1,0 +1,27 @@
+<TextureAtlas name="贪狼大招" imagePath="texture.png">
+ <SubTexture name="hs8giadfbsrtuh" x="0" y="528" width="324" height="88"/>
+ <SubTexture name="hxf8shfbsdth" x="0" y="435" width="337" height="91"/>
+ <SubTexture name="j9idxfvbsdtj" x="326" y="582" width="352" height="87"/>
+ <SubTexture name="u89jfbsdh" x="352" y="419" width="369" height="83"/>
+ <SubTexture name="j8imfbdfgjghjm" x="339" y="504" width="381" height="76"/>
+ <SubTexture name="jhcigjdfbdfy" x="294" y="739" width="400" height="67"/>
+ <SubTexture name="n7ubcxnsfth" x="294" y="671" width="407" height="66"/>
+ <SubTexture name="hscbasdrhtd" x="0" y="941" width="136" height="80"/>
+ <SubTexture name="uxcibxfsdh" x="220" y="808" width="203" height="169"/>
+ <SubTexture name="jk9xcjfbsdfh" x="0" y="618" width="218" height="189"/>
+ <SubTexture name="j89xcjbsdhth" x="726" y="233" width="235" height="221"/>
+ <SubTexture name="jk9jxcblsdrh" x="726" y="0" width="244" height="231"/>
+ <SubTexture name="j89 amsdbsdrg" x="723" y="456" width="199" height="229"/>
+ <SubTexture name="uxicvkdsrth" x="703" y="687" width="199" height="194"/>
+ <SubTexture name="j8dfjgsdrdh" x="596" y="883" width="228" height="79"/>
+ <SubTexture name="ujx9dgsedf" x="0" y="809" width="202" height="130"/>
+ <SubTexture name="uj8xchbsdfdh" x="826" y="883" width="130" height="172"/>
+ <SubTexture name="kcibadkfhser" x="924" y="456" width="78" height="178"/>
+ <SubTexture name="ujcvguyhajere" x="220" y="618" width="72" height="140"/>
+ <SubTexture name="xcvoashftj" x="0" y="253" width="350" height="180"/>
+ <SubTexture name="us8dgjdsfbsdt" x="373" y="0" width="351" height="253"/>
+ <SubTexture name="j89dfngdfdt" x="0" y="0" width="371" height="251"/>
+ <SubTexture name="hxc8iedreg" x="352" y="255" width="304" height="162"/>
+ <SubTexture name="dasdasdvcsd" x="425" y="808" width="169" height="169"/>
+ <SubTexture name="dasdasda" x="924" y="636" width="78" height="78"/>
+</TextureAtlas>

@@ -1,0 +1,136 @@
+<dragonBones name="uianim/prime/hero/ability/max" frameRate="30" version="2.3">
+ <armature name="uianim/prime/hero/ability/max">
+  <bone name="afgdfafd">
+   <transform x="-2" y="-2" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="aesrxutcivb">
+   <transform x="-2" y="-2" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="aesrxutcivb_0">
+   <transform x="-1.8" y="9.95" skX="0" skY="0" scX="1.11" scY="0.99"/>
+  </bone>
+  <skin name="default">
+   <slot name="afgdfafd" parent="afgdfafd" z="0">
+    <display name="afgdfafd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="27" pY="11"/>
+    </display>
+   </slot>
+   <slot name="aesrxutcivb" parent="aesrxutcivb" z="1">
+    <display name="aesrxutcivb" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="aesrxutcivb_0" parent="aesrxutcivb_0" z="2">
+    <display name="aesrxutcivb" type="armature">
+     <transform x="-0.2" y="-11.05" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="62" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="afgdfafd" scale="1" offset="0">
+    <frame z="0" duration="31">
+     <transform x="-2" y="-2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="-2" y="9.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="-11.2"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-2" y="10.45" skX="0" skY="0" scX="1" scY="0.84" pX="0" pY="-11.25"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-2" y="9.25" skX="0" skY="0" scX="1" scY="1.26" pX="0" pY="-11.25"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-2" y="9.15" skX="0" skY="0" scX="1" scY="0.93" pX="0" pY="-11.15"/>
+    </frame>
+    <frame z="0" duration="18">
+     <transform x="-2" y="9.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="-11.2"/>
+    </frame>
+   </timeline>
+   <timeline name="aesrxutcivb" scale="1" offset="0">
+    <frame z="1" duration="31">
+     <transform x="-2" y="-2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9" skX="0" skY="0" scX="1" scY="1" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9.3" skX="0" skY="0" scX="1" scY="0.96" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9.65" skX="0" skY="0" scX="1" scY="0.92" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9.95" skX="0" skY="0" scX="1" scY="0.88" pX="-0.2" pY="-10.95"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="10.25" skX="0" skY="0" scX="1" scY="0.84" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9.8" skX="0" skY="0" scX="1" scY="0.98" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9.4" skX="0" skY="0" scX="1" scY="1.12" pX="-0.2" pY="-11.05"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="8.95" skX="0" skY="0" scX="1" scY="1.26" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="8.9" skX="0" skY="0" scX="1" scY="1.15" pX="-0.2" pY="-10.95"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9" skX="0" skY="0" scX="1" scY="1.04" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9" skX="0" skY="0" scX="1" scY="0.93" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9" skX="0" skY="0" scX="1" scY="0.95" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-1.8" y="9" skX="0" skY="0" scX="1" scY="0.98" pX="-0.2" pY="-11"/>
+    </frame>
+    <frame z="1" duration="18">
+     <transform x="-1.8" y="9" skX="0" skY="0" scX="1" scY="1" pX="-0.2" pY="-11"/>
+    </frame>
+   </timeline>
+   <timeline name="aesrxutcivb_0" scale="1" offset="0">
+    <frame duration="35" displayIndex="-1"/>
+    <frame z="2" tweenEasing="0" duration="3">
+     <transform x="-1.8" y="9.95" skX="0" skY="0" scX="1.11" scY="0.99" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="-1.8" y="9.95" skX="0" skY="0" scX="1.17" scY="1.1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="23" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="aesrxutcivb">
+  <bone name="图层 1">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0" blendMode="add">
+    <display name="afgdfafd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="27" pY="11"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="unnamed" fadeInTime="0" duration="21" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="10">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="10">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="65" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

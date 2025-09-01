@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>FirstCross</key>
+  <string>battle.model.pub.mob.condition.FirstCrossMobCondition</string>
+  <key>LastCross</key>
+  <string>battle.model.pub.mob.condition.LastCrossMobCondition</string>
+  <key>MonsterDie</key>
+  <string>battle.model.pub.mob.condition.MonsterDieMobCondition</string>
+  <key>RoundClear</key>
+  <string>battle.model.pub.mob.condition.RoundClearMobCondition</string>
+  <key>TimeLeft</key>
+  <string>battle.model.pub.mob.condition.TimeLeftMobCondition</string>
+  <key>CostTime</key>
+  <string>battle.model.pub.mob.condition.CostTimeMobCondition</string>
+  <key>NoRunningRound</key>
+  <string>battle.model.pub.mob.condition.NoRunningRoundMobCondition</string>
+</dict>
+</plist>

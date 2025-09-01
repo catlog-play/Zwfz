@@ -1,0 +1,132 @@
+
+skeleton.png
+size: 975,975
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bossxin10001
+  rotate: false
+  xy: 388, 517
+  size: 191, 224
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10002
+  rotate: false
+  xy: 774, 551
+  size: 191, 205
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10003
+  rotate: false
+  xy: 581, 751
+  size: 191, 222
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10004
+  rotate: false
+  xy: 195, 506
+  size: 191, 230
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10005
+  rotate: false
+  xy: 2, 723
+  size: 191, 250
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10006
+  rotate: false
+  xy: 774, 758
+  size: 191, 215
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10007
+  rotate: false
+  xy: 195, 738
+  size: 191, 235
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10008
+  rotate: false
+  xy: 388, 743
+  size: 191, 230
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10009
+  rotate: false
+  xy: 388, 297
+  size: 191, 218
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10010
+  rotate: false
+  xy: 195, 53
+  size: 191, 219
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10011
+  rotate: false
+  xy: 2, 234
+  size: 191, 235
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10012
+  rotate: false
+  xy: 581, 532
+  size: 191, 217
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10013
+  rotate: false
+  xy: 388, 83
+  size: 191, 212
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10014
+  rotate: false
+  xy: 581, 114
+  size: 191, 204
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10015
+  rotate: false
+  xy: 2, 2
+  size: 191, 230
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10016
+  rotate: false
+  xy: 2, 471
+  size: 191, 250
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10017
+  rotate: false
+  xy: 581, 320
+  size: 191, 210
+  orig: 250, 250
+  offset: 32, 0
+  index: -1
+bossxin10018
+  rotate: false
+  xy: 195, 274
+  size: 191, 230
+  orig: 250, 250
+  offset: 32, 0
+  index: -1

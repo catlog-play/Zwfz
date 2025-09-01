@@ -1,0 +1,45 @@
+<TextureAtlas name="斯拉远程导图" imagePath="texture.png">
+ <SubTexture name="ssss eee e 381" x="1966" y="568" width="74" height="157"/>
+ <SubTexture name="ssss eee e 382" x="1966" y="389" width="81" height="178"/>
+ <SubTexture name="ssss eee e 383" x="578" y="1008" width="85" height="182"/>
+ <SubTexture name="ssss eee e 384" x="1850" y="1052" width="86" height="162"/>
+ <SubTexture name="ssss eee e 385" x="1937" y="1052" width="88" height="143"/>
+ <SubTexture name="shape 1" x="374" y="0" width="373" height="307"/>
+ <SubTexture name="shape 3" x="394" y="959" width="183" height="236"/>
+ <SubTexture name="shape 13" x="1748" y="752" width="260" height="299"/>
+ <SubTexture name="shape 27" x="0" y="648" width="277" height="299"/>
+ <SubTexture name="shape 43" x="335" y="640" width="285" height="318"/>
+ <SubTexture name="shape 59" x="1454" y="623" width="293" height="324"/>
+ <SubTexture name="shape 73" x="722" y="626" width="292" height="324"/>
+ <SubTexture name="重复项目文件夹/dasd" x="664" y="1184" width="145" height="97"/>
+ <SubTexture name="重复项目文件夹/savzxcas" x="1430" y="948" width="244" height="240"/>
+ <SubTexture name="重复项目文件夹/dsakdasdasd" x="1292" y="914" width="136" height="348"/>
+ <SubTexture name="重复项目文件夹/dasjdasdasd" x="1826" y="376" width="138" height="374"/>
+ <SubTexture name="重复项目文件夹/dsajdasdsa" x="1153" y="914" width="137" height="368"/>
+ <SubTexture name="重复项目文件夹/dasdasdavzxvczxc" x="1837" y="0" width="138" height="374"/>
+ <SubTexture name="重复项目文件夹/dfashjvkdvc" x="1015" y="914" width="136" height="374"/>
+ <SubTexture name="重复项目文件夹/dashvjkzxl" x="200" y="948" width="108" height="360"/>
+ <SubTexture name="重复项目文件夹/fsajdfasdasd" x="621" y="640" width="98" height="366"/>
+ <SubTexture name="重复项目文件夹/dsajdasdasd 副本 2" x="310" y="959" width="82" height="362"/>
+ <SubTexture name="重复项目文件夹/dsajdsadasdvczxc" x="1977" y="0" width="66" height="348"/>
+ <SubTexture name="shape 5" x="0" y="948" width="199" height="301"/>
+ <SubTexture name="shape 17" x="0" y="317" width="334" height="330"/>
+ <SubTexture name="shape 33" x="1110" y="0" width="352" height="326"/>
+ <SubTexture name="shape 49" x="1463" y="306" width="362" height="316"/>
+ <SubTexture name="shape 65" x="748" y="0" width="361" height="318"/>
+ <SubTexture name="shape 79" x="1071" y="327" width="365" height="271"/>
+ <SubTexture name="shape 91" x="0" y="0" width="373" height="315"/>
+ <SubTexture name="重复项目文件夹/shape 101" x="1463" y="0" width="373" height="305"/>
+ <SubTexture name="元件 1" x="1676" y="1052" width="173" height="224"/>
+ <SubTexture name="元件 2" x="1071" y="599" width="309" height="314"/>
+ <SubTexture name="元件 3" x="374" y="308" width="347" height="331"/>
+ <SubTexture name="元件 4" x="722" y="319" width="348" height="306"/>
+ <SubTexture name="ffff 125" x="1015" y="626" width="44" height="15"/>
+ <SubTexture name="ffff 126" x="1381" y="639" width="58" height="18"/>
+ <SubTexture name="ffff 127" x="1748" y="623" width="64" height="19"/>
+ <SubTexture name="ffff 128" x="1977" y="370" width="67" height="18"/>
+ <SubTexture name="ffff 129" x="1977" y="350" width="69" height="19"/>
+ <SubTexture name="ffff 130" x="1381" y="599" width="73" height="19"/>
+ <SubTexture name="ffff 131" x="1381" y="619" width="72" height="19"/>
+ <SubTexture name="dsajdklasdasd" x="721" y="951" width="231" height="231"/>
+</TextureAtlas>

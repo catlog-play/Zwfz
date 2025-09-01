@@ -1,0 +1,16 @@
+<TextureAtlas name="贝尔大招龙骨" imagePath="texture.png">
+ <SubTexture name="hxdgssxrg" x="0" y="870" width="202" height="160"/>
+ <SubTexture name="xcbvsdfdf" x="668" y="768" width="189" height="183"/>
+ <SubTexture name="vhsdjfhas" x="470" y="768" width="196" height="212"/>
+ <SubTexture name="sjdvasdgeqrg" x="0" y="0" width="352" height="356"/>
+ <SubTexture name="sprite 4" x="254" y="768" width="215" height="215"/>
+ <SubTexture name="fghjkl" x="354" y="256" width="252" height="254"/>
+ <SubTexture name="dfjkl" x="0" y="358" width="252" height="254"/>
+ <SubTexture name="fghjkl;fshj" x="608" y="0" width="252" height="254"/>
+ <SubTexture name="dfgjkl;'" x="0" y="614" width="252" height="254"/>
+ <SubTexture name="fgfdhl;'" x="608" y="256" width="252" height="254"/>
+ <SubTexture name="fdsghjfglh;" x="254" y="512" width="252" height="254"/>
+ <SubTexture name="fghjkl;" x="762" y="512" width="252" height="254"/>
+ <SubTexture name="fghjklj;" x="354" y="0" width="252" height="254"/>
+ <SubTexture name="dfghjkl;" x="508" y="512" width="252" height="254"/>
+</TextureAtlas>

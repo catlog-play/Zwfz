@@ -1,0 +1,29 @@
+<dragonBones name="button" frameRate="30" version="2.3">
+ <armature name="button">
+  <bone name="图层 1">
+   <transform x="-0.95" y="-2" skX="0" skY="0" scX="0.35" scY="0.35"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0" blendMode="add">
+    <display name="a5sdfyug" type="image">
+     <transform x="-6.55" y="0.6" skX="0" skY="0" scX="1" scY="1" pX="95.5" pY="34.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="1" fadeInTime="0" duration="9" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-0.95" y="-2" skX="0" skY="0" scX="0.35" scY="0.35" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="-1" y="-2" skX="0" skY="0" scX="1.18" scY="1.18" pX="0.05" pY="-0.1"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-0.9" y="-2" skX="0" skY="0" scX="1.27" scY="1.27" pX="0.05" pY="-0.05"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

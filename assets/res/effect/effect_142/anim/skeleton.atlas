@@ -1,0 +1,118 @@
+
+skeleton.png
+size: 626,626
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuansongmen0001
+  rotate: true
+  xy: 150, 396
+  size: 41, 59
+  orig: 202, 250
+  offset: 88, 91
+  index: -1
+chuansongmen0002
+  rotate: false
+  xy: 542, 331
+  size: 74, 98
+  orig: 202, 250
+  offset: 84, 82
+  index: -1
+chuansongmen0003
+  rotate: false
+  xy: 329, 440
+  size: 163, 184
+  orig: 202, 250
+  offset: 31, 40
+  index: -1
+chuansongmen0004
+  rotate: false
+  xy: 233, 181
+  size: 38, 42
+  orig: 202, 250
+  offset: 91, 91
+  index: -1
+chuansongmen0005
+  rotate: false
+  xy: 2, 12
+  size: 127, 156
+  orig: 202, 250
+  offset: 50, 52
+  index: -1
+chuansongmen0006
+  rotate: false
+  xy: 150, 439
+  size: 177, 185
+  orig: 202, 250
+  offset: 1, 32
+  index: -1
+chuansongmen0007
+  rotate: false
+  xy: 494, 431
+  size: 130, 193
+  orig: 202, 250
+  offset: 41, 17
+  index: -1
+chuansongmen0009
+  rotate: false
+  xy: 2, 170
+  size: 126, 220
+  orig: 202, 250
+  offset: 43, 16
+  index: -1
+chuansongmen0010
+  rotate: false
+  xy: 2, 392
+  size: 146, 232
+  orig: 202, 250
+  offset: 30, 7
+  index: -1
+chuansongmen0011
+  rotate: false
+  xy: 130, 178
+  size: 101, 212
+  orig: 202, 250
+  offset: 57, 16
+  index: -1
+chuansongmen0012
+  rotate: false
+  xy: 233, 225
+  size: 101, 212
+  orig: 202, 250
+  offset: 57, 16
+  index: -1
+chuansongmen0013
+  rotate: false
+  xy: 336, 226
+  size: 101, 212
+  orig: 202, 250
+  offset: 57, 16
+  index: -1
+chuansongmen0014
+  rotate: false
+  xy: 439, 217
+  size: 101, 212
+  orig: 202, 250
+  offset: 57, 16
+  index: -1
+chuansongmen0015
+  rotate: true
+  xy: 131, 75
+  size: 101, 212
+  orig: 202, 250
+  offset: 57, 16
+  index: -1
+chuansongmen0016
+  rotate: true
+  xy: 345, 114
+  size: 101, 212
+  orig: 202, 250
+  offset: 57, 16
+  index: -1
+chuansongmen0017
+  rotate: true
+  xy: 345, 11
+  size: 101, 212
+  orig: 202, 250
+  offset: 57, 16
+  index: -1

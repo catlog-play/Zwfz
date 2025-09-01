@@ -1,0 +1,5 @@
+<TextureAtlas name="技能升级小动画(导图)" imagePath="texture.png">
+ <SubTexture name="ygvahsdgsdg" x="0" y="0" width="312" height="312"/>
+ <SubTexture name="hbcxvbjsdvaerg" x="314" y="0" width="175" height="229"/>
+ <SubTexture name="dfhdvnzdkxfcaserg" x="314" y="231" width="140" height="217"/>
+</TextureAtlas>

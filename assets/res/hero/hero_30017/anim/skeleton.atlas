@@ -1,0 +1,153 @@
+
+skeleton.png
+size: 141,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+touying
+  rotate: false
+  xy: 76, 119
+  size: 49, 20
+  orig: 66, 24
+  offset: 9, 3
+  index: -1
+xiaomonv_0000_-----17
+  rotate: false
+  xy: 74, 19
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+xiaomonv_0001_-----1
+  rotate: false
+  xy: 2, 18
+  size: 47, 53
+  orig: 47, 53
+  offset: 0, 0
+  index: -1
+xiaomonv_0002_-----3
+  rotate: false
+  xy: 92, 43
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+xiaomonv_0003_-----20
+  rotate: false
+  xy: 127, 119
+  size: 10, 20
+  orig: 10, 20
+  offset: 0, 0
+  index: -1
+xiaomonv_0004_-----4
+  rotate: true
+  xy: 47, 7
+  size: 8, 17
+  orig: 8, 17
+  offset: 0, 0
+  index: -1
+xiaomonv_0005_-----8
+  rotate: false
+  xy: 51, 26
+  size: 21, 45
+  orig: 21, 45
+  offset: 0, 0
+  index: -1
+xiaomonv_0006_-----10
+  rotate: true
+  xy: 76, 66
+  size: 21, 32
+  orig: 21, 32
+  offset: 0, 0
+  index: -1
+xiaomonv_0007_-----18
+  rotate: true
+  xy: 51, 17
+  size: 7, 20
+  orig: 7, 20
+  offset: 0, 0
+  index: -1
+xiaomonv_0008_-----9
+  rotate: true
+  xy: 29, 3
+  size: 13, 16
+  orig: 13, 17
+  offset: 0, 1
+  index: -1
+xiaomonv_0009_---6------2
+  rotate: false
+  xy: 2, 73
+  size: 72, 66
+  orig: 72, 66
+  offset: 0, 0
+  index: -1
+xiaomonv_0011_-----15
+  rotate: true
+  xy: 127, 72
+  size: 25, 11
+  orig: 25, 11
+  offset: 0, 0
+  index: -1
+xiaomonv_0012_-----14
+  rotate: false
+  xy: 76, 89
+  size: 32, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+xiaomonv_0013_-----16
+  rotate: false
+  xy: 74, 37
+  size: 16, 27
+  orig: 16, 27
+  offset: 0, 0
+  index: -1
+xiaomonv_0014_-----12
+  rotate: true
+  xy: 110, 99
+  size: 18, 29
+  orig: 18, 29
+  offset: 0, 0
+  index: -1
+xiaomonv_0015_-----11
+  rotate: false
+  xy: 92, 21
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+xiaomonv_0016_-----6
+  rotate: false
+  xy: 110, 67
+  size: 15, 30
+  orig: 15, 30
+  offset: 0, 0
+  index: -1
+xiaomonv_0017_-----19
+  rotate: true
+  xy: 92, 13
+  size: 6, 16
+  orig: 6, 16
+  offset: 0, 0
+  index: -1
+xiaomonv_0018_-----7
+  rotate: true
+  xy: 17, 2
+  size: 14, 10
+  orig: 14, 10
+  offset: 0, 0
+  index: -1
+xiaomonv_0019_-----5
+  rotate: false
+  xy: 115, 44
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+xiaomonv_0020_-----2
+  rotate: true
+  xy: 2, 2
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1

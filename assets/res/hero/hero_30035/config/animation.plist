@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>type</key>
+		<integer>5</integer>
+		<key>path</key>
+		<string>hero/hero_%i/anim/skeleton</string>
+		<key>sources</key>
+		<array>
+			<dict>
+				<key>action</key>
+				<string>zl1</string>
+				<key>id</key>
+				<integer>1</integer>
+				<key>remark</key>
+				<string>Stand</string>
+				<key>loop</key>
+				<true/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>3</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>zl2</string>
+				<key>id</key>
+				<integer>2</integer>
+				<key>remark</key>
+				<string>Stand</string>
+				<key>loop</key>
+				<true/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>3</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>zl3</string>
+				<key>id</key>
+				<integer>3</integer>
+				<key>remark</key>
+				<string>Stand</string>
+				<key>loop</key>
+				<true/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>3</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>zl4</string>
+				<key>id</key>
+				<integer>4</integer>
+				<key>remark</key>
+				<string>Stand</string>
+				<key>loop</key>
+				<true/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>3</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>hit1</string>
+				<key>id</key>
+				<integer>9</integer>
+				<key>remark</key>
+				<string>Hit</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>19</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>hit2</string>
+				<key>id</key>
+				<integer>10</integer>
+				<key>remark</key>
+				<string>Hit</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>19</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>hit3</string>
+				<key>id</key>
+				<integer>11</integer>
+				<key>remark</key>
+				<string>Hit</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>19</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>hit4</string>
+				<key>id</key>
+				<integer>12</integer>
+				<key>remark</key>
+				<string>Hit</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>19</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>die4</string>
+				<key>id</key>
+				<integer>17</integer>
+				<key>remark</key>
+				<string>Die</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>51</integer>
+			</dict>
+		</array>
+		<key>fusions</key>
+		<array />
+	</dict>
+</plist>

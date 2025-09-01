@@ -1,0 +1,15 @@
+<TextureAtlas name="潘多拉 第二形态 技能光效" imagePath="texture.png">
+ <SubTexture name="位图 1" x="0" y="82" width="97" height="30"/>
+ <SubTexture name="syrxutcivb" x="179" y="112" width="74" height="34"/>
+ <SubTexture name="rdtuyfgh" x="99" y="112" width="78" height="40"/>
+ <SubTexture name="sxtdcyvbn" x="108" y="154" width="50" height="40"/>
+ <SubTexture name="srxtucghj" x="0" y="114" width="52" height="42"/>
+ <SubTexture name="syrudifug" x="179" y="148" width="52" height="40"/>
+ <SubTexture name="zrxtcyvb" x="54" y="154" width="52" height="40"/>
+ <SubTexture name="sdfghfjg" x="235" y="0" width="18" height="27"/>
+ <SubTexture name="dxfycghvb" x="234" y="64" width="21" height="27"/>
+ <SubTexture name="sxdcfvg" x="54" y="114" width="23" height="33"/>
+ <SubTexture name="esrtdyfgh" x="120" y="0" width="113" height="62"/>
+ <SubTexture name="wsrdytfgh" x="0" y="0" width="118" height="80"/>
+ <SubTexture name="fdgjk" x="120" y="64" width="112" height="46"/>
+</TextureAtlas>

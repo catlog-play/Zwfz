@@ -1,0 +1,146 @@
+
+skeleton.png
+size: 485,485
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk2/BUFF3/3_08
+  rotate: true
+  xy: 232, 21
+  size: 140, 35
+  orig: 143, 98
+  offset: 1, 26
+  index: -1
+atk2/BUFF3/3_09
+  rotate: false
+  xy: 269, 114
+  size: 135, 54
+  orig: 143, 98
+  offset: 7, 16
+  index: -1
+atk2/BUFF3/3_10
+  rotate: true
+  xy: 408, 354
+  size: 129, 70
+  orig: 143, 98
+  offset: 8, 8
+  index: -1
+atk2/BUFF3/3_11
+  rotate: false
+  xy: 273, 227
+  size: 122, 81
+  orig: 143, 98
+  offset: 14, 4
+  index: -1
+atk2/BUFF3/3_12
+  rotate: false
+  xy: 277, 395
+  size: 129, 88
+  orig: 143, 98
+  offset: 5, 3
+  index: -1
+atk2/BUFF3/3_13
+  rotate: false
+  xy: 2, 137
+  size: 128, 90
+  orig: 143, 98
+  offset: 0, 4
+  index: -1
+atk2/BUFF3/3_14
+  rotate: false
+  xy: 140, 309
+  size: 128, 87
+  orig: 143, 98
+  offset: 0, 4
+  index: -1
+atk2/BUFF3/3_15
+  rotate: false
+  xy: 269, 57
+  size: 134, 55
+  orig: 143, 98
+  offset: 4, 9
+  index: -1
+atk2/BUFF3/3_16
+  rotate: false
+  xy: 269, 170
+  size: 137, 55
+  orig: 143, 98
+  offset: 5, 9
+  index: -1
+atk2/BUFF3/3_17
+  rotate: false
+  xy: 139, 231
+  size: 132, 76
+  orig: 143, 98
+  offset: 10, 5
+  index: -1
+atk2/BUFF3/3_18
+  rotate: false
+  xy: 2, 315
+  size: 136, 83
+  orig: 143, 98
+  offset: 6, 3
+  index: -1
+atk2/BUFF3/3_19
+  rotate: false
+  xy: 2, 400
+  size: 139, 83
+  orig: 143, 98
+  offset: 1, 5
+  index: -1
+atk2/BUFF3/3_20
+  rotate: false
+  xy: 143, 398
+  size: 132, 85
+  orig: 143, 98
+  offset: 0, 7
+  index: -1
+atk2/BUFF3/3_21
+  rotate: true
+  xy: 2, 2
+  size: 133, 77
+  orig: 143, 98
+  offset: 4, 16
+  index: -1
+atk2/BUFF3/3_22
+  rotate: true
+  xy: 81, 5
+  size: 130, 70
+  orig: 143, 98
+  offset: 12, 12
+  index: -1
+atk2/BUFF3/3_23
+  rotate: false
+  xy: 139, 163
+  size: 128, 66
+  orig: 143, 98
+  offset: 13, 5
+  index: -1
+atk2/BUFF3/3_24
+  rotate: true
+  xy: 153, 45
+  size: 116, 77
+  orig: 143, 98
+  offset: 20, 3
+  index: -1
+atk2/BUFF3/3_25
+  rotate: false
+  xy: 270, 310
+  size: 121, 83
+  orig: 143, 98
+  offset: 12, 4
+  index: -1
+atk2/BUFF3/3_26
+  rotate: true
+  xy: 397, 227
+  size: 125, 85
+  orig: 143, 98
+  offset: 3, 6
+  index: -1
+atk2/BUFF3/3_27
+  rotate: false
+  xy: 2, 229
+  size: 135, 84
+  orig: 143, 98
+  offset: 0, 9
+  index: -1

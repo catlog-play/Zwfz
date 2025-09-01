@@ -1,0 +1,125 @@
+
+skeleton.png
+size: 567,567
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/atk2baozha0001
+  rotate: true
+  xy: 411, 168
+  size: 119, 118
+  orig: 261, 184
+  offset: 63, 33
+  index: -1
+images/atk2baozha0002
+  rotate: true
+  xy: 445, 324
+  size: 111, 98
+  orig: 261, 184
+  offset: 70, 51
+  index: -1
+images/atk2baozha0003
+  rotate: false
+  xy: 469, 480
+  size: 96, 85
+  orig: 261, 184
+  offset: 84, 57
+  index: -1
+images/atk2baozha0004
+  rotate: true
+  xy: 411, 103
+  size: 63, 69
+  orig: 261, 184
+  offset: 104, 54
+  index: -1
+images/atk2baozha0005
+  rotate: false
+  xy: 410, 49
+  size: 54, 52
+  orig: 261, 184
+  offset: 100, 58
+  index: -1
+images/atk2baozha0006
+  rotate: true
+  xy: 469, 437
+  size: 41, 37
+  orig: 261, 184
+  offset: 107, 74
+  index: -1
+images/atk2baozha0007
+  rotate: false
+  xy: 445, 297
+  size: 28, 25
+  orig: 261, 184
+  offset: 116, 78
+  index: -1
+images/atk2baozha0008
+  rotate: false
+  xy: 135, 193
+  size: 14, 14
+  orig: 261, 184
+  offset: 122, 81
+  index: -1
+images/atk2baozha0009
+  rotate: true
+  xy: 153, 12
+  size: 195, 110
+  orig: 261, 184
+  offset: 34, 32
+  index: -1
+images/atk2baozha0010
+  rotate: true
+  xy: 135, 209
+  size: 213, 126
+  orig: 261, 184
+  offset: 25, 29
+  index: -1
+images/atk2baozha0011
+  rotate: false
+  xy: 237, 437
+  size: 230, 128
+  orig: 261, 184
+  offset: 13, 28
+  index: -1
+images/atk2baozha0012
+  rotate: true
+  xy: 2, 182
+  size: 240, 131
+  orig: 261, 184
+  offset: 8, 29
+  index: -1
+images/atk2baozha0013
+  rotate: false
+  xy: 2, 424
+  size: 233, 141
+  orig: 261, 184
+  offset: 14, 24
+  index: -1
+images/atk2baozha0014
+  rotate: true
+  xy: 2, 5
+  size: 175, 149
+  orig: 261, 184
+  offset: 41, 22
+  index: -1
+images/atk2baozha0015
+  rotate: false
+  xy: 263, 289
+  size: 180, 146
+  orig: 261, 184
+  offset: 42, 22
+  index: -1
+images/atk2baozha0016
+  rotate: false
+  xy: 265, 150
+  size: 144, 137
+  orig: 261, 184
+  offset: 54, 30
+  index: -1
+images/atk2baozha0017
+  rotate: false
+  xy: 265, 17
+  size: 143, 131
+  orig: 261, 184
+  offset: 52, 31
+  index: -1

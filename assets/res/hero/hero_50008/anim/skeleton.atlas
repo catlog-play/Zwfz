@@ -1,0 +1,279 @@
+
+skeleton.png
+size: 788,788
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Chilun
+  rotate: false
+  xy: 456, 203
+  size: 77, 141
+  orig: 83, 146
+  offset: 2, 3
+  index: -1
+SUIdian0001
+  rotate: true
+  xy: 758, 215
+  size: 122, 28
+  orig: 140, 84
+  offset: 9, 17
+  index: -1
+SUIdian0002
+  rotate: false
+  xy: 436, 29
+  size: 62, 31
+  orig: 140, 84
+  offset: 39, 16
+  index: -1
+SUIdian0003
+  rotate: false
+  xy: 627, 49
+  size: 129, 33
+  orig: 140, 84
+  offset: 6, 18
+  index: -1
+SUIdian0004
+  rotate: false
+  xy: 436, 2
+  size: 51, 25
+  orig: 140, 84
+  offset: 45, 17
+  index: -1
+SUIdian0005
+  rotate: true
+  xy: 741, 86
+  size: 127, 37
+  orig: 140, 84
+  offset: 7, 18
+  index: -1
+SUIdian0006
+  rotate: true
+  xy: 412, 18
+  size: 102, 22
+  orig: 140, 84
+  offset: 18, 28
+  index: -1
+SUIdian0007
+  rotate: false
+  xy: 2, 13
+  size: 137, 42
+  orig: 140, 84
+  offset: 2, 17
+  index: -1
+SUIdian0008
+  rotate: true
+  xy: 748, 651
+  size: 135, 38
+  orig: 140, 84
+  offset: 3, 19
+  index: -1
+SUIdian0010
+  rotate: true
+  xy: 272, 335
+  size: 87, 24
+  orig: 140, 84
+  offset: 27, 22
+  index: -1
+SUIdian0012
+  rotate: true
+  xy: 748, 568
+  size: 81, 22
+  orig: 140, 84
+  offset: 30, 21
+  index: -1
+SUIdian0013
+  rotate: true
+  xy: 541, 358
+  size: 74, 18
+  orig: 140, 84
+  offset: 33, 26
+  index: -1
+attack2 shijianlun0001
+  rotate: true
+  xy: 640, 510
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0002
+  rotate: true
+  xy: 640, 453
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0003
+  rotate: false
+  xy: 456, 62
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0004
+  rotate: false
+  xy: 513, 61
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0005
+  rotate: false
+  xy: 535, 202
+  size: 55, 142
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0006
+  rotate: false
+  xy: 570, 50
+  size: 55, 150
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0007
+  rotate: true
+  xy: 592, 282
+  size: 55, 147
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0008
+  rotate: true
+  xy: 592, 225
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0009
+  rotate: false
+  xy: 627, 84
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0010
+  rotate: false
+  xy: 582, 485
+  size: 56, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0011
+  rotate: false
+  xy: 684, 84
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0012
+  rotate: true
+  xy: 271, 42
+  size: 55, 139
+  orig: 70, 169
+  offset: 8, 16
+  index: -1
+attack2 shijianlun0013
+  rotate: true
+  xy: 627, 396
+  size: 55, 151
+  orig: 70, 169
+  offset: 8, 4
+  index: -1
+attack2 shijianlun0014
+  rotate: true
+  xy: 627, 339
+  size: 55, 149
+  orig: 70, 169
+  offset: 8, 6
+  index: -1
+chengsejinenglizi0001
+  rotate: false
+  xy: 2, 330
+  size: 268, 92
+  orig: 375, 169
+  offset: 49, 37
+  index: -1
+chengsejinenglizi0002
+  rotate: false
+  xy: 300, 346
+  size: 239, 86
+  orig: 375, 169
+  offset: 78, 40
+  index: -1
+chengsejinenglizi0003
+  rotate: true
+  xy: 2, 57
+  size: 271, 86
+  orig: 375, 169
+  offset: 25, 39
+  index: -1
+chengsejinenglizi0004
+  rotate: true
+  xy: 183, 67
+  size: 261, 86
+  orig: 375, 169
+  offset: 40, 40
+  index: -1
+chengsejinenglizi0005
+  rotate: true
+  xy: 271, 99
+  size: 229, 90
+  orig: 375, 169
+  offset: 58, 46
+  index: -1
+chengsejinenglizi0006
+  rotate: true
+  xy: 363, 122
+  size: 222, 91
+  orig: 375, 169
+  offset: 75, 48
+  index: -1
+chengsejinenglizi0007
+  rotate: false
+  xy: 2, 424
+  size: 296, 101
+  orig: 375, 169
+  offset: 32, 37
+  index: -1
+chengsejinenglizi0008
+  rotate: false
+  xy: 2, 527
+  size: 302, 97
+  orig: 375, 169
+  offset: 55, 37
+  index: -1
+chengsejinenglizi0009
+  rotate: false
+  xy: 306, 533
+  size: 274, 91
+  orig: 375, 169
+  offset: 83, 40
+  index: -1
+chengsejinenglizi0010
+  rotate: true
+  xy: 654, 567
+  size: 219, 92
+  orig: 375, 169
+  offset: 112, 38
+  index: -1
+chengsejinenglizi0011
+  rotate: true
+  xy: 90, 63
+  size: 265, 91
+  orig: 375, 169
+  offset: 49, 39
+  index: -1
+chengsejinenglizi0012
+  rotate: false
+  xy: 306, 434
+  size: 258, 97
+  orig: 375, 169
+  offset: 62, 32
+  index: -1
+guangzhu
+  rotate: false
+  xy: 2, 626
+  size: 650, 160
+  orig: 792, 239
+  offset: 88, 39
+  index: -1

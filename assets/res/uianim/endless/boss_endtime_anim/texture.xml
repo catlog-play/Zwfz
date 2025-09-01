@@ -1,0 +1,8 @@
+<TextureAtlas name="udfxcbisdgjh" imagePath="texture.png">
+ <SubTexture name="ucigasfdgjrkdtdh" x="0" y="38" width="34" height="36"/>
+ <SubTexture name="uj8ucbsdth" x="72" y="0" width="34" height="36"/>
+ <SubTexture name="uug8ixcsdth" x="72" y="38" width="34" height="36"/>
+ <SubTexture name="h7uwikvdfth" x="36" y="38" width="34" height="36"/>
+ <SubTexture name="jifbjckvhdfth" x="0" y="0" width="34" height="36"/>
+ <SubTexture name="xycgvsdfisrth" x="36" y="0" width="34" height="36"/>
+</TextureAtlas>

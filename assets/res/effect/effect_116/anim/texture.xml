@@ -1,0 +1,22 @@
+<TextureAtlas name="大门右被动+大招龙骨光效(导图)" imagePath="texture.png">
+ <SubTexture name="5s1_2_13" x="280" y="374" width="66" height="66"/>
+ <SubTexture name="5s1_2_14" x="140" y="368" width="68" height="68"/>
+ <SubTexture name="5s1_2_15" x="210" y="368" width="68" height="68"/>
+ <SubTexture name="5s1_2_16" x="0" y="368" width="68" height="68"/>
+ <SubTexture name="5s1_2_17" x="70" y="368" width="68" height="68"/>
+ <SubTexture name="5s1_1_0" x="291" y="131" width="127" height="128"/>
+ <SubTexture name="5s1_1_1" x="291" y="0" width="135" height="129"/>
+ <SubTexture name="5s1_1_2" x="152" y="142" width="126" height="123"/>
+ <SubTexture name="5s1_1_3" x="280" y="261" width="106" height="111"/>
+ <SubTexture name="5s1_1_4" x="0" y="272" width="93" height="94"/>
+ <SubTexture name="5s1_1_5" x="428" y="99" width="80" height="79"/>
+ <SubTexture name="5s1_1_6" x="348" y="401" width="64" height="65"/>
+ <SubTexture name="5s1_1_7" x="420" y="180" width="76" height="75"/>
+ <SubTexture name="5s1_1_8" x="124" y="267" width="105" height="99"/>
+ <SubTexture name="5s1_1_9" x="0" y="152" width="122" height="118"/>
+ <SubTexture name="5s1_1_10" x="152" y="0" width="137" height="140"/>
+ <SubTexture name="5s1_1_11" x="0" y="0" width="150" height="150"/>
+ <SubTexture name="5s1_1_12" x="388" y="329" width="70" height="70"/>
+ <SubTexture name="5s1_1_13" x="420" y="257" width="70" height="70"/>
+ <SubTexture name="5s1_1_14" x="428" y="0" width="70" height="97"/>
+</TextureAtlas>

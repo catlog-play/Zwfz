@@ -1,0 +1,11 @@
+<TextureAtlas name="icbvcvbsdnctgh" imagePath="texture.png">
+ <SubTexture name="jxcv,bzsdfbzs" x="490" y="0" width="378" height="410"/>
+ <SubTexture name="sudfjasdgzdrh" x="0" y="0" width="488" height="488"/>
+ <SubTexture name="sjdgasdhsdfh" x="490" y="412" width="227" height="452"/>
+ <SubTexture name="jxcvsdfbsdfn" x="0" y="490" width="223" height="303"/>
+ <SubTexture name="kvdfbfgjn" x="870" y="0" width="77" height="452"/>
+ <SubTexture name="jcbjidbsd" x="719" y="454" width="173" height="410"/>
+ <SubTexture name="hvduhfbndhr" x="986" y="0" width="27" height="26"/>
+ <SubTexture name="hvduhfbndhr 副本" x="986" y="28" width="27" height="26"/>
+ <SubTexture name="hvduhfbndhr 副本 2" x="949" y="0" width="35" height="35"/>
+</TextureAtlas>

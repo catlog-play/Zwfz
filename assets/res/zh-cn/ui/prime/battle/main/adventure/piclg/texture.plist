@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,757},{274,238}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{274,238}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{517,708},{274,238}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{274,238}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/bountybtn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{250,1060},{241,207}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{241,207}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/bountybtn-2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{793,708},{245,211}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{245,211}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/double_award.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{943,1},{157,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{157,39}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/escorting.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,269},{262,257}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{262,257}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/escorting_down.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{265,269},{262,257}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{262,257}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/huawaimaoxian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{893,1},{223,48}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{223,48}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/kechengwanfa.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{529,479},{288,227}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{288,227}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/kechengwanfa2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,528},{288,227}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{288,227}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/liaozhishihe.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{291,528},{264,224}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{264,224}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/liaozhishihe2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{277,794},{264,224}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{264,224}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/wroldBoss.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{300,266}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{300,266}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/wroldBossDown.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{303,1},{300,266}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{300,266}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/wujinzhilu-0.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,997},{233,247}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{233,247}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/wujinzhilu-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{503,948},{233,247}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{233,247}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/yewaitansuo.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{605,1},{286,237}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{286,237}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/main/adventure/piclg/yewaitansuo2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{605,240},{286,237}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{286,237}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{1005,1268}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1005</integer>
+			<key>height</key>
+			<integer>1268</integer>
+		</dict>
+	</dict>
+</plist>

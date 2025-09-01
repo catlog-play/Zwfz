@@ -1,0 +1,21 @@
+<dragonBones name="潘多拉 第二形态 技能光效" frameRate="30" version="2.3">
+ <armature name="remote/remote_69/anim">
+  <bone name="图层 1">
+   <transform x="-15.9" y="1.7" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="uxcbvzdfg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="33.5" pY="12"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="1" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="-15.9" y="1.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

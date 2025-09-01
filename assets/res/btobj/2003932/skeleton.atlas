@@ -1,0 +1,69 @@
+
+20040.png
+size: 1021,1021
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pdbaoza1
+  rotate: false
+  xy: 672, 685
+  size: 333, 334
+  orig: 360, 347
+  offset: 8, 13
+  index: -1
+pdbaoza2
+  rotate: false
+  xy: 2, 338
+  size: 333, 334
+  orig: 360, 347
+  offset: 8, 13
+  index: -1
+pdbaoza3
+  rotate: false
+  xy: 2, 2
+  size: 333, 334
+  orig: 360, 347
+  offset: 8, 13
+  index: -1
+pdbaoza4
+  rotate: false
+  xy: 337, 349
+  size: 333, 334
+  orig: 360, 347
+  offset: 8, 13
+  index: -1
+pdbaoza5
+  rotate: false
+  xy: 2, 674
+  size: 331, 345
+  orig: 360, 347
+  offset: 13, 2
+  index: -1
+pdbaoza6
+  rotate: false
+  xy: 335, 685
+  size: 335, 334
+  orig: 360, 347
+  offset: 17, 13
+  index: -1
+pdbaoza7
+  rotate: false
+  xy: 337, 13
+  size: 333, 334
+  orig: 360, 347
+  offset: 10, 13
+  index: -1
+pdbaoza8
+  rotate: false
+  xy: 672, 349
+  size: 333, 334
+  orig: 360, 347
+  offset: 8, 13
+  index: -1
+pdbaoza9
+  rotate: false
+  xy: 672, 13
+  size: 333, 334
+  orig: 360, 347
+  offset: 8, 13
+  index: -1

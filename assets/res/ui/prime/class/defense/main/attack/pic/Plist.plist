@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/class/defense/main/attack/pic/bg1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,187},{218,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{218,32}</string>
+			</dict>
+			<key>ui/prime/class/defense/main/attack/pic/bg2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,221},{314,4}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{314,4}</string>
+			</dict>
+			<key>ui/prime/class/defense/main/attack/pic/bg3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{167,1},{94,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{94,51}</string>
+			</dict>
+			<key>ui/prime/class/defense/main/attack/pic/d.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,227},{3,172}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{3,172}</string>
+			</dict>
+			<key>ui/prime/class/defense/main/attack/pic/left-bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{164,184}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{164,184}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{316,231}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>316</integer>
+			<key>height</key>
+			<integer>231</integer>
+		</dict>
+	</dict>
+</plist>

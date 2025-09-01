@@ -1,0 +1,5 @@
+<TextureAtlas name="贝尔 被动龙骨" imagePath="texture.png">
+ <SubTexture name="sadhgawsgwg" x="0" y="0" width="251" height="250"/>
+ <SubTexture name="as8dghusarhsr" x="253" y="210" width="216" height="203"/>
+ <SubTexture name="dsfdsfsdfsd" x="253" y="0" width="213" height="208"/>
+</TextureAtlas>

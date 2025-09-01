@@ -1,0 +1,16 @@
+<TextureAtlas name="remote_112_1" imagePath="texture.png">
+ <SubTexture name="kcxvsdg" x="135" y="165" width="98" height="30"/>
+ <SubTexture name="hncvawsge" x="0" y="163" width="60" height="24"/>
+ <SubTexture name="就【xcvasdgaw" x="72" y="93" width="64" height="59"/>
+ <SubTexture name="dvsrg" x="139" y="85" width="65" height="79"/>
+ <SubTexture name="jcvyusekxsdog" x="72" y="0" width="65" height="92"/>
+ <SubTexture name="xufjvkawrg" x="70" y="153" width="64" height="29"/>
+ <SubTexture name="hjiowerdrg" x="0" y="98" width="69" height="64"/>
+ <SubTexture name="j9wknkxdgasrg" x="139" y="0" width="69" height="84"/>
+ <SubTexture name="j9asjksjasd" x="0" y="0" width="71" height="97"/>
+ <SubTexture name="kdkvjsadglag" x="0" y="216" width="91" height="26"/>
+ <SubTexture name="jxcfjkasdg" x="93" y="196" width="91" height="27"/>
+ <SubTexture name="xcghvyaslga" x="93" y="224" width="90" height="26"/>
+ <SubTexture name="jbcvjasdfgasd" x="0" y="244" width="90" height="26"/>
+ <SubTexture name="dhgndkfhsd" x="0" y="188" width="91" height="26"/>
+</TextureAtlas>

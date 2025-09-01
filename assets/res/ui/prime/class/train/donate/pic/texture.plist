@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/class/train/donate/pic/topdi1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{585,1},{188,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{188,93}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/topdi2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{582,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{582,42}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/topdi3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{97,95},{64,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{64,64}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{532,45},{220,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{220,43}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/di2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,95},{197,46}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{197,46}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/di3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{49,95},{194,46}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{194,46}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/diasdf.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{49,291},{587,10}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{587,10}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/pro1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,45},{529,26}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{529,26}</string>
+			</dict>
+			<key>ui/prime/class/train/donate/pic/pro2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,73},{523,20}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{523,20}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{679,302}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>679</integer>
+			<key>height</key>
+			<integer>302</integer>
+		</dict>
+	</dict>
+</plist>

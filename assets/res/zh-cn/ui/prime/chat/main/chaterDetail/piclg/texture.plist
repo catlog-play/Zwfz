@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/chat/main/chaterDetail/piclg/jwhy.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{179,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{179,49}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/chaterDetail/piclg/lahei.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{182,1},{179,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{179,49}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/chaterDetail/piclg/siliao1860981096.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{363,1},{148,41}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{148,41}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{512,51}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>512</integer>
+			<key>height</key>
+			<integer>51</integer>
+		</dict>
+	</dict>
+</plist>

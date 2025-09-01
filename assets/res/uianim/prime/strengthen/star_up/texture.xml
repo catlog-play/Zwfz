@@ -1,0 +1,10 @@
+<TextureAtlas name="角色升星动画(导图)" imagePath="texture.png">
+ <SubTexture name="jxcv,bzsdfbzs" x="490" y="0" width="378" height="410"/>
+ <SubTexture name="sudfjasdgzdrh" x="0" y="0" width="488" height="488"/>
+ <SubTexture name="cjxvszdgdszrg" x="225" y="648" width="154" height="134"/>
+ <SubTexture name="cjxvszdgdszrg 副本" x="225" y="490" width="176" height="156"/>
+ <SubTexture name="sjdgasdhsdfh" x="490" y="412" width="227" height="452"/>
+ <SubTexture name="jxcvsdfbsdfn" x="0" y="490" width="223" height="303"/>
+ <SubTexture name="kvdfbfgjn" x="870" y="0" width="77" height="452"/>
+ <SubTexture name="jcbjidbsd" x="719" y="454" width="173" height="410"/>
+</TextureAtlas>

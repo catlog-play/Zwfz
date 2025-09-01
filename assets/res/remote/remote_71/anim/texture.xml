@@ -1,0 +1,4 @@
+<TextureAtlas name="潘多拉 第二形态 技能光效" imagePath="texture.png">
+ <SubTexture name="uxdcvzsdfg" x="0" y="28" width="40" height="20"/>
+ <SubTexture name="uxcvzsdfg" x="0" y="0" width="94" height="26"/>
+</TextureAtlas>

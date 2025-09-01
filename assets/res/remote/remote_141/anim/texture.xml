@@ -1,0 +1,3 @@
+<TextureAtlas name="贝尔大招龙骨" imagePath="texture.png">
+ <SubTexture name="aes54v1a0se_1_4" x="0" y="0" width="90" height="351"/>
+</TextureAtlas>

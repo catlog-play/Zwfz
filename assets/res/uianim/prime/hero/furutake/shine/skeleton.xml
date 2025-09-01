@@ -1,0 +1,29 @@
+<dragonBones name="uianim/prime/hero/furutake/shine" frameRate="30" version="2.3">
+ <armature name="uianim/prime/hero/furutake/shine">
+  <bone name="图层 2">
+   <transform x="-0.05" y="2.05" skX="0" skY="0" scX="0.84" scY="0.84"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 2" parent="图层 2" z="0" blendMode="add">
+    <display name="sr7dtfygh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="71.4" pY="55.55"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="1" fadeInTime="0" duration="9" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="2">
+     <transform x="-0.05" y="2.05" skX="0" skY="0" scX="0.84" scY="0.84" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="-0.05" y="2.05" skX="0" skY="0" scX="1.12" scY="1.12" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-0.05" y="2.05" skX="0" skY="0" scX="1.21" scY="1.21" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

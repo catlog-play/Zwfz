@@ -1,0 +1,272 @@
+
+skeleton.png
+size: 510,510
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 158, 24
+  size: 180, 20
+  orig: 180, 20
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 136, 9
+  size: 195, 20
+  orig: 199, 20
+  offset: 0, 0
+  index: -1
+3
+  rotate: true
+  xy: 479, 186
+  size: 105, 19
+  orig: 105, 19
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 158, 2
+  size: 150, 20
+  orig: 150, 20
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 457, 171
+  size: 120, 20
+  orig: 120, 20
+  offset: 0, 0
+  index: -1
+dian0001
+  rotate: false
+  xy: 349, 4
+  size: 28, 28
+  orig: 123, 64
+  offset: 70, 20
+  index: -1
+dian0002
+  rotate: false
+  xy: 380, 17
+  size: 44, 20
+  orig: 123, 64
+  offset: 39, 28
+  index: -1
+dian0003
+  rotate: false
+  xy: 310, 2
+  size: 37, 30
+  orig: 123, 64
+  offset: 48, 18
+  index: -1
+dian0004
+  rotate: true
+  xy: 438, 162
+  size: 38, 17
+  orig: 123, 64
+  offset: 44, 31
+  index: -1
+dian0005
+  rotate: true
+  xy: 438, 114
+  size: 46, 31
+  orig: 123, 64
+  offset: 34, 16
+  index: -1
+dian0006
+  rotate: false
+  xy: 359, 293
+  size: 23, 13
+  orig: 123, 64
+  offset: 43, 21
+  index: -1
+dian0007
+  rotate: false
+  xy: 380, 72
+  size: 53, 31
+  orig: 123, 64
+  offset: 28, 14
+  index: -1
+dian0008
+  rotate: false
+  xy: 380, 39
+  size: 50, 31
+  orig: 123, 64
+  offset: 30, 14
+  index: -1
+dian0009
+  rotate: true
+  xy: 479, 136
+  size: 48, 29
+  orig: 123, 64
+  offset: 31, 15
+  index: -1
+dian0010
+  rotate: false
+  xy: 438, 90
+  size: 26, 22
+  orig: 123, 64
+  offset: 32, 21
+  index: -1
+dian0011
+  rotate: false
+  xy: 471, 113
+  size: 27, 21
+  orig: 123, 64
+  offset: 30, 22
+  index: -1
+dian0012
+  rotate: false
+  xy: 435, 70
+  size: 23, 18
+  orig: 123, 64
+  offset: 32, 25
+  index: -1
+dian0013
+  rotate: false
+  xy: 432, 53
+  size: 18, 15
+  orig: 123, 64
+  offset: 35, 25
+  index: -1
+jue1se0001
+  rotate: true
+  xy: 280, 34
+  size: 68, 98
+  orig: 92, 104
+  offset: 22, 4
+  index: -1
+jue1se0002
+  rotate: true
+  xy: 405, 293
+  size: 67, 100
+  orig: 92, 104
+  offset: 23, 3
+  index: -1
+jue1se0003
+  rotate: true
+  xy: 406, 362
+  size: 68, 102
+  orig: 92, 104
+  offset: 23, 1
+  index: -1
+jue1se0004
+  rotate: true
+  xy: 406, 432
+  size: 76, 102
+  orig: 92, 104
+  offset: 14, 0
+  index: -1
+jue1se0005
+  rotate: false
+  xy: 180, 104
+  size: 84, 100
+  orig: 92, 104
+  offset: 5, 0
+  index: -1
+jue1se0006
+  rotate: false
+  xy: 270, 208
+  size: 87, 98
+  orig: 92, 104
+  offset: 3, 1
+  index: -1
+jue1se0007
+  rotate: true
+  xy: 359, 202
+  size: 89, 96
+  orig: 92, 104
+  offset: 1, 3
+  index: -1
+jue1se0008
+  rotate: false
+  xy: 349, 105
+  size: 87, 95
+  orig: 92, 104
+  offset: 2, 4
+  index: -1
+jue1se0009
+  rotate: false
+  xy: 266, 104
+  size: 81, 96
+  orig: 92, 104
+  offset: 8, 4
+  index: -1
+jue1se0010
+  rotate: true
+  xy: 180, 29
+  size: 73, 98
+  orig: 92, 104
+  offset: 16, 4
+  index: -1
+jue2se0001
+  rotate: false
+  xy: 137, 308
+  size: 132, 99
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0002
+  rotate: false
+  xy: 2, 409
+  size: 133, 99
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0003
+  rotate: false
+  xy: 2, 308
+  size: 133, 99
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0004
+  rotate: false
+  xy: 137, 409
+  size: 133, 99
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0005
+  rotate: false
+  xy: 272, 409
+  size: 132, 99
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0006
+  rotate: false
+  xy: 271, 308
+  size: 132, 99
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0007
+  rotate: false
+  xy: 2, 206
+  size: 132, 100
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0008
+  rotate: false
+  xy: 2, 104
+  size: 132, 100
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0009
+  rotate: false
+  xy: 2, 2
+  size: 132, 100
+  orig: 137, 101
+  offset: 3, 0
+  index: -1
+jue2se0010
+  rotate: false
+  xy: 136, 206
+  size: 132, 100
+  orig: 137, 101
+  offset: 3, 0
+  index: -1

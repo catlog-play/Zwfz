@@ -1,0 +1,4 @@
+<TextureAtlas name="toast" imagePath="texture.png">
+ <SubTexture name="items/sadjgnaskgarg" x="1179" y="0" width="521" height="155"/>
+ <SubTexture name="items/sdgansrglaserh" x="0" y="0" width="1177" height="35"/>
+</TextureAtlas>

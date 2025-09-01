@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/strengthen/star/pic/jindutiao1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,654},{141,118}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{141,118}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/star/pic/jixie.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{311,325}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{311,325}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/star/pic/suipiantubiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,892},{63,60}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{63,60}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/star/pic/xingxing.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,954},{23,22}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{23,22}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/star/pic/jixie2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,328},{305,324}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{305,324}</string>
+			</dict>
+			<key>ui/prime/hero/strengthen/star/pic/223.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,774},{130,116}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{130,116}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{313,977}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>313</integer>
+			<key>height</key>
+			<integer>977</integer>
+		</dict>
+	</dict>
+</plist>

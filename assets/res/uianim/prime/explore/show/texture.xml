@@ -1,0 +1,22 @@
+<TextureAtlas name="野外探索光效" imagePath="texture.png">
+ <SubTexture name="位图 26" x="0" y="0" width="258" height="48"/>
+ <SubTexture name="位图 25" x="146" y="194" width="231" height="53"/>
+ <SubTexture name="位图 24" x="0" y="455" width="220" height="59"/>
+ <SubTexture name="位图 23" x="145" y="249" width="214" height="68"/>
+ <SubTexture name="位图 22" x="0" y="196" width="143" height="89"/>
+ <SubTexture name="位图 21" x="146" y="50" width="77" height="69"/>
+ <SubTexture name="位图 20" x="440" y="0" width="53" height="71"/>
+ <SubTexture name="位图 19" x="372" y="0" width="66" height="191"/>
+ <SubTexture name="dasjdasd" x="260" y="0" width="110" height="192"/>
+ <SubTexture name="dasjdasdcxzcz" x="0" y="50" width="144" height="144"/>
+ <SubTexture name="djaklv;das" x="0" y="516" width="144" height="60"/>
+ <SubTexture name="ujvkld" x="361" y="317" width="144" height="66"/>
+ <SubTexture name="djsakl;" x="0" y="287" width="142" height="66"/>
+ <SubTexture name="hjkl;" x="0" y="355" width="140" height="62"/>
+ <SubTexture name="dyahsjkfl]" x="222" y="505" width="146" height="62"/>
+ <SubTexture name="dsajkld" x="361" y="249" width="148" height="66"/>
+ <SubTexture name="dhjklv;" x="142" y="387" width="152" height="66"/>
+ <SubTexture name="fujkasl" x="144" y="319" width="156" height="66"/>
+ <SubTexture name="dhjkl;" x="302" y="385" width="160" height="60"/>
+ <SubTexture name="udjkasld" x="296" y="447" width="158" height="56"/>
+</TextureAtlas>

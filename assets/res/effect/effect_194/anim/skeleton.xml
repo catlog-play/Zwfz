@@ -1,0 +1,86 @@
+<dragonBones name="潘多拉 第二形态 技能光效" frameRate="30" version="2.3">
+ <armature name="effect/effect_194/anim">
+  <bone name="图层 8">
+   <transform x="4.25" y="-10.85" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="12.55" y="-51.8" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 8" parent="图层 8" z="0" blendMode="add">
+    <display name="wydtuyf" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="29" pY="26.5"/>
+    </display>
+    <display name="drtfukgihj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="32.5" pY="27"/>
+    </display>
+    <display name="dtyvuibin" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="39.5" pY="28.5"/>
+    </display>
+    <display name="xfchgvjbn" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="44" pY="32.5"/>
+    </display>
+    <display name="xfgchvbn" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="42" pY="28.5"/>
+    </display>
+    <display name="rxtcyvb" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="40.5" pY="28"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="1" blendMode="add">
+    <display name="rytugihjkl" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="39.5" pY="24.5"/>
+    </display>
+    <display name="xfcyghvbnm" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="60" pY="31.5"/>
+    </display>
+    <display name="xfcgf7gh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="42.5" pY="27.5"/>
+    </display>
+    <display name="rxctvyb" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="43" pY="28"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="buff" fadeInTime="0" duration="25" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 8" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="4.25" y="-10.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="8.65" y="-10.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="5.95" y="-14.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-1.05" y="-28" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="0.3" y="-26.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="0.45" y="-26.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="11" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame duration="12" displayIndex="-1"/>
+    <frame z="1" duration="2">
+     <transform x="12.55" y="-51.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="1" duration="2">
+     <transform x="-13.2" y="-61.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="2" duration="2">
+     <transform x="7.85" y="-56.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="3" duration="2">
+     <transform x="7.8" y="-56.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="5" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

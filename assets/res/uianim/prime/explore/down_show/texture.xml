@@ -1,0 +1,6 @@
+<TextureAtlas name="野外探索光效" imagePath="texture.png">
+ <SubTexture name="位图 14" x="0" y="0" width="114" height="50"/>
+ <SubTexture name="位图 15" x="116" y="0" width="114" height="49"/>
+ <SubTexture name="位图 16" x="116" y="51" width="112" height="50"/>
+ <SubTexture name="位图 17" x="0" y="52" width="109" height="51"/>
+</TextureAtlas>

@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/duiwutiaozheng.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{453,1},{183,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{183,49}</string>
+			</dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/jixuzhandou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,439},{224,70}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{224,70}</string>
+			</dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/kaishipipei.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{227,439},{224,70}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{224,70}</string>
+			</dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/lingqujiangli.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{281,1},{224,70}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{224,70}</string>
+			</dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/shengli.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{453,391},{80,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,39}</string>
+			</dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/shibai.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{453,308},{81,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{81,39}</string>
+			</dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/wodeduiwu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{278,436}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{278,436}</string>
+			</dict>
+			<key>zh-cn/ui/prime/parallel/main/pic1lg/zhenrongleixing.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{453,186},{120,36}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{120,36}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{503,510}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>503</integer>
+			<key>height</key>
+			<integer>510</integer>
+		</dict>
+	</dict>
+</plist>

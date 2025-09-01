@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/cailiao1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,136},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/cailiao2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,180},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/daoju1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{54,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/daoju2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{54,45},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/quanbu1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{54,89},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/quanbu2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{145,133},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/shubao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{133,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{133,51}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/suipian1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{145,177},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/material/bag/piclg/suipian2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{198,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{341,223}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>341</integer>
+			<key>height</key>
+			<integer>223</integer>
+		</dict>
+	</dict>
+</plist>

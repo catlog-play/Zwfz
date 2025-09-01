@@ -1,0 +1,13 @@
+<TextureAtlas name="uianim/prime/closet/closet_up_clothes" imagePath="texture.png">
+ <SubTexture name="asrdtsfygui" x="0" y="314" width="70" height="70"/>
+ <SubTexture name="ygvahsdgsdg" x="0" y="0" width="312" height="312"/>
+ <SubTexture name="hbcxvbjsdvaerg" x="314" y="0" width="175" height="229"/>
+ <SubTexture name="dfhdvnzdkxfcaserg" x="314" y="231" width="140" height="217"/>
+ <SubTexture name="位图 1" x="456" y="300" width="36" height="58"/>
+ <SubTexture name="位图 2" x="456" y="231" width="36" height="67"/>
+ <SubTexture name="位图 3" x="71" y="314" width="38" height="51"/>
+ <SubTexture name="位图 4" x="111" y="314" width="38" height="40"/>
+ <SubTexture name="位图 5" x="151" y="314" width="38" height="32"/>
+ <SubTexture name="位图 9" x="191" y="314" width="38" height="26"/>
+ <SubTexture name="位图 10" x="231" y="314" width="38" height="22"/>
+</TextureAtlas>

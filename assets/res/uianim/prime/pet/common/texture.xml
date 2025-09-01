@@ -1,0 +1,11 @@
+<TextureAtlas name="元件 1" imagePath="texture.png">
+ <SubTexture name="元件 11" x="1695" y="1174" width="284" height="282"/>
+ <SubTexture name="元件 13" x="688" y="1175" width="413" height="405"/>
+ <SubTexture name="元件 14" x="688" y="0" width="686" height="706"/>
+ <SubTexture name="元件 15" x="0" y="708" width="686" height="706"/>
+ <SubTexture name="元件 16" x="0" y="0" width="686" height="706"/>
+ <SubTexture name="元件 17" x="1376" y="0" width="659" height="585"/>
+ <SubTexture name="元件 18" x="1376" y="587" width="659" height="585"/>
+ <SubTexture name="元件 19" x="688" y="708" width="525" height="465"/>
+ <SubTexture name="元件 20" x="1215" y="1174" width="478" height="480"/>
+</TextureAtlas>

@@ -1,0 +1,97 @@
+
+skeleton.png
+size: 727,222
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/kuang
+  rotate: true
+  xy: 2, 84
+  size: 136, 128
+  orig: 145, 133
+  offset: 4, 3
+  index: -1
+pic/quan
+  rotate: false
+  xy: 446, 112
+  size: 108, 108
+  orig: 116, 116
+  offset: 3, 5
+  index: -1
+pic/quan2
+  rotate: false
+  xy: 2, 8
+  size: 74, 74
+  orig: 82, 83
+  offset: 3, 7
+  index: -1
+pic/sddsd0001
+  rotate: false
+  xy: 234, 5
+  size: 101, 101
+  orig: 112, 112
+  offset: 8, 4
+  index: -1
+pic/sddsd0002
+  rotate: true
+  xy: 132, 3
+  size: 103, 100
+  orig: 112, 112
+  offset: 7, 7
+  index: -1
+pic/sddsd0003
+  rotate: true
+  xy: 337, 2
+  size: 106, 108
+  orig: 112, 112
+  offset: 5, 2
+  index: -1
+pic/sddsd0004
+  rotate: false
+  xy: 237, 110
+  size: 107, 110
+  orig: 112, 112
+  offset: 4, 0
+  index: -1
+pic/sddsd0005
+  rotate: false
+  xy: 132, 108
+  size: 103, 112
+  orig: 112, 112
+  offset: 1, 0
+  index: -1
+pic/sddsd0006
+  rotate: false
+  xy: 346, 111
+  size: 98, 109
+  orig: 112, 112
+  offset: 0, 1
+  index: -1
+pic/sddsd0007
+  rotate: false
+  xy: 447, 5
+  size: 81, 105
+  orig: 112, 112
+  offset: 16, 4
+  index: -1
+pic/sddsd0008
+  rotate: false
+  xy: 631, 25
+  size: 90, 99
+  orig: 112, 112
+  offset: 16, 4
+  index: -1
+pic/sddsd0009
+  rotate: false
+  xy: 631, 126
+  size: 94, 94
+  orig: 112, 112
+  offset: 13, 4
+  index: -1
+pic/sddsd0010
+  rotate: false
+  xy: 530, 11
+  size: 99, 99
+  orig: 112, 112
+  offset: 10, 3
+  index: -1

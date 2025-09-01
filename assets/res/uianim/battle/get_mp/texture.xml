@@ -1,0 +1,13 @@
+<TextureAtlas name="击杀能量恢复（龙骨）提交版" imagePath="texture.png">
+ <SubTexture name="位图 1" x="262" y="225" width="94" height="85"/>
+ <SubTexture name="位图 2" x="430" y="83" width="75" height="62"/>
+ <SubTexture name="位图 3" x="430" y="0" width="73" height="81"/>
+ <SubTexture name="位图 4" x="412" y="147" width="88" height="94"/>
+ <SubTexture name="位图 5" x="0" y="128" width="110" height="98"/>
+ <SubTexture name="位图 6" x="144" y="122" width="116" height="104"/>
+ <SubTexture name="位图 7" x="280" y="104" width="130" height="119"/>
+ <SubTexture name="位图 8" x="144" y="0" width="134" height="120"/>
+ <SubTexture name="位图 9" x="0" y="0" width="142" height="126"/>
+ <SubTexture name="位图 10" x="280" y="0" width="148" height="102"/>
+ <SubTexture name="位图 11" x="0" y="228" width="98" height="41"/>
+</TextureAtlas>

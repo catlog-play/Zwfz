@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 873,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+picc/2/duiwei_00017
+  rotate: true
+  xy: 0, 424
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00018
+  rotate: true
+  xy: 221, 424
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00019
+  rotate: true
+  xy: 442, 424
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00020
+  rotate: true
+  xy: 0, 318
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00021
+  rotate: true
+  xy: 221, 318
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00022
+  rotate: true
+  xy: 442, 318
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00023
+  rotate: false
+  xy: 663, 309
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00024
+  rotate: false
+  xy: 769, 309
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00025
+  rotate: true
+  xy: 0, 212
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00026
+  rotate: true
+  xy: 221, 212
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00027
+  rotate: true
+  xy: 442, 212
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00028
+  rotate: true
+  xy: 0, 106
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00029
+  rotate: true
+  xy: 221, 106
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00030
+  rotate: true
+  xy: 442, 106
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00031
+  rotate: false
+  xy: 663, 88
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00032
+  rotate: false
+  xy: 769, 88
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00033
+  rotate: true
+  xy: 0, 0
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00034
+  rotate: true
+  xy: 221, 0
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1
+picc/2/duiwei_00035
+  rotate: true
+  xy: 442, 0
+  size: 104, 219
+  orig: 116, 238
+  offset: 6, 9
+  index: -1

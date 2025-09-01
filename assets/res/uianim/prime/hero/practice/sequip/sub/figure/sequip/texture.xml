@@ -1,0 +1,6 @@
+<TextureAtlas name="0aaa3" imagePath="texture.png">
+ <SubTexture name="uxcvszxdgasd" x="0" y="0" width="215" height="215"/>
+ <SubTexture name="dfagshdklo" x="217" y="0" width="160" height="160"/>
+ <SubTexture name="fghj" x="217" y="162" width="134" height="134"/>
+ <SubTexture name="星星闪亮1" x="379" y="0" width="10" height="10"/>
+</TextureAtlas>

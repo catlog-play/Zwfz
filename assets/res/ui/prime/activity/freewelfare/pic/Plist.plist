@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/freewelfare/pic/234567.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{438,238}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{438,238}</string>
+			</dict>
+			<key>ui/prime/activity/freewelfare/pic/man.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{441,1},{299,317}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{299,317}</string>
+			</dict>
+			<key>ui/prime/activity/freewelfare/pic/woman.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,241},{275,317}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{275,317}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{759,517}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>759</integer>
+			<key>height</key>
+			<integer>517</integer>
+		</dict>
+	</dict>
+</plist>

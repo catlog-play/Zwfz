@@ -1,0 +1,5 @@
+<TextureAtlas name="掉落道具背光（导图）" imagePath="texture.png">
+ <SubTexture name="jxcgasrgasrg" x="0" y="0" width="164" height="162"/>
+ <SubTexture name="sudfjasdgzdrh" x="0" y="164" width="103" height="103"/>
+ <SubTexture name="baobao.png 副本" x="166" y="0" width="43" height="36"/>
+</TextureAtlas>

@@ -1,0 +1,118 @@
+
+skeleton.png
+size: 140,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dao1
+  rotate: false
+  xy: 67, 25
+  size: 28, 14
+  orig: 28, 14
+  offset: 0, 0
+  index: -1
+dao2
+  rotate: false
+  xy: 97, 35
+  size: 27, 6
+  orig: 28, 6
+  offset: 1, 0
+  index: -1
+dao3
+  rotate: true
+  xy: 59, 2
+  size: 20, 5
+  orig: 20, 5
+  offset: 0, 0
+  index: -1
+dao4
+  rotate: true
+  xy: 126, 125
+  size: 13, 6
+  orig: 14, 7
+  offset: 1, 1
+  index: -1
+djndaofei1
+  rotate: false
+  xy: 88, 50
+  size: 47, 9
+  orig: 226, 46
+  offset: 25, 18
+  index: -1
+djndaofei2
+  rotate: false
+  xy: 2, 24
+  size: 63, 15
+  orig: 226, 46
+  offset: 31, 16
+  index: -1
+djndaofei3
+  rotate: false
+  xy: 2, 85
+  size: 85, 18
+  orig: 226, 46
+  offset: 25, 15
+  index: -1
+djndaofei4
+  rotate: false
+  xy: 2, 123
+  size: 122, 15
+  orig: 226, 46
+  offset: 37, 16
+  index: -1
+djndaofei5
+  rotate: false
+  xy: 2, 105
+  size: 118, 16
+  orig: 226, 46
+  offset: 94, 15
+  index: -1
+djndaofei6
+  rotate: false
+  xy: 2, 11
+  size: 55, 11
+  orig: 226, 46
+  offset: 149, 19
+  index: -1
+djndaofei7
+  rotate: false
+  xy: 2, 2
+  size: 47, 7
+  orig: 226, 46
+  offset: 154, 21
+  index: -1
+djndaofei8
+  rotate: false
+  xy: 88, 43
+  size: 38, 5
+  orig: 226, 46
+  offset: 159, 22
+  index: -1
+djndaofei9
+  rotate: false
+  xy: 97, 30
+  size: 29, 3
+  orig: 226, 46
+  offset: 164, 23
+  index: -1
+djndaozhuan1
+  rotate: true
+  xy: 46, 41
+  size: 42, 40
+  orig: 61, 55
+  offset: 7, 7
+  index: -1
+djndaozhuan2
+  rotate: false
+  xy: 89, 61
+  size: 40, 42
+  orig: 61, 55
+  offset: 9, 6
+  index: -1
+djndaozhuan3
+  rotate: false
+  xy: 2, 41
+  size: 42, 42
+  orig: 61, 55
+  offset: 7, 5
+  index: -1

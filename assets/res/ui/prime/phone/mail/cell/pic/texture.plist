@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/phone/mail/cell/pic/dikuang-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{903,65},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/phone/mail/cell/pic/gou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{945,65},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/phone/mail/cell/pic/hongkuangdi-449x119.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{452,1},{449,119}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{449,119}</string>
+			</dict>
+			<key>ui/prime/phone/mail/cell/pic/huangkuangdi-449x119.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{449,120}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{449,120}</string>
+			</dict>
+			<key>ui/prime/phone/mail/cell/pic/New.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{903,1},{88,62}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{88,62}</string>
+			</dict>
+			<key>ui/prime/phone/mail/cell/pic/sjeis.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{993,1},{34,23}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{34,23}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{1017,122}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1017</integer>
+			<key>height</key>
+			<integer>122</integer>
+		</dict>
+	</dict>
+</plist>

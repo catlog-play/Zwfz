@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/arena2/main/pic/fangjian-di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{619,495}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{619,495}</string>
+			</dict>
+			<key>ui/prime/arena2/main/pic/xiangqingtubiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{451,826},{58,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{58,49}</string>
+			</dict>
+			<key>ui/prime/arena2/main/pic/xiaofangzi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{451,886},{57,46}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{57,46}</string>
+			</dict>
+			<key>ui/prime/arena2/main/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{451,498},{326,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{326,28}</string>
+			</dict>
+			<key>ui/prime/arena2/main/pic/heidi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,498},{448,497}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{448,497}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{621,996}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>621</integer>
+			<key>height</key>
+			<integer>996</integer>
+		</dict>
+	</dict>
+</plist>

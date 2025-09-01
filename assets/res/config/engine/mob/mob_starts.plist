@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
+	"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>Absolute</key>
+		<string>battle.model.pub.mob.start.AbsoluteMobStart</string>
+		<key>RelativeFirstHero</key>
+		<string>battle.model.pub.mob.start.RelativeFirstHeroMobStart</string>
+		<key>RelativeLastHero</key>
+		<string>battle.model.pub.mob.start.RelativeLastHeroMobStart</string>
+		<key>RelativeFirstMonster</key>
+		<string>battle.model.pub.mob.start.RelativeFirstMonsterMobStart</string>
+		<key>RelativeLastMonster</key>
+		<string>battle.model.pub.mob.start.RelativeLastMonsterMobStart</string>
+    <key>CustomMonsterId</key>
+    <string>battle.model.pub.mob.start.CustomMonsterIdMobStart</string>
+	</dict>
+</plist>

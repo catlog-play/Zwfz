@@ -1,0 +1,104 @@
+
+suiyuq1.png
+size: 164,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lian
+  rotate: false
+  xy: 64, 114
+  size: 53, 48
+  orig: 53, 48
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 82, 6
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+shenti2
+  rotate: false
+  xy: 52, 4
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 119, 109
+  size: 21, 43
+  orig: 21, 43
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: true
+  xy: 117, 57
+  size: 22, 42
+  orig: 22, 42
+  offset: 0, 0
+  index: -1
+shou3
+  rotate: true
+  xy: 119, 132
+  size: 30, 43
+  orig: 30, 44
+  offset: 0, 1
+  index: -1
+shou4
+  rotate: true
+  xy: 117, 81
+  size: 26, 44
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+shou5
+  rotate: true
+  xy: 2, 4
+  size: 25, 48
+  orig: 25, 48
+  offset: 0, 0
+  index: -1
+shou6
+  rotate: true
+  xy: 50, 40
+  size: 22, 48
+  orig: 25, 48
+  offset: 0, 0
+  index: -1
+toufa1
+  rotate: false
+  xy: 2, 98
+  size: 60, 64
+  orig: 60, 64
+  offset: 0, 0
+  index: -1
+toufa2
+  rotate: false
+  xy: 2, 31
+  size: 46, 65
+  orig: 46, 65
+  offset: 0, 0
+  index: -1
+yan
+  rotate: true
+  xy: 136, 25
+  size: 30, 23
+  orig: 44, 24
+  offset: 8, 0
+  index: -1
+yifu1
+  rotate: false
+  xy: 64, 64
+  size: 51, 48
+  orig: 51, 48
+  offset: 0, 0
+  index: -1
+yifu2
+  rotate: false
+  xy: 110, 17
+  size: 24, 38
+  orig: 24, 38
+  offset: 0, 0
+  index: -1

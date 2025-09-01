@@ -1,0 +1,90 @@
+
+skeleton.png
+size: 468,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff1
+  rotate: true
+  xy: 434, 39
+  size: 81, 29
+  orig: 138, 55
+  offset: 29, 14
+  index: -1
+buff2
+  rotate: false
+  xy: 129, 24
+  size: 118, 43
+  orig: 138, 55
+  offset: 10, 6
+  index: -1
+buff3
+  rotate: false
+  xy: 312, 76
+  size: 120, 44
+  orig: 138, 55
+  offset: 9, 6
+  index: -1
+buff4
+  rotate: false
+  xy: 158, 69
+  size: 122, 44
+  orig: 138, 55
+  offset: 8, 6
+  index: -1
+buff5
+  rotate: false
+  xy: 2, 4
+  size: 124, 45
+  orig: 138, 55
+  offset: 7, 5
+  index: -1
+buff6
+  rotate: false
+  xy: 2, 51
+  size: 125, 46
+  orig: 138, 55
+  offset: 6, 5
+  index: -1
+buffs1
+  rotate: false
+  xy: 2, 99
+  size: 154, 180
+  orig: 154, 193
+  offset: 0, 11
+  index: -1
+buffs2
+  rotate: false
+  xy: 312, 122
+  size: 154, 163
+  orig: 154, 193
+  offset: 0, 13
+  index: -1
+buffs3
+  rotate: false
+  xy: 313, 290
+  size: 144, 176
+  orig: 154, 193
+  offset: 7, 10
+  index: -1
+buffs4
+  rotate: false
+  xy: 158, 115
+  size: 152, 170
+  orig: 154, 193
+  offset: 2, 8
+  index: -1
+buffs5
+  rotate: false
+  xy: 2, 281
+  size: 154, 185
+  orig: 154, 193
+  offset: 0, 2
+  index: -1
+buffs6
+  rotate: false
+  xy: 158, 287
+  size: 153, 179
+  orig: 154, 193
+  offset: 1, 7
+  index: -1

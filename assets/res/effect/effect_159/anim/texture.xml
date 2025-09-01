@@ -1,0 +1,36 @@
+<TextureAtlas name="腐蚀预言 七杀技能(导图)" imagePath="texture.png">
+ <SubTexture name="dasvcx" x="496" y="84" width="10" height="15"/>
+ <SubTexture name="dsacxz" x="499" y="62" width="11" height="20"/>
+ <SubTexture name="dsacvxzc" x="477" y="80" width="17" height="45"/>
+ <SubTexture name="dsacvxz" x="477" y="34" width="20" height="44"/>
+ <SubTexture name="dasczx" x="117" y="110" width="18" height="18"/>
+ <SubTexture name="dc" x="496" y="101" width="14" height="9"/>
+ <SubTexture name="dca" x="293" y="75" width="5" height="7"/>
+ <SubTexture name="dcva" x="499" y="34" width="7" height="26"/>
+ <SubTexture name="dcsa" x="453" y="233" width="30" height="29"/>
+ <SubTexture name="daca" x="477" y="0" width="32" height="32"/>
+ <SubTexture name="dascas" x="254" y="203" width="37" height="30"/>
+ <SubTexture name="dascasda" x="293" y="84" width="5" height="4"/>
+ <SubTexture name="dascasdqwdwqdf" x="293" y="230" width="43" height="29"/>
+ <SubTexture name="dasdcasffv" x="344" y="215" width="60" height="39"/>
+ <SubTexture name="dascsacvsa" x="53" y="212" width="67" height="47"/>
+ <SubTexture name="dascassadas" x="0" y="228" width="48" height="39"/>
+ <SubTexture name="dsadasdasd" x="58" y="0" width="79" height="108"/>
+ <SubTexture name="dsadasd" x="0" y="0" width="56" height="134"/>
+ <SubTexture name="dascfasdas" x="473" y="127" width="37" height="104"/>
+ <SubTexture name="dsadasdsa" x="410" y="203" width="41" height="90"/>
+ <SubTexture name="dasiv" x="257" y="75" width="34" height="126"/>
+ <SubTexture name="dsadas" x="139" y="0" width="59" height="125"/>
+ <SubTexture name="dasdasd" x="301" y="0" width="50" height="121"/>
+ <SubTexture name="jkl" x="58" y="110" width="57" height="100"/>
+ <SubTexture name="dsakl" x="353" y="109" width="55" height="104"/>
+ <SubTexture name="dsadsa" x="353" y="0" width="57" height="107"/>
+ <SubTexture name="jfksa" x="200" y="75" width="55" height="106"/>
+ <SubTexture name="dsakld" x="293" y="123" width="49" height="105"/>
+ <SubTexture name="dsaio" x="137" y="127" width="42" height="108"/>
+ <SubTexture name="dsa]" x="0" y="136" width="51" height="90"/>
+ <SubTexture name="dsad" x="412" y="100" width="59" height="101"/>
+ <SubTexture name="dsadasdaqdqa" x="412" y="0" width="63" height="98"/>
+ <SubTexture name="xcjvasgasgra" x="200" y="0" width="99" height="73"/>
+ <SubTexture name="isdvawegaw" x="181" y="183" width="71" height="71"/>
+</TextureAtlas>

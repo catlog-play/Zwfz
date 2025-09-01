@@ -1,0 +1,104 @@
+
+skeleton.png
+size: 452,452
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/atk3jinbi (1)
+  rotate: false
+  xy: 2, 12
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+images/atk3jinbi (2)
+  rotate: false
+  xy: 156, 9
+  size: 75, 65
+  orig: 75, 75
+  offset: 0, 6
+  index: -1
+images/atk3jinbi (3)
+  rotate: true
+  xy: 310, 11
+  size: 74, 58
+  orig: 75, 75
+  offset: 0, 7
+  index: -1
+images/atk3jinbi (4)
+  rotate: true
+  xy: 300, 87
+  size: 75, 73
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+images/atk3jinbi (5)
+  rotate: false
+  xy: 79, 12
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+images/atk3jinbi (6)
+  rotate: false
+  xy: 233, 11
+  size: 75, 63
+  orig: 75, 75
+  offset: 0, 8
+  index: -1
+images/atk3jinbi (7)
+  rotate: false
+  xy: 375, 188
+  size: 75, 61
+  orig: 75, 75
+  offset: 0, 6
+  index: -1
+images/atk3jinbi (8)
+  rotate: false
+  xy: 375, 251
+  size: 75, 74
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+images/atk3ss (1)
+  rotate: false
+  xy: 177, 76
+  size: 121, 86
+  orig: 200, 200
+  offset: 53, 60
+  index: -1
+images/atk3ss (2)
+  rotate: false
+  xy: 2, 89
+  size: 173, 170
+  orig: 200, 200
+  offset: 12, 16
+  index: -1
+images/atk3ss (3)
+  rotate: false
+  xy: 2, 261
+  size: 174, 189
+  orig: 200, 200
+  offset: 7, 0
+  index: -1
+images/atk3ss (4)
+  rotate: false
+  xy: 178, 302
+  size: 166, 148
+  orig: 200, 200
+  offset: 9, 30
+  index: -1
+images/atk3ss (5)
+  rotate: false
+  xy: 178, 164
+  size: 162, 136
+  orig: 200, 200
+  offset: 14, 35
+  index: -1
+images/atk3ss (6)
+  rotate: false
+  xy: 346, 327
+  size: 101, 123
+  orig: 200, 200
+  offset: 30, 40
+  index: -1

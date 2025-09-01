@@ -1,0 +1,74 @@
+<dragonBones name="装备觉醒(导图)" frameRate="30" version="2.3">
+ <armature name="uianim/prime/awake/equip">
+  <bone name="图层 8">
+   <transform x="-5.35" y="-0.45" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 7">
+   <transform x="-3.4" y="2.75" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="图层 9">
+   <transform x="-0.1" y="-0.05" skX="0" skY="0" scX="0.43" scY="0.43"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 8" parent="图层 8" z="0" blendMode="add">
+    <display name="jxcgasrgasrg 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="97.55" pY="95.2"/>
+    </display>
+   </slot>
+   <slot name="图层 7" parent="图层 7" z="1" blendMode="add">
+    <display name="xhdvawsegaw 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="134.3" pY="116.2"/>
+    </display>
+   </slot>
+   <slot name="图层 9" parent="图层 9" z="2" blendMode="add">
+    <display name="ujxckvsdfgsdfuihksed" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="63.2" pY="62.8"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="18" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 8" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-5.35" y="-0.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="40" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="11">
+     <transform x="-5.35" y="-0.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-5.35" y="-0.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="3" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 7" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="-3.4" y="2.75" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="40" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="1" duration="12">
+     <transform x="-3.4" y="2.75" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="-3.4" y="2.75" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 9" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="4">
+     <transform x="-0.1" y="-0.05" skX="0" skY="0" scX="0.43" scY="0.43" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="12">
+     <transform x="-0.1" y="-0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="-0.1" y="-0.05" skX="0" skY="0" scX="1.5" scY="1.5" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

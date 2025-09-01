@@ -1,0 +1,132 @@
+
+skeleton.png
+size: 433,433
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/ZZZ0001
+  rotate: true
+  xy: 65, 2
+  size: 39, 31
+  orig: 164, 231
+  offset: 24, 93
+  index: -1
+images/ZZZ0002
+  rotate: false
+  xy: 65, 43
+  size: 79, 61
+  orig: 164, 231
+  offset: 5, 80
+  index: -1
+images/ZZZ0003
+  rotate: true
+  xy: 2, 2
+  size: 102, 61
+  orig: 164, 231
+  offset: 3, 79
+  index: -1
+images/ZZZ0004
+  rotate: false
+  xy: 146, 25
+  size: 120, 64
+  orig: 164, 231
+  offset: 1, 78
+  index: -1
+images/ZZZ0005
+  rotate: false
+  xy: 268, 10
+  size: 98, 91
+  orig: 164, 231
+  offset: 45, 74
+  index: -1
+images/ZZZ0006
+  rotate: false
+  xy: 266, 103
+  size: 99, 100
+  orig: 164, 231
+  offset: 43, 64
+  index: -1
+images/ZZZ0007
+  rotate: true
+  xy: 151, 91
+  size: 112, 113
+  orig: 164, 231
+  offset: 37, 57
+  index: -1
+images/ZZZ0008
+  rotate: true
+  xy: 156, 205
+  size: 114, 115
+  orig: 164, 231
+  offset: 36, 56
+  index: -1
+images/bingzhu0001
+  rotate: false
+  xy: 412, 244
+  size: 19, 80
+  orig: 164, 231
+  offset: 64, 145
+  index: -1
+images/bingzhu0002
+  rotate: false
+  xy: 412, 162
+  size: 19, 80
+  orig: 164, 231
+  offset: 64, 103
+  index: -1
+images/bingzhu0003
+  rotate: false
+  xy: 357, 225
+  size: 37, 99
+  orig: 164, 231
+  offset: 56, 61
+  index: -1
+images/bingzhu0004
+  rotate: true
+  xy: 273, 213
+  size: 106, 82
+  orig: 164, 231
+  offset: 24, 9
+  index: -1
+images/bingzhu0005
+  rotate: false
+  xy: 300, 326
+  size: 127, 105
+  orig: 164, 231
+  offset: 19, 14
+  index: -1
+images/bingzhu0006
+  rotate: false
+  xy: 160, 321
+  size: 138, 110
+  orig: 164, 231
+  offset: 14, 15
+  index: -1
+images/bingzhu0007
+  rotate: false
+  xy: 2, 106
+  size: 147, 108
+  orig: 164, 231
+  offset: 9, 22
+  index: -1
+images/bingzhu0008
+  rotate: false
+  xy: 2, 216
+  size: 152, 107
+  orig: 164, 231
+  offset: 7, 27
+  index: -1
+images/bingzhu0009
+  rotate: false
+  xy: 2, 325
+  size: 156, 106
+  orig: 164, 231
+  offset: 5, 30
+  index: -1
+images/bingzhu0010
+  rotate: true
+  xy: 396, 173
+  size: 151, 14
+  orig: 164, 231
+  offset: 9, 123
+  index: -1

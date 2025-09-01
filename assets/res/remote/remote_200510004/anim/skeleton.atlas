@@ -1,0 +1,34 @@
+
+skeleton.png
+size: 97,97
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xjnfeiji1
+  rotate: false
+  xy: 2, 64
+  size: 56, 31
+  orig: 63, 57
+  offset: 4, 13
+  index: -1
+xjnfeiji2
+  rotate: false
+  xy: 60, 64
+  size: 35, 31
+  orig: 63, 57
+  offset: 24, 13
+  index: -1
+xjnfeiji4
+  rotate: false
+  xy: 60, 64
+  size: 35, 31
+  orig: 63, 57
+  offset: 24, 13
+  index: -1
+xjnfeiji3
+  rotate: false
+  xy: 2, 31
+  size: 48, 31
+  orig: 63, 57
+  offset: 12, 13
+  index: -1

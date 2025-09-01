@@ -1,0 +1,14 @@
+<TextureAtlas name="aaa" imagePath="texture.png">
+ <SubTexture name="fdfsdfygui" x="0" y="28" width="513" height="116"/>
+ <SubTexture name="fgrdthguhi" x="248" y="345" width="309" height="53"/>
+ <SubTexture name="sdgansrglaserh" x="0" y="0" width="884" height="27"/>
+ <SubTexture name="dfghjkl" x="0" y="146" width="420" height="50"/>
+ <SubTexture name="fghjkl;'" x="787" y="86" width="202" height="152"/>
+ <SubTexture name="fadgshfjl;" x="694" y="240" width="239" height="161"/>
+ <SubTexture name="gdshfjkl;'-" x="515" y="28" width="270" height="164"/>
+ <SubTexture name="fagdshfjklg;'" x="0" y="198" width="246" height="164"/>
+ <SubTexture name="fghfjkgl;'" x="422" y="194" width="270" height="149"/>
+ <SubTexture name="fgshjfkl" x="0" y="364" width="184" height="143"/>
+ <SubTexture name="fgjkdgl" x="248" y="198" width="151" height="136"/>
+ <SubTexture name="fghfjkl;u'-" x="885" y="0" width="120" height="84"/>
+</TextureAtlas>

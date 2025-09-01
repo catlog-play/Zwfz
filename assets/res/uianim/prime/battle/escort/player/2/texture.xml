@@ -1,0 +1,6 @@
+<TextureAtlas name="zzz_2" imagePath="texture.png">
+ <SubTexture name="uxcjgdsfhbcxgh" x="78" y="0" width="76" height="55"/>
+ <SubTexture name="cxf8b48d5fhs" x="0" y="0" width="76" height="55"/>
+ <SubTexture name="x4f5gh5df45hsd3" x="156" y="0" width="76" height="55"/>
+ <SubTexture name="s7d88dzfh" x="0" y="57" width="76" height="55"/>
+</TextureAtlas>

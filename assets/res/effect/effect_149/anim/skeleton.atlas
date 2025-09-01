@@ -1,0 +1,132 @@
+
+skeleton.png
+size: 678,678
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jingying0001
+  rotate: true
+  xy: 166, 548
+  size: 128, 160
+  orig: 147, 197
+  offset: 9, 4
+  index: -1
+jingying0002
+  rotate: true
+  xy: 328, 548
+  size: 128, 171
+  orig: 147, 197
+  offset: 11, 4
+  index: -1
+jingying0003
+  rotate: true
+  xy: 179, 147
+  size: 133, 175
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0004
+  rotate: true
+  xy: 190, 282
+  size: 132, 186
+  orig: 147, 197
+  offset: 9, 4
+  index: -1
+jingying0005
+  rotate: true
+  xy: 2, 416
+  size: 131, 162
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0006
+  rotate: true
+  xy: 356, 116
+  size: 133, 173
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0007
+  rotate: false
+  xy: 531, 386
+  size: 134, 160
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0008
+  rotate: false
+  xy: 531, 78
+  size: 134, 171
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0009
+  rotate: true
+  xy: 2, 149
+  size: 132, 175
+  orig: 147, 197
+  offset: 9, 4
+  index: -1
+jingying0010
+  rotate: true
+  xy: 2, 283
+  size: 131, 186
+  orig: 147, 197
+  offset: 10, 4
+  index: -1
+jingying0011
+  rotate: true
+  xy: 514, 251
+  size: 133, 162
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0012
+  rotate: true
+  xy: 175, 10
+  size: 135, 173
+  orig: 147, 197
+  offset: 7, 4
+  index: -1
+jingying0013
+  rotate: false
+  xy: 378, 254
+  size: 134, 160
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0014
+  rotate: true
+  xy: 2, 13
+  size: 134, 171
+  orig: 147, 197
+  offset: 7, 4
+  index: -1
+jingying0015
+  rotate: true
+  xy: 166, 416
+  size: 130, 175
+  orig: 147, 197
+  offset: 8, 4
+  index: -1
+jingying0016
+  rotate: true
+  xy: 343, 416
+  size: 130, 186
+  orig: 147, 197
+  offset: 11, 4
+  index: -1
+jingying0017
+  rotate: true
+  xy: 2, 549
+  size: 127, 162
+  orig: 147, 197
+  offset: 12, 4
+  index: -1
+jingying0018
+  rotate: true
+  xy: 501, 548
+  size: 128, 173
+  orig: 147, 197
+  offset: 13, 4
+  index: -1

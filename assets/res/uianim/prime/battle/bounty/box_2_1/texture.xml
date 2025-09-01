@@ -1,0 +1,4 @@
+<TextureAtlas name="uianim/prime/battle/bounty/box_2_1" imagePath="texture.png">
+ <SubTexture name="重复项目文件夹/ucbvasdgadrg" x="0" y="0" width="286" height="192"/>
+ <SubTexture name="上级宝箱1.png" x="288" y="0" width="120" height="123"/>
+</TextureAtlas>

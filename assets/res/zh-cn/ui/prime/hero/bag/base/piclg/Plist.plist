@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/guiyin.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{153,1},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/guiyin-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{338,1},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/huoban.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,93},{133,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{133,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/nameBg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{470,1},{179,31}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{179,31}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/qiyue.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{382,1},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/qiyue-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{426,1},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/tujiantub.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{150,90}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{150,90}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/yuesheng.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{153,45},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/yuesheng-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{153,89},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/base/piclg/zhanli.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{470,182},{59,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{59,29}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{502,242}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>502</integer>
+			<key>height</key>
+			<integer>242</integer>
+		</dict>
+	</dict>
+</plist>

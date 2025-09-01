@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/parallel/main/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,643},{312,360}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{312,360}</string>
+			</dict>
+			<key>ui/prime/parallel/main/pic/safda.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1851,157},{463,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{463,32}</string>
+			</dict>
+			<key>ui/prime/parallel/main/pic/xiaodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1798,1},{1018,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{1018,51}</string>
+			</dict>
+			<key>ui/prime/parallel/main/pic/match_di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1321,1},{942,475}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{942,475}</string>
+			</dict>
+			<key>ui/prime/parallel/main/pic/name_di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1885,157},{34,35}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{34,35}</string>
+			</dict>
+			<key>ui/prime/parallel/main/pic/text_di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1851,622},{52,33}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{52,33}</string>
+			</dict>
+			<key>ui/prime/parallel/main/pic/zhandou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1851,1},{184,154}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{184,154}</string>
+			</dict>
+			<key>ui/prime/parallel/main/pic/ditu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{1318,640}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{1318,640}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{2036,1020}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>2036</integer>
+			<key>height</key>
+			<integer>1020</integer>
+		</dict>
+	</dict>
+</plist>

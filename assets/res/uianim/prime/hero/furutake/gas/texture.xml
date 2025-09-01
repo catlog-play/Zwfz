@@ -1,0 +1,6 @@
+<TextureAtlas name="gas" imagePath="texture.png">
+ <SubTexture name="xrctyv" x="19" y="0" width="17" height="24"/>
+ <SubTexture name="sdtvb" x="0" y="0" width="17" height="25"/>
+ <SubTexture name="serdtfyguh" x="38" y="24" width="16" height="22"/>
+ <SubTexture name="洒5d6fgh" x="38" y="0" width="17" height="22"/>
+</TextureAtlas>

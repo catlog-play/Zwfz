@@ -1,0 +1,101 @@
+<dragonBones name="line" frameRate="30" version="2.3">
+ <armature name="line">
+  <bone name="图层 1">
+   <transform x="-24.1" y="2.15" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0" blendMode="add">
+    <display name="dfadgfhjkl" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="41" pY="47"/>
+    </display>
+    <display name="fgkl;" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="61" pY="45.5"/>
+    </display>
+    <display name="fghjkl;'gdshf" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="67.5" pY="48"/>
+    </display>
+    <display name="fsaghdfjg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="92" pY="66.5"/>
+    </display>
+    <display name="twetwey" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="75.5" pY="59"/>
+    </display>
+    <display name="fdghfdgk" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="73" pY="57"/>
+    </display>
+    <display name="yfdhfgjk" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="68" pY="58"/>
+    </display>
+    <display name="gsdgdfjfhgj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="70" pY="54.5"/>
+    </display>
+    <display name="hdghdfj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="81.5" pY="63.5"/>
+    </display>
+    <display name="gfdhfghk" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="68" pY="64"/>
+    </display>
+    <display name="gdsgdfhfdj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="67" pY="67.5"/>
+    </display>
+    <display name="gdfhcvjhncvb" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="63.5" pY="68"/>
+    </display>
+    <display name="iopouip" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="63" pY="53.5"/>
+    </display>
+    <display name="fghgkl;'" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="59" pY="45.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0.3" duration="29" scale="1" loop="0" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-24.1" y="2.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="6" y="10.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="5" y="2.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="3.15" y="-0.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="2.3" y="-2.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="9.65" y="0.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="9.65" y="-16" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="11.9" y="-21.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-0.45" y="-4.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="6.1" y="-5.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+	<frame duration="1" event="show"/>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="11" y="-4.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="2">
+     <transform x="5.15" y="-5.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="2">
+     <transform x="10.45" y="-14.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="13" duration="2">
+     <transform x="14.9" y="-4.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,146 @@
+
+skeleton.png
+size: 235,235
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pgbao
+  rotate: false
+  xy: 2, 50
+  size: 60, 60
+  orig: 76, 71
+  offset: 1, 10
+  index: -1
+pgbao2
+  rotate: false
+  xy: 2, 112
+  size: 63, 60
+  orig: 76, 71
+  offset: 2, 9
+  index: -1
+pgbao3
+  rotate: false
+  xy: 2, 174
+  size: 67, 59
+  orig: 76, 71
+  offset: 3, 10
+  index: -1
+pgbao4
+  rotate: false
+  xy: 71, 179
+  size: 59, 54
+  orig: 76, 71
+  offset: 5, 13
+  index: -1
+pghuos1
+  rotate: false
+  xy: 132, 205
+  size: 71, 28
+  orig: 79, 41
+  offset: 4, 7
+  index: -1
+pghuos2
+  rotate: true
+  xy: 205, 184
+  size: 49, 28
+  orig: 79, 41
+  offset: 25, 6
+  index: -1
+pghuos3
+  rotate: true
+  xy: 155, 21
+  size: 55, 29
+  orig: 79, 41
+  offset: 21, 6
+  index: -1
+pghuos4
+  rotate: false
+  xy: 64, 11
+  size: 56, 32
+  orig: 79, 41
+  offset: 18, 4
+  index: -1
+pghuos5
+  rotate: false
+  xy: 2, 12
+  size: 60, 36
+  orig: 79, 41
+  offset: 13, 2
+  index: -1
+pghuos6
+  rotate: true
+  xy: 64, 45
+  size: 65, 31
+  orig: 79, 41
+  offset: 10, 7
+  index: -1
+pghuos7
+  rotate: true
+  xy: 203, 115
+  size: 67, 30
+  orig: 79, 41
+  offset: 8, 7
+  index: -1
+pghuos8
+  rotate: false
+  xy: 132, 174
+  size: 69, 29
+  orig: 79, 41
+  offset: 6, 7
+  index: -1
+pghuox1
+  rotate: true
+  xy: 186, 23
+  size: 53, 30
+  orig: 73, 49
+  offset: 14, 11
+  index: -1
+pghuox2
+  rotate: false
+  xy: 131, 110
+  size: 55, 30
+  orig: 73, 49
+  offset: 13, 11
+  index: -1
+pghuox3
+  rotate: true
+  xy: 122, 2
+  size: 55, 31
+  orig: 73, 49
+  offset: 12, 11
+  index: -1
+pghuox4
+  rotate: false
+  xy: 71, 150
+  size: 57, 27
+  orig: 73, 49
+  offset: 11, 10
+  index: -1
+pghuox5
+  rotate: true
+  xy: 97, 59
+  size: 56, 32
+  orig: 73, 49
+  offset: 11, 7
+  index: -1
+pghuox6
+  rotate: false
+  xy: 67, 117
+  size: 61, 31
+  orig: 73, 49
+  offset: 7, 7
+  index: -1
+pghuox7
+  rotate: false
+  xy: 130, 142
+  size: 64, 30
+  orig: 73, 49
+  offset: 4, 9
+  index: -1
+pghuox8
+  rotate: false
+  xy: 131, 78
+  size: 55, 30
+  orig: 73, 49
+  offset: 13, 10
+  index: -1

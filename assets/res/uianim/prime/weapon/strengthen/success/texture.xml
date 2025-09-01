@@ -1,0 +1,22 @@
+<TextureAtlas name="法宝强化(导图)" imagePath="texture.png">
+ <SubTexture name="xhcvaskdgase" x="855" y="136" width="107" height="22"/>
+ <SubTexture name="xufgjsawaegs" x="855" y="0" width="134" height="134"/>
+ <SubTexture name="5s48g5sad_0_0" x="684" y="0" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_1" x="171" y="352" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_2" x="684" y="176" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_3" x="0" y="528" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_4" x="0" y="176" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_5" x="0" y="0" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_6" x="171" y="176" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_7" x="171" y="528" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_8" x="342" y="352" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_9" x="171" y="0" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_10" x="0" y="352" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_11" x="684" y="352" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_12" x="342" y="0" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_13" x="513" y="352" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_14" x="342" y="176" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_15" x="342" y="528" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_16" x="513" y="176" width="169" height="174"/>
+ <SubTexture name="5s48g5sad_0_17" x="513" y="0" width="169" height="174"/>
+</TextureAtlas>

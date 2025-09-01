@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/bag/base/pic/tubiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{472,1},{51,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{51,64}</string>
+			</dict>
+			<key>ui/prime/hero/bag/base/pic/di-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{236,482}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{236,482}</string>
+			</dict>
+			<key>ui/prime/hero/bag/base/pic/xx.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{472,67},{33,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{33,38}</string>
+			</dict>
+			<key>ui/prime/hero/bag/base/pic/xx-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{472,107},{33,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{33,38}</string>
+			</dict>
+			<key>ui/prime/hero/bag/base/pic/di-2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{239,1},{231,476}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{231,476}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{524,484}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>524</integer>
+			<key>height</key>
+			<integer>484</integer>
+		</dict>
+	</dict>
+</plist>

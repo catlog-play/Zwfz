@@ -1,0 +1,27 @@
+<dragonBones name="四个评分+一个盖章动画(导图) (3)" frameRate="30" version="2.3">
+ <armature name="uianim/prime/fb/ending/seal">
+  <bone name="图层 1">
+   <transform x="0.1" y="0.05" skX="0" skY="0" scX="2.3" scY="2.3"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="ujdgvdsarh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="130" pY="128"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="14" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="1" duration="4">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="2.3" scY="2.3" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="2">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="8">
+     <transform x="0.1" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

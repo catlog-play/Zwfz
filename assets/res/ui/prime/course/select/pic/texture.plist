@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/course/select/pic/diff_icon_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{518,160},{123,118}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{123,118}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/diff_icon_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{417,1},{124,157}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{124,157}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/diff_icon_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{392,209},{124,183}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{124,183}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/diff_icon_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{292,1},{123,206}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{123,206}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/diff_icon_5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{266,227},{124,223}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{124,223}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/renwukuangdi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{163,235}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{163,235}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/suotou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{392,394},{84,105}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{84,105}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/xuanzhongkuang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,238},{137,220}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{137,220}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/diff_icon_6.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{140,238},{124,241}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{124,241}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/zhezhao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{166,1},{124,224}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{124,224}</string>
+			</dict>
+			<key>ui/prime/course/select/pic/closebtn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,460},{57,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{57,49}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{637,510}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>637</integer>
+			<key>height</key>
+			<integer>510</integer>
+		</dict>
+	</dict>
+</plist>

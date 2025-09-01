@@ -1,0 +1,12 @@
+<TextureAtlas name="大门右龙骨提交版" imagePath="texture.png">
+ <SubTexture name="dxfhbdfbsdrth" x="0" y="313" width="170" height="76"/>
+ <SubTexture name="dxfhbdfbsdrth 副本" x="288" y="316" width="130" height="76"/>
+ <SubTexture name="dsadasd" x="339" y="166" width="149" height="149"/>
+ <SubTexture name="fasdavc" x="0" y="391" width="120" height="85"/>
+ <SubTexture name="ua" x="0" y="164" width="175" height="147"/>
+ <SubTexture name="fusakd" x="0" y="0" width="201" height="162"/>
+ <SubTexture name="fusak" x="203" y="0" width="195" height="164"/>
+ <SubTexture name="fausjkd" x="177" y="166" width="160" height="146"/>
+ <SubTexture name="fduasjkdlasd" x="172" y="314" width="114" height="114"/>
+ <SubTexture name="dasczxc" x="400" y="0" width="26" height="23"/>
+</TextureAtlas>

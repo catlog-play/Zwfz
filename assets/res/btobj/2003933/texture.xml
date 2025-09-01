@@ -1,0 +1,7 @@
+<TextureAtlas name="hdcdxgsdfg 副本 2" imagePath="texture.png">
+ <SubTexture name="0000.png" x="0" y="0" width="90" height="280"/>
+ <SubTexture name="0002.png" x="184" y="0" width="90" height="280"/>
+ <SubTexture name="0004.png" x="92" y="0" width="90" height="280"/>
+ <SubTexture name="0006.png" x="368" y="0" width="90" height="280"/>
+ <SubTexture name="0008.png" x="276" y="0" width="90" height="280"/>
+</TextureAtlas>

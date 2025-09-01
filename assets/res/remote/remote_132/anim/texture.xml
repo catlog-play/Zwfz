@@ -1,0 +1,10 @@
+<TextureAtlas name="斯拉远程导图" imagePath="texture.png">
+ <SubTexture name="位图 35" x="0" y="0" width="94" height="97"/>
+ <SubTexture name="位图 36" x="197" y="0" width="96" height="94"/>
+ <SubTexture name="位图 37" x="96" y="0" width="99" height="91"/>
+ <SubTexture name="位图 38" x="390" y="87" width="101" height="85"/>
+ <SubTexture name="位图 39" x="390" y="0" width="102" height="85"/>
+ <SubTexture name="位图 40" x="191" y="96" width="98" height="87"/>
+ <SubTexture name="位图 41" x="96" y="93" width="93" height="93"/>
+ <SubTexture name="位图 42" x="295" y="0" width="93" height="97"/>
+</TextureAtlas>

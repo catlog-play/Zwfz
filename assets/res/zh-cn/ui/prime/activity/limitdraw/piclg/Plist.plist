@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,432},{294,165}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{294,165}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{105,728},{78,77}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{78,77}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/only.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{193,887},{66,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{66,37}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/rank.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{263,429}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{263,429}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/reward.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,975},{151,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{151,44}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/draw1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{105,847},{102,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{102,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/draw2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{105,808},{125,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{125,37}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,923},{190,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{190,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/biaoti1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{53,728},{190,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{190,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/jifenjiangli.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{154,975},{151,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{151,44}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/limitdraw/piclg/title_award_list.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,728},{193,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{193,50}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{306,1020}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>306</integer>
+			<key>height</key>
+			<integer>1020</integer>
+		</dict>
+	</dict>
+</plist>

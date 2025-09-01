@@ -1,0 +1,5 @@
+<TextureAtlas name="new动画+宝箱(导图)" imagePath="texture.png">
+ <SubTexture name="yshxcvawsrg" x="0" y="133" width="156" height="40"/>
+ <SubTexture name="xhcvdzflbsdfgj" x="0" y="76" width="169" height="55"/>
+ <SubTexture name="uxdjgvsfdgdrh" x="0" y="0" width="188" height="74"/>
+</TextureAtlas>

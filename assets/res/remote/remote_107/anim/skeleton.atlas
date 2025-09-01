@@ -1,0 +1,125 @@
+
+skeleton.png
+size: 430,430
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack1 tx/1b (1)
+  rotate: true
+  xy: 165, 229
+  size: 73, 56
+  orig: 140, 119
+  offset: 32, 28
+  index: -1
+attack1 tx/1b (2)
+  rotate: false
+  xy: 153, 158
+  size: 93, 69
+  orig: 140, 119
+  offset: 22, 21
+  index: -1
+attack1 tx/1b (3)
+  rotate: false
+  xy: 149, 83
+  size: 98, 73
+  orig: 140, 119
+  offset: 20, 19
+  index: -1
+attack1 tx/1b (4)
+  rotate: false
+  xy: 320, 311
+  size: 108, 79
+  orig: 140, 119
+  offset: 15, 16
+  index: -1
+attack1 tx/1b (5)
+  rotate: false
+  xy: 281, 17
+  size: 109, 82
+  orig: 140, 119
+  offset: 15, 15
+  index: -1
+attack1 tx/1f (1)
+  rotate: false
+  xy: 2, 164
+  size: 149, 68
+  orig: 169, 76
+  offset: 20, 4
+  index: -1
+attack1 tx/1f (11)
+  rotate: false
+  xy: 2, 24
+  size: 144, 68
+  orig: 169, 76
+  offset: 25, 4
+  index: -1
+attack1 tx/1f (13)
+  rotate: false
+  xy: 148, 13
+  size: 131, 68
+  orig: 169, 76
+  offset: 38, 4
+  index: -1
+attack1 tx/1f (15)
+  rotate: false
+  xy: 223, 241
+  size: 142, 68
+  orig: 169, 76
+  offset: 27, 4
+  index: -1
+attack1 tx/1f (3)
+  rotate: false
+  xy: 2, 94
+  size: 145, 68
+  orig: 169, 76
+  offset: 24, 4
+  index: -1
+attack1 tx/1f (5)
+  rotate: false
+  xy: 2, 234
+  size: 161, 68
+  orig: 169, 76
+  offset: 8, 4
+  index: -1
+attack1 tx/1f (7)
+  rotate: false
+  xy: 248, 171
+  size: 126, 68
+  orig: 169, 76
+  offset: 43, 4
+  index: -1
+attack1 tx/1f (9)
+  rotate: false
+  xy: 249, 101
+  size: 141, 68
+  orig: 169, 76
+  offset: 28, 4
+  index: -1
+attack1 tx/1t (1)
+  rotate: false
+  xy: 2, 304
+  size: 214, 26
+  orig: 368, 45
+  offset: 2, 6
+  index: -1
+attack1 tx/1t (2)
+  rotate: false
+  xy: 2, 392
+  size: 339, 36
+  orig: 368, 45
+  offset: 4, 1
+  index: -1
+attack1 tx/1t (3)
+  rotate: false
+  xy: 2, 360
+  size: 316, 30
+  orig: 368, 45
+  offset: 48, 4
+  index: -1
+attack1 tx/1t (4)
+  rotate: false
+  xy: 2, 332
+  size: 250, 26
+  orig: 368, 45
+  offset: 114, 6
+  index: -1

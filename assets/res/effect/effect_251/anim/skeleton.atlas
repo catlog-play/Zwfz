@@ -1,0 +1,125 @@
+
+skeleton.png
+size: 988,988
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk3yuanchengdian0001
+  rotate: true
+  xy: 607, 217
+  size: 110, 302
+  orig: 453, 428
+  offset: 46, 58
+  index: -1
+atk3yuanchengdian0002
+  rotate: true
+  xy: 620, 514
+  size: 223, 313
+  orig: 453, 428
+  offset: 60, 52
+  index: -1
+atk3yuanchengdian0003
+  rotate: true
+  xy: 298, 299
+  size: 219, 307
+  orig: 453, 428
+  offset: 65, 55
+  index: -1
+atk3yuanchengdian0004
+  rotate: true
+  xy: 271, 68
+  size: 229, 321
+  orig: 453, 428
+  offset: 78, 51
+  index: -1
+atk3yuanchengdian0005
+  rotate: true
+  xy: 302, 520
+  size: 188, 313
+  orig: 453, 428
+  offset: 104, 56
+  index: -1
+atk3yuanchengdian0006
+  rotate: true
+  xy: 607, 329
+  size: 183, 324
+  orig: 453, 428
+  offset: 105, 54
+  index: -1
+atk3yuanchengdian0007
+  rotate: true
+  xy: 620, 739
+  size: 247, 313
+  orig: 453, 428
+  offset: 115, 59
+  index: -1
+atk3yuanchengdian0008
+  rotate: false
+  xy: 2, 68
+  size: 267, 301
+  orig: 453, 428
+  offset: 111, 65
+  index: -1
+atk3yuanchengdian0009
+  rotate: false
+  xy: 2, 679
+  size: 298, 307
+  orig: 453, 428
+  offset: 101, 64
+  index: -1
+atk3yuanchengdian0010
+  rotate: true
+  xy: 2, 371
+  size: 306, 294
+  orig: 453, 428
+  offset: 97, 67
+  index: -1
+atk3yuanchengquan0001
+  rotate: false
+  xy: 594, 117
+  size: 273, 47
+  orig: 347, 135
+  offset: 33, 46
+  index: -1
+atk3yuanchengquan0002
+  rotate: false
+  xy: 594, 166
+  size: 282, 49
+  orig: 347, 135
+  offset: 29, 45
+  index: -1
+atk3yuanchengquan0003
+  rotate: false
+  xy: 2, 17
+  size: 291, 49
+  orig: 347, 135
+  offset: 24, 45
+  index: -1
+atk3yuanchengquan0004
+  rotate: true
+  xy: 935, 685
+  size: 301, 51
+  orig: 347, 135
+  offset: 19, 44
+  index: -1
+atk3yuanchengquan0005
+  rotate: false
+  xy: 295, 17
+  size: 287, 49
+  orig: 347, 135
+  offset: 26, 45
+  index: -1
+atk3yuanchengquan0006
+  rotate: false
+  xy: 594, 68
+  size: 273, 47
+  orig: 347, 135
+  offset: 33, 46
+  index: -1
+atk3yuanchengzj
+  rotate: true
+  xy: 302, 710
+  size: 276, 316
+  orig: 308, 329
+  offset: 14, 8
+  index: -1

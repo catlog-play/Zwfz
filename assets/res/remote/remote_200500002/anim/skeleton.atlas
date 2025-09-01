@@ -1,0 +1,209 @@
+
+skeleton.png
+size: 567,567
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bomb0001
+  rotate: false
+  xy: 138, 2
+  size: 96, 53
+  orig: 163, 185
+  offset: 32, 20
+  index: -1
+images/bomb0002
+  rotate: false
+  xy: 253, 53
+  size: 107, 79
+  orig: 163, 185
+  offset: 31, 20
+  index: -1
+images/bomb0003
+  rotate: false
+  xy: 260, 156
+  size: 114, 109
+  orig: 163, 185
+  offset: 30, 20
+  index: -1
+images/bomb0004
+  rotate: false
+  xy: 139, 153
+  size: 119, 119
+  orig: 163, 185
+  offset: 26, 20
+  index: -1
+images/bomb0005
+  rotate: false
+  xy: 136, 57
+  size: 115, 94
+  orig: 163, 185
+  offset: 28, 20
+  index: -1
+images/bomb0006
+  rotate: true
+  xy: 376, 156
+  size: 109, 88
+  orig: 163, 185
+  offset: 30, 20
+  index: -1
+images/bomb0007
+  rotate: true
+  xy: 283, 294
+  size: 134, 148
+  orig: 163, 185
+  offset: 12, 12
+  index: -1
+images/bomb0008
+  rotate: false
+  xy: 140, 397
+  size: 141, 168
+  orig: 163, 185
+  offset: 12, 6
+  index: -1
+images/bomb0009
+  rotate: false
+  xy: 2, 389
+  size: 136, 176
+  orig: 163, 185
+  offset: 19, 4
+  index: -1
+images/bomb0010
+  rotate: false
+  xy: 2, 213
+  size: 135, 174
+  orig: 163, 185
+  offset: 19, 4
+  index: -1
+images/bomb0011
+  rotate: true
+  xy: 283, 430
+  size: 135, 174
+  orig: 163, 185
+  offset: 18, 3
+  index: -1
+images/bomb0012
+  rotate: false
+  xy: 2, 56
+  size: 132, 155
+  orig: 163, 185
+  offset: 20, 3
+  index: -1
+images/bomb0013
+  rotate: true
+  xy: 466, 176
+  size: 110, 97
+  orig: 163, 185
+  offset: 36, 38
+  index: -1
+images/bomb0014
+  rotate: true
+  xy: 420, 17
+  size: 65, 58
+  orig: 163, 185
+  offset: 65, 43
+  index: -1
+images/bomb0015
+  rotate: false
+  xy: 236, 15
+  size: 44, 36
+  orig: 163, 185
+  offset: 70, 43
+  index: -1
+images/bomb20001
+  rotate: false
+  xy: 459, 440
+  size: 81, 17
+  orig: 172, 65
+  offset: 6, 16
+  index: -1
+images/bomb20002
+  rotate: false
+  xy: 280, 267
+  size: 135, 25
+  orig: 172, 65
+  offset: 5, 17
+  index: -1
+images/bomb20003
+  rotate: false
+  xy: 260, 134
+  size: 134, 20
+  orig: 172, 65
+  offset: 7, 15
+  index: -1
+images/bomb20004
+  rotate: false
+  xy: 2, 3
+  size: 134, 23
+  orig: 172, 65
+  offset: 6, 14
+  index: -1
+images/bomb20005
+  rotate: false
+  xy: 2, 28
+  size: 134, 26
+  orig: 172, 65
+  offset: 6, 10
+  index: -1
+images/bomb20006
+  rotate: true
+  xy: 362, 2
+  size: 130, 27
+  orig: 172, 65
+  offset: 9, 10
+  index: -1
+images/bomb20007
+  rotate: true
+  xy: 391, 3
+  size: 129, 27
+  orig: 172, 65
+  offset: 10, 13
+  index: -1
+images/bomb20008
+  rotate: false
+  xy: 480, 10
+  size: 65, 50
+  orig: 172, 65
+  offset: 100, 6
+  index: -1
+images/bomb20009
+  rotate: false
+  xy: 478, 120
+  size: 67, 54
+  orig: 172, 65
+  offset: 100, 5
+  index: -1
+images/bomb20010
+  rotate: true
+  xy: 420, 84
+  size: 70, 56
+  orig: 172, 65
+  offset: 100, 4
+  index: -1
+images/bomb20011
+  rotate: false
+  xy: 480, 62
+  size: 61, 56
+  orig: 172, 65
+  offset: 109, 3
+  index: -1
+images/tongyong0026
+  rotate: false
+  xy: 140, 274
+  size: 138, 121
+  orig: 158, 150
+  offset: 13, 17
+  index: -1
+images/tongyong0028
+  rotate: true
+  xy: 433, 288
+  size: 140, 132
+  orig: 159, 151
+  offset: 9, 3
+  index: -1
+images/tongyong0029
+  rotate: false
+  xy: 459, 459
+  size: 106, 106
+  orig: 158, 150
+  offset: 29, 15
+  index: -1

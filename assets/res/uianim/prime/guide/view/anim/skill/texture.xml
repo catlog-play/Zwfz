@@ -1,0 +1,6 @@
+<TextureAtlas name="skill_guide_skeleton" imagePath="texture.png">
+ <SubTexture name="items/segasgsreg" x="0" y="0" width="166" height="148"/>
+ <SubTexture name="items/4212453453" x="168" y="0" width="129" height="129"/>
+ <SubTexture name="items/sdgbasjeg" x="299" y="0" width="126" height="132"/>
+ <SubTexture name="items/sadughajsdogsarg" x="168" y="134" width="142" height="100"/>
+</TextureAtlas>

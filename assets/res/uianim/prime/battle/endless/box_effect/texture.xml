@@ -1,0 +1,3 @@
+<TextureAtlas name="开启宝箱(导图)" imagePath="texture.png">
+ <SubTexture name="ucbvasdgadrg" x="0" y="0" width="286" height="192"/>
+</TextureAtlas>

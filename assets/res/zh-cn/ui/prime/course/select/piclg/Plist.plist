@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/course/select/piclg/diff_name_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{447,1},{72,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{72,32}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/diff_name_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{447,75},{72,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{72,32}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/diff_name_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{447,223},{70,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{70,32}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/diff_name_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{447,149},{72,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{72,32}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/diff_name_5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{413,169},{72,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{72,32}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/diff_name_6.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{373,174},{71,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{71,32}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/saodang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{373,1},{171,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{171,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/saodang-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{413,1},{166,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{166,32}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/title_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{255,56}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{255,56}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/title_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{258,1},{255,56}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{255,56}</string>
+			</dict>
+			<key>zh-cn/ui/prime/course/select/piclg/title_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{316,1},{258,55}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{258,55}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{480,294}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>480</integer>
+			<key>height</key>
+			<integer>294</integer>
+		</dict>
+	</dict>
+</plist>

@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/common/hp/pic/2345678.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{13,1},{99,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{99,8}</string>
+			</dict>
+			<key>ui/common/hp/pic/43567.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{23,1},{99,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{99,8}</string>
+			</dict>
+			<key>ui/common/hp/pic/heroblood_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{101,10}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{101,10}</string>
+			</dict>
+			<key>ui/common/hp/pic/heroblood_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{33,1},{99,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{99,8}</string>
+			</dict>
+			<key>ui/common/hp/pic/heroblood_5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{43,1},{99,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{99,8}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{52,103}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>52</integer>
+			<key>height</key>
+			<integer>103</integer>
+		</dict>
+	</dict>
+</plist>

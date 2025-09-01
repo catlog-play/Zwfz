@@ -1,0 +1,7 @@
+<TextureAtlas name="dfjkl" imagePath="texture.png">
+ <SubTexture name="fghj" x="0" y="0" width="199" height="63"/>
+ <SubTexture name="重复项目文件夹/cvnm," x="0" y="65" width="30" height="30"/>
+ <SubTexture name="dfgjkl;" x="201" y="44" width="50" height="26"/>
+ <SubTexture name="fdfjkl;" x="32" y="65" width="30" height="30"/>
+ <SubTexture name="fgdsfhjkhgl" x="201" y="0" width="42" height="42"/>
+</TextureAtlas>

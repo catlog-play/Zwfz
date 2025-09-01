@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/shop/wake/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{929,527}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{929,527}</string>
+			</dict>
+			<key>ui/prime/shop/wake/pic/fasdf.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{932,1},{136,30}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{136,30}</string>
+			</dict>
+			<key>ui/prime/shop/wake/pic/suipian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{964,1},{39,33}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{39,33}</string>
+			</dict>
+			<key>ui/prime/shop/wake/pic/asdfa.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,530},{864,373}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{864,373}</string>
+			</dict>
+			<key>ui/prime/shop/wake/pic/189.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{867,530},{120,120}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{120,120}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{1004,904}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1004</integer>
+			<key>height</key>
+			<integer>904</integer>
+		</dict>
+	</dict>
+</plist>

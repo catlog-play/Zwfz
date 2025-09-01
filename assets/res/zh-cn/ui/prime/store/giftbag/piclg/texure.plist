@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/store/giftbag/piclg/finish.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{245,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{245,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/store/giftbag/piclg/sale2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,87},{193,76}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{193,76}</string>
+			</dict>
+			<key>zh-cn/ui/prime/store/giftbag/piclg/title.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{248,1},{217,92}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{217,92}</string>
+			</dict>
+			<key>zh-cn/ui/prime/store/giftbag/piclg/sale1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{196,95},{193,76}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{193,76}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texure.png</string>
+			<key>realTextureFileName</key>
+			<string>texure.png</string>
+			<key>size</key>
+			<string>{466,172}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>466</integer>
+			<key>height</key>
+			<integer>172</integer>
+		</dict>
+	</dict>
+</plist>

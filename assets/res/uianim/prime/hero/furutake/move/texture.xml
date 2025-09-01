@@ -1,0 +1,13 @@
+<TextureAtlas name="move" imagePath="texture.png">
+ <SubTexture name="aesrxdtcfg" x="363" y="352" width="350" height="43"/>
+ <SubTexture name="aezsrxc" x="363" y="295" width="361" height="55"/>
+ <SubTexture name="rtfvyb" x="0" y="270" width="361" height="95"/>
+ <SubTexture name="sdfgh" x="448" y="172" width="383" height="121"/>
+ <SubTexture name="rdtfg" x="471" y="0" width="416" height="109"/>
+ <SubTexture name="rutcyvb" x="457" y="111" width="451" height="59"/>
+ <SubTexture name="rdtyfgh" x="0" y="138" width="446" height="60"/>
+ <SubTexture name="6f7ghj" x="0" y="68" width="455" height="68"/>
+ <SubTexture name="4d68f7g8hj" x="0" y="0" width="469" height="66"/>
+ <SubTexture name="5d6fgh" x="0" y="200" width="422" height="68"/>
+ <SubTexture name="aesrdf" x="888" y="0" width="72" height="28"/>
+</TextureAtlas>

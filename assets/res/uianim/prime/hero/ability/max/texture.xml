@@ -1,0 +1,3 @@
+<TextureAtlas name="uianim/prime/hero/ability/max" imagePath="texture.png">
+ <SubTexture name="afgdfafd" x="0" y="0" width="54" height="22"/>
+</TextureAtlas>

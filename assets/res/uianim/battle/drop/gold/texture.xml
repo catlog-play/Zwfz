@@ -1,0 +1,9 @@
+<TextureAtlas name="金币动画(导图)" imagePath="texture.png">
+ <SubTexture name="位图 1" x="0" y="0" width="36" height="36"/>
+ <SubTexture name="位图 2" x="71" y="0" width="30" height="36"/>
+ <SubTexture name="位图 3" x="103" y="0" width="23" height="36"/>
+ <SubTexture name="位图 4" x="37" y="38" width="10" height="36"/>
+ <SubTexture name="位图 5" x="25" y="38" width="10" height="36"/>
+ <SubTexture name="位图 6" x="0" y="38" width="23" height="36"/>
+ <SubTexture name="位图 7" x="38" y="0" width="31" height="36"/>
+</TextureAtlas>

@@ -1,0 +1,419 @@
+
+skeleton.png
+size: 850,772
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+apple
+  rotate: false
+  xy: 94, 9
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+ball/xxx0001
+  rotate: false
+  xy: 601, 272
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0002
+  rotate: false
+  xy: 613, 144
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0003
+  rotate: true
+  xy: 712, 320
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0004
+  rotate: true
+  xy: 677, 244
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0005
+  rotate: false
+  xy: 689, 167
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0006
+  rotate: true
+  xy: 754, 244
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0007
+  rotate: false
+  xy: 765, 167
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0008
+  rotate: true
+  xy: 689, 91
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0009
+  rotate: false
+  xy: 766, 90
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball/xxx0010
+  rotate: true
+  xy: 683, 15
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+ball2_hou
+  rotate: true
+  xy: 230, 311
+  size: 219, 54
+  orig: 219, 54
+  offset: 0, 0
+  index: -1
+ball2_lighthou
+  rotate: true
+  xy: 550, 23
+  size: 92, 91
+  orig: 92, 93
+  offset: 0, 1
+  index: -1
+ball2_qian
+  rotate: false
+  xy: 262, 555
+  size: 236, 70
+  orig: 238, 71
+  offset: 1, 1
+  index: -1
+body
+  rotate: false
+  xy: 2, 532
+  size: 258, 238
+  orig: 258, 238
+  offset: 0, 0
+  index: -1
+body_2
+  rotate: false
+  xy: 2, 52
+  size: 142, 189
+  orig: 142, 189
+  offset: 0, 0
+  index: -1
+daimao
+  rotate: true
+  xy: 809, 480
+  size: 30, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+daizi111
+  rotate: false
+  xy: 792, 402
+  size: 15, 103
+  orig: 15, 103
+  offset: 0, 0
+  index: -1
+daizi12
+  rotate: false
+  xy: 805, 704
+  size: 43, 66
+  orig: 43, 66
+  offset: 0, 0
+  index: -1
+daizi2222
+  rotate: false
+  xy: 466, 184
+  size: 52, 132
+  orig: 52, 133
+  offset: 0, 1
+  index: -1
+daizi333
+  rotate: false
+  xy: 475, 2
+  size: 73, 86
+  orig: 73, 87
+  offset: 0, 1
+  index: -1
+daizi3333
+  rotate: true
+  xy: 146, 2
+  size: 68, 117
+  orig: 68, 117
+  offset: 0, 0
+  index: -1
+datui1
+  rotate: true
+  xy: 260, 93
+  size: 89, 142
+  orig: 89, 142
+  offset: 0, 0
+  index: -1
+datui222
+  rotate: true
+  xy: 265, 4
+  size: 87, 130
+  orig: 87, 130
+  offset: 0, 0
+  index: -1
+huangguang
+  rotate: false
+  xy: 404, 90
+  size: 122, 92
+  orig: 122, 92
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: true
+  xy: 601, 221
+  size: 49, 70
+  orig: 49, 70
+  offset: 0, 0
+  index: -1
+light2
+  rotate: false
+  xy: 534, 631
+  size: 269, 139
+  orig: 271, 141
+  offset: 1, 1
+  index: -1
+light3
+  rotate: true
+  xy: 809, 39
+  size: 49, 23
+  orig: 51, 23
+  offset: 1, 0
+  index: -1
+light4
+  rotate: true
+  xy: 520, 216
+  size: 107, 79
+  orig: 107, 81
+  offset: 0, 1
+  index: -1
+light5
+  rotate: false
+  xy: 760, 30
+  size: 47, 58
+  orig: 47, 58
+  offset: 0, 0
+  index: -1
+light6
+  rotate: true
+  xy: 267, 290
+  size: 19, 17
+  orig: 19, 19
+  offset: 0, 1
+  index: -1
+light7
+  rotate: false
+  xy: 643, 19
+  size: 38, 37
+  orig: 40, 39
+  offset: 1, 1
+  index: -1
+light8
+  rotate: false
+  xy: 262, 627
+  size: 270, 143
+  orig: 270, 144
+  offset: 0, 0
+  index: -1
+light9
+  rotate: true
+  xy: 397, 2
+  size: 86, 76
+  orig: 88, 76
+  offset: 1, 0
+  index: -1
+liuhai1
+  rotate: true
+  xy: 230, 285
+  size: 24, 35
+  orig: 24, 35
+  offset: 0, 0
+  index: -1
+qunzi1
+  rotate: true
+  xy: 286, 318
+  size: 116, 199
+  orig: 116, 199
+  offset: 0, 0
+  index: -1
+qunzi222
+  rotate: false
+  xy: 534, 500
+  size: 166, 129
+  orig: 166, 129
+  offset: 0, 0
+  index: -1
+qunzi333
+  rotate: false
+  xy: 286, 184
+  size: 178, 132
+  orig: 178, 132
+  offset: 0, 0
+  index: -1
+qunzihou
+  rotate: false
+  xy: 286, 436
+  size: 204, 117
+  orig: 204, 117
+  offset: 0, 0
+  index: -1
+shangbi1
+  rotate: true
+  xy: 575, 349
+  size: 34, 101
+  orig: 34, 101
+  offset: 0, 0
+  index: -1
+shengzi1
+  rotate: true
+  xy: 2, 243
+  size: 287, 138
+  orig: 287, 138
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 500, 568
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+shouxiaobi1111
+  rotate: true
+  xy: 487, 325
+  size: 62, 86
+  orig: 62, 86
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 712, 396
+  size: 109, 78
+  orig: 109, 78
+  offset: 0, 0
+  index: -1
+toufa1
+  rotate: true
+  xy: 129, 28
+  size: 22, 15
+  orig: 22, 15
+  offset: 0, 0
+  index: -1
+toufa333
+  rotate: false
+  xy: 613, 119
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+tougfa2
+  rotate: false
+  xy: 806, 512
+  size: 30, 51
+  orig: 30, 51
+  offset: 0, 0
+  index: -1
+xiaotui1
+  rotate: false
+  xy: 146, 72
+  size: 112, 211
+  orig: 112, 211
+  offset: 0, 0
+  index: -1
+xiaotui2
+  rotate: false
+  xy: 142, 285
+  size: 86, 245
+  orig: 86, 245
+  offset: 0, 0
+  index: -1
+xingxing1
+  rotate: false
+  xy: 614, 385
+  size: 96, 113
+  orig: 97, 114
+  offset: 1, 0
+  index: -1
+xingxing2
+  rotate: true
+  xy: 678, 362
+  size: 21, 32
+  orig: 22, 32
+  offset: 1, 0
+  index: -1
+xingxing3
+  rotate: false
+  xy: 129, 6
+  size: 15, 20
+  orig: 16, 20
+  offset: 1, 0
+  index: -1
+xingxing4
+  rotate: true
+  xy: 2, 3
+  size: 47, 90
+  orig: 48, 92
+  offset: 1, 1
+  index: -1
+xingxing5
+  rotate: false
+  xy: 528, 117
+  size: 83, 97
+  orig: 85, 99
+  offset: 1, 1
+  index: -1
+xingxing6
+  rotate: false
+  xy: 702, 507
+  size: 102, 122
+  orig: 104, 123
+  offset: 1, 0
+  index: -1
+yifuhou
+  rotate: true
+  xy: 492, 389
+  size: 109, 120
+  orig: 109, 120
+  offset: 0, 0
+  index: -1
+zuoshangbi222
+  rotate: false
+  xy: 643, 58
+  size: 38, 84
+  orig: 38, 84
+  offset: 0, 0
+  index: -1
+zuoshou222
+  rotate: false
+  xy: 805, 650
+  size: 41, 52
+  orig: 41, 52
+  offset: 0, 0
+  index: -1
+zuoxiaobi222
+  rotate: true
+  xy: 806, 565
+  size: 83, 34
+  orig: 83, 34
+  offset: 0, 0
+  index: -1

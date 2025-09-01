@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/flashsale/piclg/bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{1000,590}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{1000,590}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/flashsale/piclg/noInfo.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{593,1},{258,99}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{258,99}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/flashsale/piclg/sale.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{593,261},{156,86}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{156,86}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{693,1002}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>693</integer>
+			<key>height</key>
+			<integer>1002</integer>
+		</dict>
+	</dict>
+</plist>

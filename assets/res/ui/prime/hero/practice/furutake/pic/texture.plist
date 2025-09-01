@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/practice/furutake/pic/jindutiao1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{212,159},{152,18}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{152,18}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/jindutiaodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{214,1},{156,22}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{156,22}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/wenhao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{145,1},{67,66}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{67,66}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/gasicon.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,227},{36,45}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{36,45}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/guwuicon.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{192,347},{31,31}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{31,31}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/default.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,113},{125,122}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{125,122}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/3242.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{192,313},{33,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{33,32}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/3456o.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{145,69},{48,69}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{48,69}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/jiantou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{139,140},{43,54}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{43,54}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/scale.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,185},{40,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{40,43}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{238,1},{191,15}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{191,15}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/1-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{128,113},{187,9}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{187,9}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{195,69},{191,15}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{191,15}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/2-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{139,185},{187,9}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{187,9}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/ansefa.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,274},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/diasdf.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,316},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/kuang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{142,110}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,110}</string>
+			</dict>
+			<key>ui/prime/hero/practice/furutake/pic/xdi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{232,194},{130,18}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{130,18}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{254,379}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>254</integer>
+			<key>height</key>
+			<integer>379</integer>
+		</dict>
+	</dict>
+</plist>

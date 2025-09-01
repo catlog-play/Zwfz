@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/2435y.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{173,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{173,94}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/34567.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{176,1},{173,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{173,94}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/anniu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{351,1},{173,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{173,94}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/canghuangtaocuan.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,97},{173,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{173,94}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/difangzhenying.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{447,200},{126,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{126,49}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/hetian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{176,97},{173,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{173,94}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/weuixiaduifang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{351,176},{173,94}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{173,94}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/zhenwang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,351},{107,107}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{107,107}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/main/picbattlelg/zhunbeizhandou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{447,1},{197,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{197,61}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{509,459}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>509</integer>
+			<key>height</key>
+			<integer>459</integer>
+		</dict>
+	</dict>
+</plist>

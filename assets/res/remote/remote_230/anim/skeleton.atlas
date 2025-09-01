@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 773,773
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk4shouji (10)
+  rotate: false
+  xy: 2, 149
+  size: 232, 198
+  orig: 305, 305
+  offset: 43, 57
+  index: -1
+atk4shouji (11)
+  rotate: false
+  xy: 521, 292
+  size: 249, 215
+  orig: 305, 305
+  offset: 31, 46
+  index: -1
+atk4shouji (13)
+  rotate: false
+  xy: 265, 322
+  size: 254, 221
+  orig: 305, 305
+  offset: 29, 43
+  index: -1
+atk4shouji (15)
+  rotate: false
+  xy: 2, 543
+  size: 261, 228
+  orig: 305, 305
+  offset: 24, 40
+  index: -1
+atk4shouji (17)
+  rotate: false
+  xy: 265, 545
+  size: 262, 226
+  orig: 305, 305
+  offset: 23, 40
+  index: -1
+atk4shouji (18)
+  rotate: true
+  xy: 529, 509
+  size: 262, 220
+  orig: 305, 305
+  offset: 24, 39
+  index: -1
+atk4shouji (2)
+  rotate: false
+  xy: 2, 25
+  size: 156, 122
+  orig: 305, 305
+  offset: 58, 77
+  index: -1
+atk4shouji (20)
+  rotate: false
+  xy: 2, 349
+  size: 261, 192
+  orig: 305, 305
+  offset: 24, 46
+  index: -1
+atk4shouji (22)
+  rotate: false
+  xy: 516, 131
+  size: 162, 159
+  orig: 305, 305
+  offset: 72, 65
+  index: -1
+atk4shouji (3)
+  rotate: false
+  xy: 236, 36
+  size: 181, 121
+  orig: 305, 305
+  offset: 49, 79
+  index: -1
+atk4shouji (4)
+  rotate: false
+  xy: 510, 2
+  size: 138, 127
+  orig: 305, 305
+  offset: 99, 79
+  index: -1
+atk4shouji (7)
+  rotate: false
+  xy: 650, 23
+  size: 106, 106
+  orig: 305, 305
+  offset: 116, 97
+  index: -1
+atk4shouji (9)
+  rotate: false
+  xy: 236, 159
+  size: 183, 161
+  orig: 305, 305
+  offset: 64, 73
+  index: -1
+buff (10)
+  rotate: false
+  xy: 680, 205
+  size: 87, 85
+  orig: 122, 122
+  offset: 16, 18
+  index: -1
+buff (2)
+  rotate: false
+  xy: 160, 31
+  size: 48, 47
+  orig: 122, 122
+  offset: 36, 37
+  index: -1
+buff (3)
+  rotate: false
+  xy: 160, 80
+  size: 67, 67
+  orig: 122, 122
+  offset: 26, 27
+  index: -1
+buff (5)
+  rotate: false
+  xy: 421, 138
+  size: 90, 89
+  orig: 122, 122
+  offset: 15, 16
+  index: -1
+buff (7)
+  rotate: false
+  xy: 421, 229
+  size: 93, 91
+  orig: 122, 122
+  offset: 13, 15
+  index: -1
+buff (9)
+  rotate: false
+  xy: 419, 48
+  size: 89, 88
+  orig: 122, 122
+  offset: 15, 16
+  index: -1

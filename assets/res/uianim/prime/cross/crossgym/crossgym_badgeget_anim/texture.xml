@@ -1,0 +1,6 @@
+<TextureAtlas name="crossgym_badgeget_anim" imagePath="texture.png">
+ <SubTexture name="jxcgasrgasrg 副本 2" x="351" y="125" width="115" height="113"/>
+ <SubTexture name="jldfsd" x="182" y="0" width="235" height="123"/>
+ <SubTexture name="ubldzfwadfb" x="182" y="125" width="167" height="125"/>
+ <SubTexture name="jkundikfasd" x="0" y="0" width="180" height="183"/>
+</TextureAtlas>

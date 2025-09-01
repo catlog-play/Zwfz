@@ -1,0 +1,153 @@
+
+skeleton.png
+size: 966,233
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 850, 152
+  size: 114, 79
+  orig: 412, 228
+  offset: 0, 149
+  index: -1
+10
+  rotate: false
+  xy: 373, 3
+  size: 99, 95
+  orig: 412, 228
+  offset: 313, 91
+  index: -1
+11
+  rotate: true
+  xy: 576, 3
+  size: 100, 91
+  orig: 412, 228
+  offset: 0, 37
+  index: -1
+12
+  rotate: true
+  xy: 168, 96
+  size: 135, 86
+  orig: 412, 228
+  offset: 55, 42
+  index: -1
+13
+  rotate: false
+  xy: 253, 2
+  size: 118, 92
+  orig: 412, 228
+  offset: 145, 42
+  index: -1
+14
+  rotate: true
+  xy: 2, 88
+  size: 143, 88
+  orig: 412, 228
+  offset: 218, 39
+  index: -1
+15
+  rotate: false
+  xy: 474, 4
+  size: 100, 94
+  orig: 412, 228
+  offset: 312, 32
+  index: -1
+16
+  rotate: true
+  xy: 669, 6
+  size: 102, 72
+  orig: 412, 228
+  offset: 0, 0
+  index: -1
+17
+  rotate: true
+  xy: 256, 97
+  size: 134, 77
+  orig: 412, 228
+  offset: 55, 0
+  index: -1
+18
+  rotate: true
+  xy: 602, 110
+  size: 121, 79
+  orig: 412, 228
+  offset: 144, 0
+  index: -1
+19
+  rotate: true
+  xy: 92, 95
+  size: 136, 74
+  orig: 412, 228
+  offset: 221, 0
+  index: -1
+2
+  rotate: true
+  xy: 427, 100
+  size: 131, 72
+  orig: 412, 228
+  offset: 68, 156
+  index: -1
+20
+  rotate: true
+  xy: 743, 12
+  size: 100, 70
+  orig: 412, 228
+  offset: 312, 0
+  index: -1
+3
+  rotate: true
+  xy: 683, 114
+  size: 117, 72
+  orig: 412, 228
+  offset: 154, 156
+  index: -1
+4
+  rotate: false
+  xy: 2, 7
+  size: 124, 79
+  orig: 412, 228
+  offset: 223, 149
+  index: -1
+5
+  rotate: false
+  xy: 850, 74
+  size: 113, 76
+  orig: 412, 228
+  offset: 299, 152
+  index: -1
+6
+  rotate: true
+  xy: 757, 115
+  size: 116, 91
+  orig: 412, 228
+  offset: 0, 93
+  index: -1
+7
+  rotate: true
+  xy: 501, 105
+  size: 126, 99
+  orig: 412, 228
+  offset: 70, 94
+  index: -1
+8
+  rotate: true
+  xy: 335, 100
+  size: 131, 90
+  orig: 412, 228
+  offset: 150, 100
+  index: -1
+9
+  rotate: false
+  xy: 128, 2
+  size: 123, 91
+  orig: 412, 228
+  offset: 234, 92
+  index: -1
+zhezhao
+  rotate: false
+  xy: 815, 22
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/hero/bag/main/pic1lg/suipianwenzi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,56},{112,20}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{112,20}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/main/pic1lg/summon_btn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{143,53}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{143,53}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/main/pic1lg/summon_btn_down.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{146,1},{143,53}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{143,53}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/main/pic1lg/weidengchang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{291,1},{77,80}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{77,80}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{372,79}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>372</integer>
+			<key>height</key>
+			<integer>79</integer>
+		</dict>
+	</dict>
+</plist>

@@ -1,0 +1,4 @@
+<TextureAtlas name="zzz_1" imagePath="texture.png">
+ <SubTexture name="重复项目文件夹/rjekash" x="276" y="0" width="86" height="87"/>
+ <SubTexture name="dfkjshhy" x="0" y="0" width="274" height="282"/>
+</TextureAtlas>

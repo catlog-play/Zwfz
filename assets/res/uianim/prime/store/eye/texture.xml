@@ -1,0 +1,7 @@
+<TextureAtlas name="商城娘眨眼动画" imagePath="texture.png">
+ <SubTexture name="jsdgadrhhd" x="0" y="78" width="128" height="76"/>
+ <SubTexture name="jcvphdfgtyj" x="130" y="69" width="120" height="67"/>
+ <SubTexture name="jxoicbdsgjfj" x="130" y="138" width="108" height="66"/>
+ <SubTexture name="jisjdkdgjtyj" x="130" y="0" width="120" height="67"/>
+ <SubTexture name="jixjcmgsdfhdftuj" x="0" y="0" width="128" height="76"/>
+</TextureAtlas>

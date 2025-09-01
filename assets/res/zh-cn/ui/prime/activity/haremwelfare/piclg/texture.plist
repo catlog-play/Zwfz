@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/haremwelfare/piclg/3245678.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{366,190}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{366,190}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/haremwelfare/piclg/lingquannniu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{434,1},{89,59}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{89,59}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/haremwelfare/piclg/qianwang-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{434,92},{89,59}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{89,59}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/haremwelfare/piclg/qianwanganniu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{369,1},{177,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{177,63}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/haremwelfare/piclg/wenzi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,193},{448,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{448,28}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/haremwelfare/piclg/yilingqu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{451,183},{89,59}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{89,59}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{541,243}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>541</integer>
+			<key>height</key>
+			<integer>243</integer>
+		</dict>
+	</dict>
+</plist>

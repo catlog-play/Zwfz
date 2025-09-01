@@ -1,0 +1,7 @@
+<TextureAtlas name="level up" imagePath="texture.png">
+ <SubTexture name="items/xhcvasdgewrh" x="332" y="219" width="146" height="34"/>
+ <SubTexture name="items/ygvahsdgsdg" x="191" y="219" width="139" height="134"/>
+ <SubTexture name="items/xcvb fdhdf" x="375" y="0" width="46" height="64"/>
+ <SubTexture name="items/hbcxvbjsdvaerg" x="0" y="0" width="189" height="229"/>
+ <SubTexture name="items/dfhdvnzdkxfcaserg" x="191" y="0" width="182" height="217"/>
+</TextureAtlas>

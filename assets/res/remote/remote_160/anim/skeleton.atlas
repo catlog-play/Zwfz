@@ -1,0 +1,153 @@
+
+skeleton.png
+size: 1149,1149
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoza0001
+  rotate: true
+  xy: 703, 247
+  size: 163, 133
+  orig: 623, 689
+  offset: 0, 543
+  index: -1
+baoza0002
+  rotate: true
+  xy: 703, 90
+  size: 149, 148
+  orig: 623, 689
+  offset: 109, 433
+  index: -1
+baoza0003
+  rotate: false
+  xy: 838, 254
+  size: 135, 156
+  orig: 623, 689
+  offset: 290, 235
+  index: -1
+baoza0004
+  rotate: false
+  xy: 899, 987
+  size: 180, 160
+  orig: 623, 689
+  offset: 350, 20
+  index: -1
+baoza0005
+  rotate: false
+  xy: 853, 97
+  size: 148, 142
+  orig: 623, 689
+  offset: 362, 16
+  index: -1
+baoza0006
+  rotate: false
+  xy: 376, 5
+  size: 325, 359
+  orig: 623, 689
+  offset: 279, 21
+  index: -1
+baoza0007
+  rotate: false
+  xy: 361, 777
+  size: 305, 370
+  orig: 623, 689
+  offset: 272, 21
+  index: -1
+baoza0008
+  rotate: false
+  xy: 356, 366
+  size: 330, 380
+  orig: 623, 689
+  offset: 269, 21
+  index: -1
+baoza0009
+  rotate: false
+  xy: 2, 354
+  size: 352, 392
+  orig: 623, 689
+  offset: 259, 17
+  index: -1
+baoza0010
+  rotate: false
+  xy: 2, 748
+  size: 357, 399
+  orig: 623, 689
+  offset: 256, 17
+  index: -1
+baoza0011
+  rotate: true
+  xy: 2, 6
+  size: 346, 372
+  orig: 623, 689
+  offset: 268, 17
+  index: -1
+baoza0012
+  rotate: true
+  xy: 668, 793
+  size: 354, 113
+  orig: 623, 689
+  offset: 264, 16
+  index: -1
+baoza0013
+  rotate: false
+  xy: 783, 812
+  size: 352, 76
+  orig: 623, 689
+  offset: 264, 16
+  index: -1
+baoza0014
+  rotate: true
+  xy: 1082, 223
+  size: 331, 65
+  orig: 623, 689
+  offset: 277, 24
+  index: -1
+yanwu0001
+  rotate: true
+  xy: 1009, 556
+  size: 254, 99
+  orig: 623, 689
+  offset: 323, 44
+  index: -1
+yanwu0002
+  rotate: true
+  xy: 783, 890
+  size: 257, 114
+  orig: 623, 689
+  offset: 315, 30
+  index: -1
+yanwu0003
+  rotate: true
+  xy: 798, 542
+  size: 268, 108
+  orig: 623, 689
+  offset: 304, 32
+  index: -1
+yanwu0004
+  rotate: true
+  xy: 688, 515
+  size: 276, 108
+  orig: 623, 689
+  offset: 303, 31
+  index: -1
+yanwu0005
+  rotate: true
+  xy: 980, 241
+  size: 282, 100
+  orig: 623, 689
+  offset: 304, 28
+  index: -1
+yanwu0006
+  rotate: true
+  xy: 908, 525
+  size: 285, 99
+  orig: 623, 689
+  offset: 304, 32
+  index: -1
+yanwu0007
+  rotate: false
+  xy: 688, 412
+  size: 290, 101
+  orig: 623, 689
+  offset: 304, 30
+  index: -1

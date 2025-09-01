@@ -1,0 +1,167 @@
+
+skeleton.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atack1 tx/feixing_xl_00
+  rotate: false
+  xy: 2, 373
+  size: 225, 125
+  orig: 225, 125
+  offset: 0, 0
+  index: -1
+atack1 tx/feixing_xl_01
+  rotate: false
+  xy: 2, 246
+  size: 225, 125
+  orig: 225, 125
+  offset: 0, 0
+  index: -1
+atack1 tx/feixing_xl_02
+  rotate: false
+  xy: 229, 373
+  size: 225, 125
+  orig: 225, 125
+  offset: 0, 0
+  index: -1
+atack1 tx/feixing_xl_03
+  rotate: false
+  xy: 2, 119
+  size: 225, 125
+  orig: 225, 125
+  offset: 0, 0
+  index: -1
+atack1 tx/feixing_xl_04
+  rotate: false
+  xy: 229, 246
+  size: 225, 125
+  orig: 225, 125
+  offset: 0, 0
+  index: -1
+atack1 tx/feixing_xl_05
+  rotate: false
+  xy: 456, 373
+  size: 225, 125
+  orig: 225, 125
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_00
+  rotate: false
+  xy: 2, 2
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_01
+  rotate: false
+  xy: 229, 129
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_03
+  rotate: false
+  xy: 456, 256
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_05
+  rotate: false
+  xy: 683, 383
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_07
+  rotate: false
+  xy: 810, 383
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_08
+  rotate: false
+  xy: 129, 2
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_09
+  rotate: false
+  xy: 356, 129
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_10
+  rotate: false
+  xy: 256, 12
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/shouji_xl_11
+  rotate: false
+  xy: 583, 256
+  size: 125, 115
+  orig: 125, 115
+  offset: 0, 0
+  index: -1
+atack1 tx/tt_0_44
+  rotate: false
+  xy: 483, 166
+  size: 111, 88
+  orig: 111, 88
+  offset: 0, 0
+  index: -1
+atack1 tx/tt_0_46
+  rotate: true
+  xy: 383, 11
+  size: 116, 88
+  orig: 116, 88
+  offset: 0, 0
+  index: -1
+atack1 tx/tt_0_48
+  rotate: false
+  xy: 596, 166
+  size: 111, 88
+  orig: 111, 88
+  offset: 0, 0
+  index: -1
+atack1 tx/tt_0_50
+  rotate: false
+  xy: 710, 293
+  size: 111, 88
+  orig: 111, 88
+  offset: 0, 0
+  index: -1
+atack1 tx/tt_0_52
+  rotate: false
+  xy: 823, 293
+  size: 111, 88
+  orig: 111, 88
+  offset: 0, 0
+  index: -1
+atack1 tx/tt_0_54
+  rotate: false
+  xy: 483, 76
+  size: 111, 88
+  orig: 111, 88
+  offset: 0, 0
+  index: -1
+atack1 tx/tt_0_56
+  rotate: false
+  xy: 596, 76
+  size: 111, 88
+  orig: 111, 88
+  offset: 0, 0
+  index: -1
+atack1 tx/zhayao
+  rotate: false
+  xy: 937, 486
+  size: 45, 12
+  orig: 45, 12
+  offset: 0, 0
+  index: -1

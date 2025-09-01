@@ -1,0 +1,24 @@
+<TextureAtlas name="技能cd动画" imagePath="texture.png">
+ <SubTexture name="ujhxcvdfhd" x="0" y="277" width="567" height="22"/>
+ <SubTexture name="87541sa_2_0" x="0" y="244" width="560" height="31"/>
+ <SubTexture name="87541sa_2_2" x="0" y="79" width="568" height="31"/>
+ <SubTexture name="87541sa_2_4" x="0" y="178" width="562" height="31"/>
+ <SubTexture name="87541sa_2_6" x="0" y="301" width="553" height="31"/>
+ <SubTexture name="87541sa_2_8" x="0" y="13" width="571" height="31"/>
+ <SubTexture name="87541sa_2_10" x="573" y="46" width="447" height="31"/>
+ <SubTexture name="87541sa_2_12" x="0" y="367" width="536" height="31"/>
+ <SubTexture name="87541sa_2_14" x="0" y="565" width="517" height="31"/>
+ <SubTexture name="87541sa_2_16" x="0" y="433" width="534" height="31"/>
+ <SubTexture name="87541sa_2_18" x="0" y="532" width="529" height="31"/>
+ <SubTexture name="87541sa_1_0" x="0" y="112" width="568" height="31"/>
+ <SubTexture name="87541sa_1_2" x="0" y="145" width="562" height="31"/>
+ <SubTexture name="87541sa_1_4" x="0" y="334" width="553" height="31"/>
+ <SubTexture name="87541sa_1_6" x="0" y="46" width="571" height="31"/>
+ <SubTexture name="87541sa_1_8" x="573" y="13" width="447" height="31"/>
+ <SubTexture name="87541sa_1_10" x="0" y="400" width="536" height="31"/>
+ <SubTexture name="87541sa_1_12" x="0" y="598" width="517" height="31"/>
+ <SubTexture name="87541sa_1_14" x="0" y="466" width="534" height="31"/>
+ <SubTexture name="87541sa_1_16" x="0" y="499" width="529" height="31"/>
+ <SubTexture name="87541sa_1_18" x="0" y="211" width="560" height="31"/>
+ <SubTexture name="元件 4" x="0" y="0" width="678" height="12"/>
+</TextureAtlas>

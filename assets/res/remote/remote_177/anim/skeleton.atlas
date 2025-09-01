@@ -1,0 +1,125 @@
+
+skeleton.png
+size: 938,938
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/atk2baozha0001
+  rotate: true
+  xy: 679, 279
+  size: 197, 196
+  orig: 435, 307
+  offset: 106, 55
+  index: -1
+images/atk2baozha0002
+  rotate: true
+  xy: 774, 752
+  size: 184, 162
+  orig: 435, 307
+  offset: 117, 86
+  index: -1
+images/atk2baozha0003
+  rotate: true
+  xy: 737, 562
+  size: 159, 142
+  orig: 435, 307
+  offset: 141, 95
+  index: -1
+images/atk2baozha0004
+  rotate: true
+  xy: 679, 174
+  size: 103, 114
+  orig: 435, 307
+  offset: 174, 91
+  index: -1
+images/atk2baozha0005
+  rotate: false
+  xy: 677, 86
+  size: 88, 86
+  orig: 435, 307
+  offset: 168, 98
+  index: -1
+images/atk2baozha0006
+  rotate: false
+  xy: 737, 499
+  size: 68, 61
+  orig: 435, 307
+  offset: 178, 123
+  index: -1
+images/atk2baozha0007
+  rotate: false
+  xy: 795, 235
+  size: 46, 42
+  orig: 435, 307
+  offset: 194, 130
+  index: -1
+images/atk2baozha0008
+  rotate: false
+  xy: 222, 323
+  size: 23, 22
+  orig: 435, 307
+  offset: 203, 136
+  index: -1
+images/atk2baozha0009
+  rotate: true
+  xy: 253, 21
+  size: 324, 182
+  orig: 435, 307
+  offset: 57, 54
+  index: -1
+images/atk2baozha0010
+  rotate: true
+  xy: 222, 347
+  size: 353, 210
+  orig: 435, 307
+  offset: 42, 49
+  index: -1
+images/atk2baozha0011
+  rotate: false
+  xy: 390, 723
+  size: 382, 213
+  orig: 435, 307
+  offset: 23, 47
+  index: -1
+images/atk2baozha0012
+  rotate: true
+  xy: 2, 301
+  size: 399, 218
+  orig: 435, 307
+  offset: 14, 49
+  index: -1
+images/atk2baozha0013
+  rotate: false
+  xy: 2, 702
+  size: 386, 234
+  orig: 435, 307
+  offset: 25, 40
+  index: -1
+images/atk2baozha0014
+  rotate: true
+  xy: 2, 7
+  size: 292, 249
+  orig: 435, 307
+  offset: 68, 36
+  index: -1
+images/atk2baozha0015
+  rotate: false
+  xy: 434, 478
+  size: 301, 243
+  orig: 435, 307
+  offset: 70, 36
+  index: -1
+images/atk2baozha0016
+  rotate: false
+  xy: 437, 249
+  size: 240, 227
+  orig: 435, 307
+  offset: 90, 51
+  index: -1
+images/atk2baozha0017
+  rotate: false
+  xy: 437, 31
+  size: 238, 216
+  orig: 435, 307
+  offset: 87, 53
+  index: -1

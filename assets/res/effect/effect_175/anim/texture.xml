@@ -1,0 +1,8 @@
+<TextureAtlas name="两个buff（提交版）" imagePath="texture.png">
+ <SubTexture name="jkxjgiaesrhg" x="124" y="0" width="96" height="97"/>
+ <SubTexture name="xhdvhudsarkhgerg" x="148" y="197" width="40" height="40"/>
+ <SubTexture name="dfxgbsdfhft" x="124" y="99" width="95" height="96"/>
+ <SubTexture name="xjcgjdashdsah" x="92" y="197" width="54" height="88"/>
+ <SubTexture name="jicxjksdrh" x="0" y="114" width="90" height="86"/>
+ <SubTexture name="jixfjgbsdrth" x="0" y="0" width="122" height="112"/>
+</TextureAtlas>

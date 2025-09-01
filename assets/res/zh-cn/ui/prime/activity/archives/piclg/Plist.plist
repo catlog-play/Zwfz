@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/archives/piclg/01.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{0,0},{1138,640}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{1138,640}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/archives/piclg/02.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{0,963},{151,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{151,51}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/archives/piclg/bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{0,640},{828,323}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{828,323}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/archives/piclg/liwu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{828,779},{114,101}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{114,101}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/archives/piclg/title.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{828,640},{385,139}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{385,139}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/archives/piclg/02_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{828,893},{111,101}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{111,101}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{2048,1024}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>2048</integer>
+			<key>height</key>
+			<integer>1024</integer>
+		</dict>
+	</dict>
+</plist>

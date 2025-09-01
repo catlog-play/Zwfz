@@ -1,0 +1,17 @@
+<TextureAtlas name="潘多拉 普攻" imagePath="texture.png">
+ <SubTexture name="普攻_飞行07.png" x="1660" y="444" width="171" height="110"/>
+ <SubTexture name="普攻_飞行08.png" x="1833" y="332" width="171" height="110"/>
+ <SubTexture name="普攻_飞行09.png" x="1833" y="444" width="171" height="110"/>
+ <SubTexture name="普攻_飞行10.png" x="1660" y="332" width="171" height="110"/>
+ <SubTexture name="普攻_命中11.png" x="996" y="332" width="330" height="330"/>
+ <SubTexture name="普攻_命中12.png" x="332" y="0" width="330" height="330"/>
+ <SubTexture name="普攻_命中13.png" x="0" y="332" width="330" height="330"/>
+ <SubTexture name="普攻_命中14.png" x="1328" y="0" width="330" height="330"/>
+ <SubTexture name="普攻_命中15.png" x="1660" y="0" width="330" height="330"/>
+ <SubTexture name="普攻_命中16.png" x="664" y="0" width="330" height="330"/>
+ <SubTexture name="普攻_命中17.png" x="996" y="0" width="330" height="330"/>
+ <SubTexture name="普攻_命中18.png" x="332" y="332" width="330" height="330"/>
+ <SubTexture name="普攻_命中19.png" x="1328" y="332" width="330" height="330"/>
+ <SubTexture name="普攻_命中20.png" x="0" y="0" width="330" height="330"/>
+ <SubTexture name="普攻_命中21.png" x="664" y="332" width="330" height="330"/>
+</TextureAtlas>

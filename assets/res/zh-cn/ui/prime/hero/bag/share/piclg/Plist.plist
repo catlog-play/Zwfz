@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/egqt.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/egqt-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{92,1},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/fjwy.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{183,1},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/fjwy-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{274,1},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/qi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{365,1},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/qi-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,83},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/sdst.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{92,83},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/sdst-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{183,83},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/szzl.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{274,83},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/szzl-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{365,83},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/zt.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,165},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/zt-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{92,165},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/jjzt.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{183,165},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/jjzt-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{274,165},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/xjh.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{365,165},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/xjh-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,247},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/zjh.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{92,247},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/bag/share/piclg/zjh-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{183,247},{80,89}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{80,89}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{455,328}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>455</integer>
+			<key>height</key>
+			<integer>328</integer>
+		</dict>
+	</dict>
+</plist>

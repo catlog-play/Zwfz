@@ -1,0 +1,18 @@
+<TextureAtlas name="poiuy456789" imagePath="texture.png">
+ <SubTexture name="位图 1" x="230" y="709" width="216" height="221"/>
+ <SubTexture name="位图 2" x="0" y="0" width="236" height="241"/>
+ <SubTexture name="位图 3" x="476" y="0" width="236" height="235"/>
+ <SubTexture name="位图 4" x="714" y="0" width="228" height="234"/>
+ <SubTexture name="位图 13" x="230" y="473" width="228" height="234"/>
+ <SubTexture name="位图 5" x="468" y="237" width="228" height="234"/>
+ <SubTexture name="位图 6" x="690" y="708" width="228" height="234"/>
+ <SubTexture name="位图 14" x="238" y="0" width="236" height="235"/>
+ <SubTexture name="位图 7" x="714" y="236" width="228" height="234"/>
+ <SubTexture name="位图 8" x="460" y="473" width="228" height="234"/>
+ <SubTexture name="位图 9" x="0" y="243" width="228" height="234"/>
+ <SubTexture name="位图 10" x="238" y="237" width="228" height="234"/>
+ <SubTexture name="位图 11" x="698" y="472" width="228" height="234"/>
+ <SubTexture name="位图 12" x="0" y="479" width="228" height="234"/>
+ <SubTexture name="元件 1" x="448" y="709" width="127" height="104"/>
+ <SubTexture name="元件 2" x="944" y="0" width="76" height="89"/>
+</TextureAtlas>

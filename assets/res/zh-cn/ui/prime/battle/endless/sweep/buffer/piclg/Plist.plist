@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/battle/endless/sweep/buffer/piclg/345u.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,105},{358,31}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{358,31}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/endless/sweep/buffer/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{222,52}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{222,52}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/endless/sweep/buffer/piclg/next_buffer_btn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{225,1},{184,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{184,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/endless/sweep/buffer/piclg/zhekouzhong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{411,1},{62,23}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{62,23}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/endless/sweep/buffer/piclg/yijiangoumai.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{225,53},{184,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{184,50}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{474,137}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>474</integer>
+			<key>height</key>
+			<integer>137</integer>
+		</dict>
+	</dict>
+</plist>

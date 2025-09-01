@@ -1,0 +1,4 @@
+<TextureAtlas name="技能升级光效" imagePath="texture.png">
+ <SubTexture name="edrftygh" x="122" y="0" width="99" height="99"/>
+ <SubTexture name="rsdtfyg" x="0" y="0" width="120" height="120"/>
+</TextureAtlas>

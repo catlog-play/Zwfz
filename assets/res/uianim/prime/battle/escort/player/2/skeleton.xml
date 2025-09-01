@@ -1,0 +1,39 @@
+<dragonBones name="zzz_2" frameRate="30" version="2.3">
+ <armature name="uianim/prime/battle/escort/player/2">
+  <bone name="1.png">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="1.png" parent="1.png" z="0">
+    <display name="uxcjgdsfhbcxgh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="38" pY="27.5"/>
+    </display>
+    <display name="cxf8b48d5fhs" type="image">
+     <transform x="-22.1" y="-18.75" skX="0" skY="0" scX="1" scY="1" pX="38" pY="27.5"/>
+    </display>
+    <display name="x4f5gh5df45hsd3" type="image">
+     <transform x="-23.9" y="-25.05" skX="0" skY="0" scX="1" scY="1" pX="38" pY="27.5"/>
+    </display>
+    <display name="s7d88dzfh" type="image">
+     <transform x="-36.2" y="-27.2" skX="0" skY="0" scX="1" scY="1" pX="38" pY="27.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="12" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="1.png" scale="1" offset="0">
+    <frame z="0" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="3">
+     <transform x="21.95" y="18.6" skX="-7.95" skY="-1.92" scX="0.99" scY="0.94" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="3">
+     <transform x="23.9" y="25.1" skX="-3.56" skY="0" scX="1" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="3">
+     <transform x="36.2" y="27.2" skX="6.15" skY="0" scX="1" scY="0.84" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/cross/crossgym/main/piclg/zhan.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,170},{35,31}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{35,31}</string>
+			</dict>
+			<key>zh-cn/ui/prime/cross/crossgym/main/piclg/zhanbao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{186,52},{87,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{87,64}</string>
+			</dict>
+			<key>zh-cn/ui/prime/cross/crossgym/main/piclg/zhandouli.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{179,141},{76,33}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{76,33}</string>
+			</dict>
+			<key>zh-cn/ui/prime/cross/crossgym/main/piclg/tiaozhan.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,52},{183,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/cross/crossgym/main/piclg/huizhang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,104},{87,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{87,64}</string>
+			</dict>
+			<key>zh-cn/ui/prime/cross/crossgym/main/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{223,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{223,49}</string>
+			</dict>
+			<key>zh-cn/ui/prime/cross/crossgym/main/piclg/duiwu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{90,104},{87,64}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{87,64}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{256,202}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>256</integer>
+			<key>height</key>
+			<integer>202</integer>
+		</dict>
+	</dict>
+</plist>

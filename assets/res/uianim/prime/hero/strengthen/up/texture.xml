@@ -1,0 +1,5 @@
+<TextureAtlas name="升级按钮提示光效(导图)" imagePath="texture.png">
+ <SubTexture name="hsdfvzxdgds" x="74" y="0" width="108" height="108"/>
+ <SubTexture name="xhcvszdxgadrhasd" x="0" y="0" width="72" height="154"/>
+ <SubTexture name="xhcvszdxgadrhasd 副本" x="184" y="0" width="66" height="125"/>
+</TextureAtlas>

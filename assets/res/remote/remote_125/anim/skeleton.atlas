@@ -1,0 +1,258 @@
+
+skeleton.png
+size: 777,777
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk3 tx/3b (1)
+  rotate: false
+  xy: 592, 204
+  size: 112, 111
+  orig: 185, 165
+  offset: 33, 16
+  index: -1
+atk3 tx/3b (11)
+  rotate: true
+  xy: 394, 187
+  size: 130, 88
+  orig: 185, 165
+  offset: 26, 20
+  index: -1
+atk3 tx/3b (13)
+  rotate: false
+  xy: 358, 4
+  size: 114, 33
+  orig: 185, 165
+  offset: 29, 67
+  index: -1
+atk3 tx/3b (2)
+  rotate: true
+  xy: 248, 312
+  size: 161, 142
+  orig: 185, 165
+  offset: 10, 0
+  index: -1
+atk3 tx/3b (3)
+  rotate: false
+  xy: 494, 455
+  size: 184, 158
+  orig: 185, 165
+  offset: 1, 0
+  index: -1
+atk3 tx/3b (4)
+  rotate: false
+  xy: 494, 615
+  size: 185, 160
+  orig: 185, 165
+  offset: 0, 2
+  index: -1
+atk3 tx/3b (5)
+  rotate: false
+  xy: 248, 190
+  size: 144, 120
+  orig: 185, 165
+  offset: 20, 13
+  index: -1
+atk3 tx/3b (6)
+  rotate: false
+  xy: 476, 332
+  size: 146, 121
+  orig: 185, 165
+  offset: 19, 14
+  index: -1
+atk3 tx/3b (7)
+  rotate: true
+  xy: 624, 317
+  size: 136, 93
+  orig: 185, 165
+  offset: 24, 17
+  index: -1
+atk3 tx/3b (9)
+  rotate: true
+  xy: 618, 68
+  size: 134, 92
+  orig: 185, 165
+  offset: 25, 17
+  index: -1
+atk3 tx/3f (1)
+  rotate: false
+  xy: 160, 157
+  size: 72, 79
+  orig: 90, 350
+  offset: 4, 271
+  index: -1
+atk3 tx/3f (11)
+  rotate: false
+  xy: 169, 464
+  size: 77, 311
+  orig: 90, 350
+  offset: 6, 10
+  index: -1
+atk3 tx/3f (13)
+  rotate: false
+  xy: 84, 139
+  size: 74, 319
+  orig: 90, 350
+  offset: 8, 3
+  index: -1
+atk3 tx/3f (15)
+  rotate: false
+  xy: 335, 475
+  size: 70, 300
+  orig: 90, 350
+  offset: 10, 20
+  index: -1
+atk3 tx/3f (17)
+  rotate: false
+  xy: 618, 18
+  size: 57, 48
+  orig: 90, 350
+  offset: 16, 33
+  index: -1
+atk3 tx/3f (2)
+  rotate: false
+  xy: 392, 319
+  size: 82, 154
+  orig: 90, 350
+  offset: 3, 196
+  index: -1
+atk3 tx/3f (3)
+  rotate: false
+  xy: 160, 238
+  size: 86, 220
+  orig: 90, 350
+  offset: 1, 129
+  index: -1
+atk3 tx/3f (4)
+  rotate: false
+  xy: 407, 497
+  size: 85, 278
+  orig: 90, 350
+  offset: 1, 70
+  index: -1
+atk3 tx/3f (5)
+  rotate: false
+  xy: 248, 475
+  size: 85, 300
+  orig: 90, 350
+  offset: 2, 45
+  index: -1
+atk3 tx/3f (6)
+  rotate: false
+  xy: 84, 460
+  size: 83, 315
+  orig: 90, 350
+  offset: 3, 27
+  index: -1
+atk3 tx/3f (7)
+  rotate: false
+  xy: 2, 122
+  size: 80, 316
+  orig: 90, 350
+  offset: 4, 26
+  index: -1
+atk3 tx/3f (9)
+  rotate: false
+  xy: 2, 440
+  size: 80, 335
+  orig: 90, 350
+  offset: 4, 6
+  index: -1
+atk3 tx/dazhao1
+  rotate: true
+  xy: 706, 228
+  size: 77, 40
+  orig: 330, 233
+  offset: 111, 161
+  index: -1
+atk3 tx/dazhao2
+  rotate: true
+  xy: 681, 639
+  size: 136, 94
+  orig: 330, 233
+  offset: 91, 116
+  index: -1
+atk3 tx/dazhao3
+  rotate: false
+  xy: 2, 6
+  size: 105, 114
+  orig: 330, 233
+  offset: 145, 79
+  index: -1
+atk3 tx/dazhao4
+  rotate: false
+  xy: 484, 192
+  size: 106, 138
+  orig: 330, 233
+  offset: 154, 50
+  index: -1
+atk3 tx/dazhao5
+  rotate: false
+  xy: 259, 34
+  size: 97, 154
+  orig: 330, 233
+  offset: 170, 20
+  index: -1
+atk3 tx/dazhao6
+  rotate: false
+  xy: 173, 7
+  size: 84, 148
+  orig: 330, 233
+  offset: 183, 18
+  index: -1
+atk3 tx/dazhao7
+  rotate: false
+  xy: 358, 39
+  size: 85, 146
+  orig: 330, 233
+  offset: 182, 17
+  index: -1
+atk3 tx/dazhao8
+  rotate: false
+  xy: 445, 39
+  size: 85, 146
+  orig: 330, 233
+  offset: 182, 17
+  index: -1
+atk3 tx/dazhaoci
+  rotate: true
+  xy: 680, 481
+  size: 132, 66
+  orig: 146, 80
+  offset: 9, 3
+  index: -1
+atk3 tx/dazhaoci2
+  rotate: false
+  xy: 532, 45
+  size: 84, 145
+  orig: 106, 154
+  offset: 8, 4
+  index: -1
+atk3 tx/dazhaoguan
+  rotate: false
+  xy: 109, 2
+  size: 62, 135
+  orig: 80, 173
+  offset: 9, 30
+  index: -1
+atk3 tx/dazhaoquan
+  rotate: true
+  xy: 748, 487
+  size: 74, 24
+  orig: 77, 28
+  offset: 1, 2
+  index: -1
+atk3 tx/dazhaoquan1
+  rotate: true
+  xy: 748, 563
+  size: 74, 27
+  orig: 79, 30
+  offset: 2, 1
+  index: -1
+atk3 tx/dazhaotiao
+  rotate: false
+  xy: 719, 307
+  size: 47, 172
+  orig: 58, 179
+  offset: 5, 4
+  index: -1

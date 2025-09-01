@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>Hero</key>
+		<dict>
+			<key>class</key>
+			<string>battle.model.component.hero.config.HeroBattleConfigLoader</string>
+			<key>path</key>
+			<string>config/engine/object/hero/hero_confs.lua</string>
+		</dict>
+		<key>Pet</key>
+		<dict>
+			<key>class</key>
+			<string>battle.model.component.hero.config.HeroBattleConfigLoader</string>
+			<key>path</key>
+			<string>config/engine/object/hero/hero_confs.lua</string>
+		</dict>
+		<key>Summon</key>
+		<dict>
+			<key>class</key>
+			<string>battle.model.component.hero.config.HeroBattleConfigLoader</string>
+			<key>path</key>
+			<string>config/engine/object/hero/hero_confs.lua</string>
+		</dict>
+		<key>Remote</key>
+		<dict>
+			<key>class</key>
+			<string>battle.model.component.remote.config.RemoteBattleConfigLoader</string>
+			<key>path</key>
+			<string>config/engine/object/remote/remote_confs.lua</string>
+		</dict>
+		<key>Effect</key>
+		<dict>
+			<key>class</key>
+			<string>battle.model.pub.effect.config.EffectBattleConfigLoader</string>
+			<key>path</key>
+			<string>config/engine/object/effect/effect_confs.lua</string>
+		</dict>
+	</dict>
+</plist>

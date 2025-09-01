@@ -1,0 +1,33 @@
+<dragonBones name="战斗buff(导图)" frameRate="30" version="2.3">
+ <armature name="effect/effect_101/anim">
+  <bone name="图层 11">
+   <transform x="0.1" y="-0.9" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 11" parent="图层 11" z="0">
+    <display name="x42r" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="21.3" pY="22.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="29" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 11" scale="1" offset="0">
+    <frame z="0" tweenEasing="1" duration="3">
+     <transform x="0.1" y="-0.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="3">
+     <transform x="0.1" y="-0.9" skX="0" skY="0" scX="1.2" scY="1.2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="3">
+     <transform x="0.1" y="-0.9" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="3">
+     <transform x="0.1" y="-0.9" skX="0" skY="0" scX="1.05" scY="1.05" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="17">
+     <transform x="0.1" y="-0.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

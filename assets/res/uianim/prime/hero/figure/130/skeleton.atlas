@@ -1,0 +1,545 @@
+
+hope_lihui.png
+size: 977,929
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hope_erzhao
+  rotate: false
+  xy: 692, 890
+  size: 19, 37
+  orig: 19, 37
+  offset: 0, 0
+  index: -1
+hope_fa_1
+  rotate: true
+  xy: 703, 656
+  size: 59, 12
+  orig: 59, 12
+  offset: 0, 0
+  index: -1
+hope_fa_2
+  rotate: false
+  xy: 269, 495
+  size: 36, 68
+  orig: 36, 68
+  offset: 0, 0
+  index: -1
+hope_fa_3
+  rotate: true
+  xy: 422, 631
+  size: 19, 63
+  orig: 19, 63
+  offset: 0, 0
+  index: -1
+hope_fa_4
+  rotate: false
+  xy: 630, 10
+  size: 36, 82
+  orig: 36, 82
+  offset: 0, 0
+  index: -1
+hope_fa_5
+  rotate: false
+  xy: 468, 260
+  size: 57, 114
+  orig: 57, 114
+  offset: 0, 0
+  index: -1
+hope_fa_6
+  rotate: true
+  xy: 900, 282
+  size: 40, 63
+  orig: 40, 63
+  offset: 0, 0
+  index: -1
+hope_fa_7
+  rotate: false
+  xy: 857, 227
+  size: 41, 95
+  orig: 41, 96
+  offset: 0, 1
+  index: -1
+hope_fa_8
+  rotate: false
+  xy: 435, 376
+  size: 95, 119
+  orig: 95, 119
+  offset: 0, 0
+  index: -1
+hope_fa_9
+  rotate: true
+  xy: 745, 19
+  size: 77, 64
+  orig: 77, 64
+  offset: 0, 0
+  index: -1
+hope_fa_linghongdai1_1
+  rotate: true
+  xy: 253, 612
+  size: 315, 64
+  orig: 315, 64
+  offset: 0, 0
+  index: -1
+hope_fa_linghongdai1_2
+  rotate: true
+  xy: 557, 656
+  size: 271, 76
+  orig: 271, 76
+  offset: 0, 0
+  index: -1
+hope_fa_linghongdai1_3
+  rotate: false
+  xy: 527, 568
+  size: 238, 83
+  orig: 238, 83
+  offset: 0, 0
+  index: -1
+hope_fa_linghongdai2_1
+  rotate: true
+  xy: 149, 4
+  size: 101, 284
+  orig: 101, 284
+  offset: 0, 0
+  index: -1
+hope_fa_linghongdai2_2
+  rotate: false
+  xy: 397, 652
+  size: 55, 275
+  orig: 55, 275
+  offset: 0, 0
+  index: -1
+hope_fazhen_6mx
+  rotate: false
+  xy: 757, 324
+  size: 188, 174
+  orig: 188, 174
+  offset: 0, 0
+  index: -1
+hope_fazhen_ci
+  rotate: false
+  xy: 705, 206
+  size: 49, 155
+  orig: 49, 155
+  offset: 0, 0
+  index: -1
+hope_fazhen_diquan
+  rotate: false
+  xy: 2, 107
+  size: 381, 381
+  orig: 381, 381
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_01
+  rotate: false
+  xy: 947, 327
+  size: 26, 46
+  orig: 26, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_02
+  rotate: true
+  xy: 877, 101
+  size: 36, 46
+  orig: 36, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_03
+  rotate: false
+  xy: 717, 881
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_04
+  rotate: false
+  xy: 893, 2
+  size: 45, 46
+  orig: 45, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_05
+  rotate: true
+  xy: 811, 5
+  size: 40, 45
+  orig: 40, 45
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_06
+  rotate: false
+  xy: 385, 353
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_07
+  rotate: false
+  xy: 385, 449
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_08
+  rotate: true
+  xy: 811, 47
+  size: 49, 46
+  orig: 49, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_09
+  rotate: false
+  xy: 859, 50
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_10
+  rotate: true
+  xy: 830, 98
+  size: 39, 45
+  orig: 39, 45
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_11
+  rotate: false
+  xy: 907, 53
+  size: 45, 46
+  orig: 45, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_luoma_12
+  rotate: false
+  xy: 385, 401
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+hope_fazhen_z_h
+  rotate: false
+  xy: 712, 363
+  size: 43, 96
+  orig: 43, 96
+  offset: 0, 0
+  index: -1
+hope_fazhen_z_m
+  rotate: true
+  xy: 435, 3
+  size: 126, 31
+  orig: 126, 31
+  offset: 0, 0
+  index: -1
+hope_fazhen_z_s
+  rotate: false
+  xy: 830, 139
+  size: 140, 32
+  orig: 140, 32
+  offset: 0, 0
+  index: -1
+hope_fazhen_zhongyuan
+  rotate: false
+  xy: 45, 3
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+hope_lian
+  rotate: false
+  xy: 668, 13
+  size: 75, 79
+  orig: 75, 79
+  offset: 0, 0
+  index: -1
+hope_ling
+  rotate: true
+  xy: 591, 10
+  size: 82, 37
+  orig: 82, 37
+  offset: 0, 0
+  index: -1
+hope_mao_1
+  rotate: true
+  xy: 527, 94
+  size: 157, 165
+  orig: 157, 165
+  offset: 0, 0
+  index: -1
+hope_mao_2
+  rotate: true
+  xy: 635, 655
+  size: 60, 66
+  orig: 60, 66
+  offset: 0, 0
+  index: -1
+hope_pifeng1
+  rotate: false
+  xy: 319, 629
+  size: 76, 298
+  orig: 76, 298
+  offset: 0, 0
+  index: -1
+hope_pifeng2
+  rotate: true
+  xy: 767, 556
+  size: 43, 200
+  orig: 43, 200
+  offset: 0, 0
+  index: -1
+hope_pifeng3
+  rotate: false
+  xy: 532, 461
+  size: 223, 50
+  orig: 223, 50
+  offset: 0, 0
+  index: -1
+hope_pifeng4
+  rotate: true
+  xy: 947, 375
+  size: 123, 27
+  orig: 123, 27
+  offset: 0, 0
+  index: -1
+hope_qunzi
+  rotate: true
+  xy: 635, 717
+  size: 162, 115
+  orig: 162, 115
+  offset: 0, 0
+  index: -1
+hope_shangyi_1
+  rotate: false
+  xy: 454, 653
+  size: 101, 274
+  orig: 101, 274
+  offset: 0, 0
+  index: -1
+hope_shangyi_2
+  rotate: false
+  xy: 253, 565
+  size: 96, 45
+  orig: 96, 45
+  offset: 0, 0
+  index: -1
+hope_shu1
+  rotate: true
+  xy: 468, 162
+  size: 40, 55
+  orig: 40, 55
+  offset: 0, 0
+  index: -1
+hope_shu2
+  rotate: false
+  xy: 694, 98
+  size: 134, 106
+  orig: 134, 106
+  offset: 0, 0
+  index: -1
+hope_shuqian
+  rotate: true
+  xy: 752, 826
+  size: 53, 11
+  orig: 53, 11
+  offset: 0, 0
+  index: -1
+hope_shuqian_1
+  rotate: false
+  xy: 307, 495
+  size: 26, 68
+  orig: 26, 68
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_01
+  rotate: false
+  xy: 900, 226
+  size: 42, 54
+  orig: 42, 54
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_02
+  rotate: false
+  xy: 2, 2
+  size: 41, 103
+  orig: 41, 103
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_03
+  rotate: true
+  xy: 527, 320
+  size: 50, 176
+  orig: 50, 176
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_04
+  rotate: true
+  xy: 2, 490
+  size: 437, 182
+  orig: 437, 182
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_05
+  rotate: true
+  xy: 767, 601
+  size: 54, 203
+  orig: 54, 203
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_06
+  rotate: false
+  xy: 186, 565
+  size: 65, 362
+  orig: 65, 362
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_07
+  rotate: false
+  xy: 759, 500
+  size: 195, 54
+  orig: 195, 54
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_08
+  rotate: true
+  xy: 335, 497
+  size: 66, 195
+  orig: 66, 195
+  offset: 0, 0
+  index: -1
+hope_tx_qiliu_09
+  rotate: true
+  xy: 532, 513
+  size: 53, 225
+  orig: 53, 225
+  offset: 0, 0
+  index: -1
+hope_tx_shuguang
+  rotate: false
+  xy: 767, 717
+  size: 203, 210
+  orig: 203, 210
+  offset: 0, 0
+  index: -1
+hope_wuguan
+  rotate: true
+  xy: 468, 94
+  size: 66, 52
+  orig: 66, 52
+  offset: 0, 0
+  index: -1
+hope_yaohua
+  rotate: true
+  xy: 468, 204
+  size: 54, 57
+  orig: 54, 57
+  offset: 0, 0
+  index: -1
+hope_yidai_1
+  rotate: false
+  xy: 487, 639
+  size: 38, 12
+  orig: 38, 12
+  offset: 0, 0
+  index: -1
+hope_yidai_2
+  rotate: true
+  xy: 961, 664
+  size: 51, 14
+  orig: 51, 14
+  offset: 0, 0
+  index: -1
+hope_yidaling1
+  rotate: true
+  xy: 532, 372
+  size: 87, 178
+  orig: 87, 178
+  offset: 0, 0
+  index: -1
+hope_yidaling2
+  rotate: false
+  xy: 830, 173
+  size: 141, 31
+  orig: 141, 31
+  offset: 0, 0
+  index: -1
+hope_yixia_hudiejie
+  rotate: true
+  xy: 468, 2
+  size: 90, 38
+  orig: 90, 38
+  offset: 0, 0
+  index: -1
+hope_you
+  rotate: true
+  xy: 717, 657
+  size: 58, 242
+  orig: 58, 242
+  offset: 0, 0
+  index: -1
+hope_youbi
+  rotate: false
+  xy: 527, 253
+  size: 172, 65
+  orig: 172, 65
+  offset: 0, 0
+  index: -1
+hope_youshou
+  rotate: true
+  xy: 635, 881
+  size: 46, 55
+  orig: 46, 55
+  offset: 0, 0
+  index: -1
+hope_youxiukoudi
+  rotate: false
+  xy: 397, 630
+  size: 23, 20
+  orig: 23, 20
+  offset: 0, 0
+  index: -1
+hope_zuobi1
+  rotate: true
+  xy: 508, 9
+  size: 83, 81
+  orig: 83, 81
+  offset: 0, 0
+  index: -1
+hope_zuobi2
+  rotate: false
+  xy: 858, 7
+  size: 33, 38
+  orig: 33, 38
+  offset: 0, 0
+  index: -1
+hope_zuoshou
+  rotate: true
+  xy: 756, 206
+  size: 116, 99
+  orig: 116, 99
+  offset: 0, 0
+  index: -1
+hope_zuotui1
+  rotate: true
+  xy: 351, 566
+  size: 61, 174
+  orig: 61, 174
+  offset: 0, 0
+  index: -1
+hope_zuotui2
+  rotate: false
+  xy: 385, 131
+  size: 81, 220
+  orig: 81, 220
+  offset: 0, 0
+  index: -1
+hope_zuotui3
+  rotate: false
+  xy: 319, 613
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+hope_zuoxiu
+  rotate: false
+  xy: 186, 491
+  size: 81, 72
+  orig: 81, 72
+  offset: 0, 0
+  index: -1

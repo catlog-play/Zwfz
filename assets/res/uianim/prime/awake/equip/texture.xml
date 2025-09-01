@@ -1,0 +1,5 @@
+<TextureAtlas name="装备觉醒(导图)" imagePath="texture.png">
+ <SubTexture name="jxcgasrgasrg 副本 2" x="274" y="0" width="197" height="194"/>
+ <SubTexture name="xhdvawsegaw 副本 2" x="0" y="0" width="272" height="236"/>
+ <SubTexture name="ujxckvsdfgsdfuihksed" x="274" y="196" width="126" height="126"/>
+</TextureAtlas>

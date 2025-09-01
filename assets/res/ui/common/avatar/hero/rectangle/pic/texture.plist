@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/common/avatar/hero/rectangle/pic/quality_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{152,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{152,72}</string>
+			</dict>
+			<key>ui/common/avatar/hero/rectangle/pic/quality_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{155,1},{152,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{152,72}</string>
+			</dict>
+			<key>ui/common/avatar/hero/rectangle/pic/quality_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{309,1},{152,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{152,72}</string>
+			</dict>
+			<key>ui/common/avatar/hero/rectangle/pic/quality_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{463,1},{152,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{152,72}</string>
+			</dict>
+			<key>ui/common/avatar/hero/rectangle/pic/quality_5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{617,1},{152,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{152,72}</string>
+			</dict>
+			<key>ui/common/avatar/hero/rectangle/pic/quality_6.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{771,1},{152,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{152,72}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{924,74}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>924</integer>
+			<key>height</key>
+			<integer>74</integer>
+		</dict>
+	</dict>
+</plist>

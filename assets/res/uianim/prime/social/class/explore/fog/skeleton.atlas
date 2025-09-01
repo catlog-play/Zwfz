@@ -1,0 +1,90 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wu0001
+  rotate: true
+  xy: 807, 789
+  size: 233, 215
+  orig: 271, 234
+  offset: 13, 3
+  index: -1
+wu0002
+  rotate: true
+  xy: 582, 779
+  size: 243, 223
+  orig: 271, 234
+  offset: 11, 3
+  index: -1
+wu0003
+  rotate: false
+  xy: 516, 21
+  size: 248, 222
+  orig: 271, 234
+  offset: 10, 9
+  index: -1
+wu0004
+  rotate: false
+  xy: 263, 21
+  size: 251, 221
+  orig: 271, 234
+  offset: 12, 12
+  index: -1
+wu0005
+  rotate: true
+  xy: 359, 775
+  size: 247, 221
+  orig: 271, 234
+  offset: 15, 13
+  index: -1
+wu0006
+  rotate: false
+  xy: 683, 563
+  size: 241, 214
+  orig: 271, 234
+  offset: 16, 17
+  index: -1
+wu0007
+  rotate: true
+  xy: 683, 327
+  size: 234, 212
+  orig: 271, 234
+  offset: 19, 14
+  index: -1
+wu0008
+  rotate: false
+  xy: 766, 115
+  size: 236, 210
+  orig: 271, 234
+  offset: 15, 7
+  index: -1
+yanwu0001_00000
+  rotate: true
+  xy: 2, 5
+  size: 237, 259
+  orig: 355, 388
+  offset: 40, 69
+  index: -1
+yanwu0001_00001
+  rotate: false
+  xy: 353, 245
+  size: 328, 387
+  orig: 355, 388
+  offset: 20, 1
+  index: -1
+yanwu0001_00002
+  rotate: false
+  xy: 2, 244
+  size: 349, 388
+  orig: 355, 388
+  offset: 6, 0
+  index: -1
+yanwu0001_00003
+  rotate: false
+  xy: 2, 634
+  size: 355, 388
+  orig: 355, 388
+  offset: 0, 0
+  index: -1

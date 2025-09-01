@@ -1,0 +1,6 @@
+<TextureAtlas name="zzz_3" imagePath="texture.png">
+ <SubTexture name="sadgjadfbsdf" x="887" y="0" width="88" height="89"/>
+ <SubTexture name="位图 2" x="636" y="0" width="249" height="255"/>
+ <SubTexture name="位图 3" x="324" y="0" width="310" height="335"/>
+ <SubTexture name="位图 4" x="0" y="0" width="322" height="360"/>
+</TextureAtlas>

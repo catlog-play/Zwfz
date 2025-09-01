@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>creators</key>
+		<dict>
+			<key>Other</key>
+			<string>battle.cache.OtherCacheParam</string>
+			<key>Sound</key>
+			<string>battle.cache.SoundCacheParam</string>
+			<key>Remote</key>
+			<string>battle.remote.cache.RemoteCacheParam</string>
+			<key>Hero</key>
+			<string>battle.hero.cache.HeroCacheParam</string>
+			<key>Effect</key>
+			<string>battle.effect.cache.EffectCacheParam</string>
+		</dict>
+		<key>handlers</key>
+		<dict>
+			<key>Other</key>
+			<string>battle.cache.OtherCacheHandler</string>
+			<key>Sound</key>
+			<string>battle.cache.SoundCacheHandler</string>
+			<key>Remote</key>
+			<string>battle.remote.cache.RemoteCacheHandler</string>
+			<key>Hero</key>
+			<string>battle.hero.cache.HeroCacheHandler</string>
+			<key>Effect</key>
+			<string>battle.effect.cache.EffectCacheHandler</string>
+		</dict>
+	</dict>
+</plist>

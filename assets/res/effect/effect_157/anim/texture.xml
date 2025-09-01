@@ -1,0 +1,8 @@
+<TextureAtlas name="腐蚀预言 七杀技能(导图)" imagePath="texture.png">
+ <SubTexture name="dcvzva" x="377" y="238" width="348" height="205"/>
+ <SubTexture name="dasv" x="377" y="0" width="373" height="236"/>
+ <SubTexture name="dakvl" x="0" y="0" width="375" height="250"/>
+ <SubTexture name="dvl" x="0" y="252" width="302" height="238"/>
+ <SubTexture name="vl" x="752" y="0" width="253" height="245"/>
+ <SubTexture name="xhcvnzsdlgesard" x="727" y="247" width="130" height="147"/>
+</TextureAtlas>

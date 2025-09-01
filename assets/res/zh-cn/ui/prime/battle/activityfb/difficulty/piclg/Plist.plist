@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/d1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{182,1},{179,157}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{179,157}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/d2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{182,160},{179,157}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{179,157}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/d3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{179,158}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{179,158}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/jiugongge.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{463,81},{44,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,44}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/jr.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{363,240},{129,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{129,44}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/sd.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{417,1},{129,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{129,44}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/xuanzenandu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{363,1},{237,52}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{237,52}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/xx.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{363,286},{30,36}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{30,36}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/m2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{417,173},{79,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{79,39}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/m1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{463,1},{78,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{78,39}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/activityfb/difficulty/piclg/m3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{417,132},{80,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{80,39}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{512,512}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>512</integer>
+			<key>height</key>
+			<integer>512</integer>
+		</dict>
+	</dict>
+</plist>

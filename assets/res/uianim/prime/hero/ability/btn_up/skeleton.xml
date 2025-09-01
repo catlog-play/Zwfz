@@ -1,0 +1,92 @@
+<dragonBones name="btn_up" frameRate="30" version="2.3">
+ <armature name="btn_up">
+  <bone name="图层 3">
+   <transform x="-1.55" y="1.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0" blendMode="add">
+    <display name="fghdfgk" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="85.85" pY="28.7"/>
+    </display>
+    <display name="fufti" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="85.85" pY="29.5"/>
+    </display>
+    <display name="igitgoyuop" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="82.75" pY="29"/>
+    </display>
+    <display name="itoyup" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="86.2" pY="27.5"/>
+    </display>
+    <display name="uyfig" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="83.15" pY="28.65"/>
+    </display>
+    <display name="dsagdhjkl" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="88.3" pY="29"/>
+    </display>
+    <display name="tewqtgweryh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="87.7" pY="26.7"/>
+    </display>
+    <display name="iygigu" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="88.35" pY="27.15"/>
+    </display>
+    <display name="iguohi" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="88.25" pY="26.25"/>
+    </display>
+    <display name="uighikgjl" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="88" pY="27.3"/>
+    </display>
+    <display name="iujholjhk;" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="87.75" pY="26.1"/>
+    </display>
+    <display name="ighj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="86.75" pY="25.4"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="normal" fadeInTime="0" duration="10" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-1.55" y="1.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-2.1" y="2.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-4.65" y="3.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-1.2" y="0.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-4.25" y="2.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+  <animation name="click" fadeInTime="0" duration="16" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-1.35" y="0.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="-0.25" y="-0.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="0.4" y="-0.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="0.3" y="-0.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="0.05" y="-0.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="-0.2" y="-1.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="2">
+     <transform x="-0.05" y="-1.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

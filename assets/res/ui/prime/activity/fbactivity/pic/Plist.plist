@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/fbactivity/pic/biaoti1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{466,319},{133,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{133,28}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/biaoti2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1015,281},{36,2}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{36,2}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/boss.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{653,319},{57,41}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{57,41}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/jingdi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{466,255},{556,24}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{556,24}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/pro1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{466,281},{547,24}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{547,24}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/talk.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{601,319},{53,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{53,50}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/tiajiajuese.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{916,307},{84,83}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{84,83}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/youdi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{365,395}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{365,395}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/youxiaobiatoaia.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1019,281},{36,2}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{36,2}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/youxiaodi21.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{751,319},{40,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{40,34}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/youxiaodi3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{787,319},{36,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{36,34}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/youxiaodi4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{712,319},{39,37}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{39,37}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/yuoxiaodi2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{823,319},{36,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{36,34}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/zuodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,398},{669,123}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{669,123}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/bantouming.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{368,1},{374,96}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{374,96}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/bantouming1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{916,1},{252,104}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{252,104}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/pro2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{368,377},{546,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{546,16}</string>
+			</dict>
+			<key>ui/prime/activity/fbactivity/pic/zuodi2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,523},{669,123}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{669,123}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{1023,647}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1023</integer>
+			<key>height</key>
+			<integer>647</integer>
+		</dict>
+	</dict>
+</plist>

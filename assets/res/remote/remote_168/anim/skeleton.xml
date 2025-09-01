@@ -1,0 +1,46 @@
+<dragonBones name="remote_168_1" frameRate="30" version="2.3">
+ <armature name="remote/remote_168/anim">
+  <bone name="图层 1">
+   <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="hjxcvbdsgasdr" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="18" pY="17.25"/>
+    </display>
+    <display name="hxcvjxdshagsd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="17.95" pY="17.25"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="5" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="5">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+  <animation name="1" fadeInTime="0" duration="12" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="1.45" y="-1.55" skX="-56.23" skY="-56.23" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-11.55" y="-9.05" skX="-144.67" skY="-144.67" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-20.55" y="-0.55" skX="143.85" skY="143.85" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-26.05" y="8.95" skX="86.89" skY="86.89" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="60" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-28.05" y="14.95" skX="51.44" skY="51.44" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="30" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

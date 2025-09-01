@@ -1,0 +1,83 @@
+
+skeleton.png
+size: 253,253
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: false
+  xy: 2, 159
+  size: 176, 92
+  orig: 176, 92
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 2, 35
+  size: 75, 73
+  orig: 75, 73
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 2, 110
+  size: 205, 47
+  orig: 205, 47
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 79, 32
+  size: 33, 46
+  orig: 33, 46
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 209, 103
+  size: 42, 73
+  orig: 42, 73
+  offset: 0, 0
+  index: -1
+youshou1
+  rotate: false
+  xy: 79, 67
+  size: 44, 41
+  orig: 44, 41
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: true
+  xy: 180, 178
+  size: 73, 68
+  orig: 73, 68
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 2, 2
+  size: 31, 39
+  orig: 31, 39
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 43, 2
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+zuoshou1
+  rotate: false
+  xy: 168, 72
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: false
+  xy: 125, 68
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,10 @@
+<TextureAtlas name="图标回血动画导图提交版" imagePath="texture.png">
+ <SubTexture name="dsfdghfg" x="473" y="30" width="24" height="24"/>
+ <SubTexture name="dasdasdasd" x="473" y="0" width="26" height="28"/>
+ <SubTexture name="dsadvvv" x="367" y="0" width="104" height="113"/>
+ <SubTexture name="dsadasdasdvvv" x="357" y="228" width="63" height="116"/>
+ <SubTexture name="fjsadsada ccc" x="257" y="114" width="98" height="113"/>
+ <SubTexture name="fsafvv" x="257" y="0" width="108" height="112"/>
+ <SubTexture name="fkvvvvv" x="357" y="115" width="98" height="111"/>
+ <SubTexture name="aerf 副本" x="0" y="0" width="255" height="377"/>
+</TextureAtlas>

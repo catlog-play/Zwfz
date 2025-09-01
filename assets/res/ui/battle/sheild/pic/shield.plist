@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/battle/sheild/pic/duntiao-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{99,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{99,8}</string>
+			</dict>
+			<key>ui/battle/sheild/pic/duntiao-2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,11},{99,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{99,8}</string>
+			</dict>
+			<key>ui/battle/sheild/pic/duntiao-3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,21},{99,8}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{99,8}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>shield.png</string>
+			<key>realTextureFileName</key>
+			<string>shield.png</string>
+			<key>size</key>
+			<string>{101,30}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>101</integer>
+			<key>height</key>
+			<integer>30</integer>
+		</dict>
+	</dict>
+</plist>

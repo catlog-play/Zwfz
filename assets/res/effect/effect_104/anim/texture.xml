@@ -1,0 +1,3 @@
+<TextureAtlas name="图标回血动画导图提交版" imagePath="texture.png">
+ <SubTexture name="宠物制作_215_青龙_第三状态_v1.0_元件 49" x="0" y="0" width="268" height="261"/>
+</TextureAtlas>

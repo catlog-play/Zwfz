@@ -1,0 +1,3 @@
+<TextureAtlas name="uianim/prime/hero/furutake/shine" imagePath="texture.png">
+ <SubTexture name="sr7dtfygh" x="0" y="0" width="143" height="112"/>
+</TextureAtlas>

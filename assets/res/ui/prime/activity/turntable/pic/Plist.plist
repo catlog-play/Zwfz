@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/turntable/pic/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,340},{135,109}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{135,109}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{138,340},{135,109}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{135,109}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{173,217},{135,109}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{135,109}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/45.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{461,1},{102,282}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{102,282}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/A.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{614,439},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/asdfaas.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{275,328},{184,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{184,61}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/asdfea.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{311,439},{184,61}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{184,61}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/B.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{310,217},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/dibu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,486},{131,25}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{131,25}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/e.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,451},{308,33}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{308,33}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/gou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{310,259},{42,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{42,32}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/hs.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{275,391},{168,46}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{168,46}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/huawen.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{559,439},{53,54}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{53,54}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/ls.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{445,391},{168,46}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{168,46}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/mengban.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{497,439},{60,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{60,49}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/rnwudi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{170,337}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{170,337}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/rw.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{173,1},{222,214}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{222,214}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/shzi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{134,486},{56,15}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{56,15}</string>
+			</dict>
+			<key>ui/prime/activity/turntable/pic/qinglong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{615,1},{222,214}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{222,214}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{838,512}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>838</integer>
+			<key>height</key>
+			<integer>512</integer>
+		</dict>
+	</dict>
+</plist>

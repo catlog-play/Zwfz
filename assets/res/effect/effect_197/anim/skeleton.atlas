@@ -1,0 +1,223 @@
+
+skeleton.png
+size: 564,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianshen shandian0001
+  rotate: true
+  xy: 420, 421
+  size: 35, 108
+  orig: 127, 184
+  offset: 41, 19
+  index: -1
+bianshen shandian0002
+  rotate: true
+  xy: 420, 458
+  size: 39, 142
+  orig: 127, 184
+  offset: 50, 17
+  index: -1
+bianshen shandian0003
+  rotate: false
+  xy: 301, 101
+  size: 33, 146
+  orig: 127, 184
+  offset: 52, 18
+  index: -1
+bianshen shandian0004
+  rotate: false
+  xy: 235, 110
+  size: 64, 137
+  orig: 127, 184
+  offset: 9, 12
+  index: -1
+bianshen shandian0005
+  rotate: false
+  xy: 308, 261
+  size: 95, 134
+  orig: 127, 184
+  offset: 19, 15
+  index: -1
+bianshen shandian0006
+  rotate: false
+  xy: 76, 213
+  size: 79, 158
+  orig: 127, 184
+  offset: 26, 15
+  index: -1
+bianshen shandian0007
+  rotate: false
+  xy: 157, 209
+  size: 62, 162
+  orig: 127, 184
+  offset: 38, 17
+  index: -1
+bianshen shandian0008
+  rotate: false
+  xy: 145, 60
+  size: 88, 147
+  orig: 127, 184
+  offset: 29, 20
+  index: -1
+bianshen shandian0009
+  rotate: false
+  xy: 221, 249
+  size: 85, 146
+  orig: 127, 184
+  offset: 23, 21
+  index: -1
+bianshen shandian0010
+  rotate: false
+  xy: 2, 199
+  size: 72, 172
+  orig: 127, 184
+  offset: 28, 8
+  index: -1
+bianshen shandian0011
+  rotate: false
+  xy: 336, 109
+  size: 26, 150
+  orig: 127, 184
+  offset: 38, 15
+  index: -1
+bianshen shandian0012
+  rotate: false
+  xy: 76, 46
+  size: 67, 165
+  orig: 127, 184
+  offset: 30, 11
+  index: -1
+bianshen shandian0013
+  rotate: false
+  xy: 2, 33
+  size: 72, 164
+  orig: 127, 184
+  offset: 31, 12
+  index: -1
+bianshen shandian0014
+  rotate: false
+  xy: 364, 144
+  size: 33, 115
+  orig: 127, 184
+  offset: 45, 14
+  index: -1
+quanquan0001
+  rotate: false
+  xy: 224, 397
+  size: 170, 49
+  orig: 243, 80
+  offset: 38, 18
+  index: -1
+quanquan0002
+  rotate: false
+  xy: 236, 448
+  size: 182, 52
+  orig: 243, 80
+  offset: 32, 16
+  index: -1
+quanquan0003
+  rotate: false
+  xy: 2, 373
+  size: 194, 56
+  orig: 243, 80
+  offset: 26, 14
+  index: -1
+quanquan0004
+  rotate: false
+  xy: 236, 502
+  size: 208, 60
+  orig: 243, 80
+  offset: 19, 12
+  index: -1
+quanquan0005
+  rotate: false
+  xy: 2, 431
+  size: 220, 63
+  orig: 243, 80
+  offset: 13, 10
+  index: -1
+quanquan0006
+  rotate: false
+  xy: 2, 496
+  size: 232, 66
+  orig: 243, 80
+  offset: 7, 8
+  index: -1
+xuli (1)
+  rotate: true
+  xy: 446, 499
+  size: 63, 100
+  orig: 105, 120
+  offset: 19, 13
+  index: -1
+xuli (10)
+  rotate: true
+  xy: 405, 259
+  size: 58, 88
+  orig: 105, 120
+  offset: 32, 13
+  index: -1
+xuli (11)
+  rotate: false
+  xy: 235, 21
+  size: 57, 87
+  orig: 105, 120
+  offset: 32, 13
+  index: -1
+xuli (2)
+  rotate: false
+  xy: 490, 319
+  size: 71, 100
+  orig: 105, 120
+  offset: 15, 13
+  index: -1
+xuli (3)
+  rotate: true
+  xy: 294, 20
+  size: 79, 100
+  orig: 105, 120
+  offset: 7, 12
+  index: -1
+xuli (4)
+  rotate: false
+  xy: 405, 319
+  size: 83, 100
+  orig: 105, 120
+  offset: 7, 12
+  index: -1
+xuli (5)
+  rotate: false
+  xy: 399, 157
+  size: 83, 100
+  orig: 105, 120
+  offset: 7, 12
+  index: -1
+xuli (6)
+  rotate: false
+  xy: 484, 129
+  size: 76, 95
+  orig: 105, 120
+  offset: 14, 12
+  index: -1
+xuli (7)
+  rotate: false
+  xy: 399, 61
+  size: 70, 94
+  orig: 105, 120
+  offset: 19, 12
+  index: -1
+xuli (8)
+  rotate: false
+  xy: 495, 226
+  size: 65, 91
+  orig: 105, 120
+  offset: 25, 12
+  index: -1
+xuli (9)
+  rotate: true
+  xy: 471, 73
+  size: 54, 91
+  orig: 105, 120
+  offset: 36, 12
+  index: -1

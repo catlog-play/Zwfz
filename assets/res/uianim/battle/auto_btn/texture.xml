@@ -1,0 +1,4 @@
+<TextureAtlas name="自动按钮动画(导图)" imagePath="texture.png">
+ <SubTexture name="xcvjdfbdafh" x="62" y="0" width="39" height="38"/>
+ <SubTexture name="jhdfgvjafbsdfh" x="0" y="0" width="60" height="59"/>
+</TextureAtlas>

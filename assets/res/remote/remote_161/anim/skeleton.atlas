@@ -1,0 +1,62 @@
+
+skeleton.png
+size: 1642,1642
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suihong0000
+  rotate: false
+  xy: 2, 1224
+  size: 740, 416
+  orig: 740, 416
+  offset: 0, 0
+  index: -1
+suihong0001
+  rotate: false
+  xy: 744, 1224
+  size: 740, 416
+  orig: 740, 416
+  offset: 0, 0
+  index: -1
+suihong0002
+  rotate: true
+  xy: 2, 482
+  size: 740, 416
+  orig: 740, 416
+  offset: 0, 0
+  index: -1
+suihong0003
+  rotate: false
+  xy: 2, 64
+  size: 740, 416
+  orig: 740, 416
+  offset: 0, 0
+  index: -1
+suihong0004
+  rotate: true
+  xy: 420, 482
+  size: 740, 416
+  orig: 740, 416
+  offset: 0, 0
+  index: -1
+suihong0005
+  rotate: false
+  xy: 744, 64
+  size: 740, 416
+  orig: 740, 416
+  offset: 0, 0
+  index: -1
+suihong0006
+  rotate: true
+  xy: 1251, 528
+  size: 694, 389
+  orig: 740, 416
+  offset: 0, 27
+  index: -1
+suihong0007
+  rotate: true
+  xy: 838, 565
+  size: 657, 411
+  orig: 740, 416
+  offset: 0, 5
+  index: -1

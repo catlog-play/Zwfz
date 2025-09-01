@@ -1,0 +1,3 @@
+<TextureAtlas name="draw_guide" imagePath="texture.png">
+ <SubTexture name="items/uxcvdsfhdf" x="0" y="0" width="48" height="133"/>
+</TextureAtlas>

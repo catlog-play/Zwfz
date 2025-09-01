@@ -1,0 +1,30 @@
+<TextureAtlas name="斯拉远程导图" imagePath="texture.png">
+ <SubTexture name="重复项目文件夹/位图 1" x="1760" y="752" width="280" height="116"/>
+ <SubTexture name="重复项目文件夹/位图 2" x="1117" y="780" width="291" height="138"/>
+ <SubTexture name="重复项目文件夹/位图 3" x="436" y="346" width="378" height="254"/>
+ <SubTexture name="dasd" x="733" y="863" width="145" height="97"/>
+ <SubTexture name="savzxcas" x="139" y="458" width="244" height="240"/>
+ <SubTexture name="dsakdasdasd" x="385" y="602" width="136" height="348"/>
+ <SubTexture name="dasjdasdasd" x="1832" y="0" width="138" height="374"/>
+ <SubTexture name="dsajdasdsa" x="0" y="458" width="137" height="368"/>
+ <SubTexture name="dasdasdavzxvczxc" x="1754" y="376" width="138" height="374"/>
+ <SubTexture name="dfashjvkdvc" x="1894" y="376" width="136" height="374"/>
+ <SubTexture name="dashvjkzxl" x="523" y="602" width="108" height="360"/>
+ <SubTexture name="fsajdfasdasd" x="633" y="602" width="98" height="366"/>
+ <SubTexture name="重复项目文件夹/dsajdasdasd" x="1676" y="752" width="82" height="362"/>
+ <SubTexture name="dsajdsadasdvczxc" x="1972" y="0" width="66" height="348"/>
+ <SubTexture name="vvczxczx" x="1410" y="780" width="214" height="116"/>
+ <SubTexture name="cvzxjcvzxczc" x="874" y="308" width="394" height="252"/>
+ <SubTexture name="vzxjcvzxdcas" x="1340" y="262" width="412" height="288"/>
+ <SubTexture name="ajskdflasd" x="436" y="0" width="436" height="344"/>
+ <SubTexture name="dfasjkvlazda" x="0" y="0" width="434" height="364"/>
+ <SubTexture name="dsajkdlasdasd" x="874" y="0" width="464" height="306"/>
+ <SubTexture name="dasjdklasda" x="1340" y="0" width="490" height="260"/>
+ <SubTexture name="dasjkdasd" x="733" y="779" width="382" height="82"/>
+ <SubTexture name="dajskdflasd" x="0" y="366" width="424" height="90"/>
+ <SubTexture name="dsajkdlasd" x="816" y="562" width="441" height="109"/>
+ <SubTexture name="dsajkdlasdzxczxc" x="1211" y="674" width="463" height="104"/>
+ <SubTexture name="jsakldasdas" x="1270" y="552" width="472" height="120"/>
+ <SubTexture name="dasjkdlasdad" x="733" y="673" width="476" height="104"/>
+ <SubTexture name="dsajdklasdasd" x="139" y="700" width="231" height="231"/>
+</TextureAtlas>

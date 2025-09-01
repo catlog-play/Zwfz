@@ -1,0 +1,55 @@
+
+skeleton.png
+size: 349,349
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/a1fly0001
+  rotate: false
+  xy: 2, 271
+  size: 180, 76
+  orig: 198, 94
+  offset: 4, 13
+  index: -1
+images/a1fly0003
+  rotate: false
+  xy: 2, 37
+  size: 176, 76
+  orig: 198, 94
+  offset: 8, 13
+  index: -1
+images/a1fly0005
+  rotate: false
+  xy: 2, 193
+  size: 179, 76
+  orig: 198, 94
+  offset: 5, 13
+  index: -1
+images/a1fly0007
+  rotate: false
+  xy: 2, 115
+  size: 178, 76
+  orig: 198, 94
+  offset: 6, 13
+  index: -1
+images/a1fly0009
+  rotate: true
+  xy: 184, 173
+  size: 174, 76
+  orig: 198, 94
+  offset: 10, 13
+  index: -1
+images/a1fly0011
+  rotate: true
+  xy: 262, 2
+  size: 171, 76
+  orig: 198, 94
+  offset: 13, 13
+  index: -1
+images/a1fly0012
+  rotate: true
+  xy: 262, 175
+  size: 172, 76
+  orig: 198, 94
+  offset: 13, 13
+  index: -1

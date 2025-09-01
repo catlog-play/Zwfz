@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/common/avatar/pic/nolevel_frame_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,234},{93,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{93,93}</string>
+			</dict>
+			<key>ui/common/avatar/pic/nolevel_frame_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,329},{93,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{93,93}</string>
+			</dict>
+			<key>ui/common/avatar/pic/nolevel_frame_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{96,234},{93,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{93,93}</string>
+			</dict>
+			<key>ui/common/avatar/pic/nolevel_frame_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{96,329},{93,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{93,93}</string>
+			</dict>
+			<key>ui/common/avatar/pic/nolevel_frame_5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{104,131},{93,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{93,93}</string>
+			</dict>
+			<key>ui/common/avatar/pic/avatar_alpha_img.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{128,128}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{128,128}</string>
+			</dict>
+			<key>ui/common/avatar/pic/default_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,131},{101,101}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{103,103}</string>
+			</dict>
+			<key>ui/common/avatar/pic/fragment_img.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{51,449},{30,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{30,38}</string>
+			</dict>
+			<key>ui/common/avatar/pic/star_img.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{83,449},{22,24}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{22,24}</string>
+			</dict>
+			<key>ui/common/avatar/pic/star_mask.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{51,424},{98,23}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{98,23}</string>
+			</dict>
+			<key>ui/common/avatar/pic/wenhao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,424},{48,68}}</string>
+				<key>offset</key>
+				<string>{1,-1}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{120,120}</string>
+			</dict>
+			<key>ui/common/avatar/pic/nolevel_frame_6.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{131,1},{93,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{93,93}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{225,493}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>225</integer>
+			<key>height</key>
+			<integer>493</integer>
+		</dict>
+	</dict>
+</plist>

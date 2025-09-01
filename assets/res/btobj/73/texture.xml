@@ -1,0 +1,4 @@
+<TextureAtlas name="潘多拉 第二形态 技能光效" imagePath="texture.png">
+ <SubTexture name="xcvzdxfhsdth" x="0" y="0" width="121" height="144"/>
+ <SubTexture name="重复项目文件夹/xcvzdxfhsdth 副本" x="123" y="0" width="121" height="144"/>
+</TextureAtlas>

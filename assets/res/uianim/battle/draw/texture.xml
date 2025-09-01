@@ -1,0 +1,20 @@
+<TextureAtlas name="生存副本的翻卡动画(导图)" imagePath="texture.png">
+ <SubTexture name="sdajg44563453" x="760" y="0" width="327" height="707"/>
+ <SubTexture name="sdajg44563453 副本" x="1089" y="0" width="327" height="707"/>
+ <SubTexture name="asdngasrgh" x="526" y="1068" width="186" height="181"/>
+ <SubTexture name="sdikgasersarh" x="188" y="1164" width="186" height="181"/>
+ <SubTexture name="jsdmgaesrh" x="0" y="1164" width="186" height="181"/>
+ <SubTexture name="sjdgnksxxijgkrsdg" x="1821" y="1162" width="186" height="181"/>
+ <SubTexture name="sai4537483453" x="1418" y="498" width="533" height="380"/>
+ <SubTexture name="kdgjkasndgkasrjgk" x="719" y="709" width="334" height="546"/>
+ <SubTexture name="65341234135" x="0" y="476" width="261" height="686"/>
+ <SubTexture name="65341234135 副本" x="263" y="476" width="261" height="686"/>
+ <SubTexture name="13821453" x="1584" y="880" width="318" height="280"/>
+ <SubTexture name="48483545213" x="0" y="0" width="758" height="474"/>
+ <SubTexture name="sdgkajsrkgjkxdgzsr" x="1055" y="709" width="334" height="546"/>
+ <SubTexture name="453483483" x="376" y="1251" width="163" height="56"/>
+ <SubTexture name="42453563" x="1584" y="1162" width="235" height="239"/>
+ <SubTexture name="5r45edgh5erh5454gzsd" x="526" y="476" width="191" height="590"/>
+ <SubTexture name="5r45edgh5erh5454gzsd 副本" x="1391" y="880" width="191" height="590"/>
+ <SubTexture name="jsdgmlasdfgasghsrh" x="1418" y="0" width="506" height="496"/>
+</TextureAtlas>

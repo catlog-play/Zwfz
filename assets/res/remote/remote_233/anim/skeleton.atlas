@@ -1,0 +1,69 @@
+
+skeleton.png
+size: 635,635
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk3fazhen
+  rotate: false
+  xy: 301, 97
+  size: 273, 124
+  orig: 293, 130
+  offset: 11, 6
+  index: -1
+atk3fazhen1
+  rotate: false
+  xy: 296, 2
+  size: 207, 93
+  orig: 209, 95
+  offset: 0, 2
+  index: -1
+atk3quanzhuan0001
+  rotate: false
+  xy: 317, 223
+  size: 281, 136
+  orig: 503, 233
+  offset: 109, 48
+  index: -1
+atk3quanzhuan0002
+  rotate: false
+  xy: 2, 494
+  size: 314, 139
+  orig: 503, 233
+  offset: 110, 48
+  index: -1
+atk3quanzhuan0003
+  rotate: false
+  xy: 318, 361
+  size: 295, 133
+  orig: 503, 233
+  offset: 105, 48
+  index: -1
+atk3quanzhuan0004
+  rotate: false
+  xy: 2, 207
+  size: 297, 146
+  orig: 503, 233
+  offset: 105, 37
+  index: -1
+atk3quanzhuan0005
+  rotate: false
+  xy: 2, 68
+  size: 292, 137
+  orig: 503, 233
+  offset: 96, 47
+  index: -1
+atk3quanzhuan0006
+  rotate: false
+  xy: 2, 355
+  size: 313, 137
+  orig: 503, 233
+  offset: 84, 47
+  index: -1
+atk3quanzhuan0007
+  rotate: false
+  xy: 318, 496
+  size: 298, 137
+  orig: 503, 233
+  offset: 101, 55
+  index: -1

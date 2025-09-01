@@ -1,0 +1,18 @@
+<TextureAtlas name="新章节解锁(导图)" imagePath="texture.png">
+ <SubTexture name="xcvdzfgbdsjh-" x="1236" y="798" width="240" height="434"/>
+ <SubTexture name="hucvscdsrg" x="1725" y="884" width="246" height="268"/>
+ <SubTexture name="jh8hsdgvxcgsadr" x="1477" y="884" width="246" height="356"/>
+ <SubTexture name="n7uhxcvkxfbsdf]-" x="248" y="787" width="246" height="440"/>
+ <SubTexture name="h78hxcbcfh" x="0" y="787" width="246" height="440"/>
+ <SubTexture name="hb78xjcbsdhs" x="744" y="798" width="246" height="440"/>
+ <SubTexture name="j8xjcbdhth" x="1637" y="0" width="246" height="440"/>
+ <SubTexture name="hfxgikdfhfj" x="496" y="787" width="246" height="440"/>
+ <SubTexture name="udxgsadth" x="1637" y="442" width="246" height="440"/>
+ <SubTexture name="sdfgdfhsd" x="992" y="798" width="242" height="436"/>
+ <SubTexture name="yhxcbasdfbsdh" x="0" y="0" width="837" height="785"/>
+ <SubTexture name="yhxcbasdfbsdh 副本" x="839" y="0" width="797" height="797"/>
+ <SubTexture name="uxickbldsrgdsr-" x="1725" y="1154" width="270" height="30"/>
+ <SubTexture name="hj89xcibsdfbxcth" x="1917" y="0" width="30" height="464"/>
+ <SubTexture name="uyci ksdfbxdtfh" x="1885" y="0" width="30" height="464"/>
+ <SubTexture name="hxcibkdfhth" x="1725" y="1186" width="270" height="30"/>
+</TextureAtlas>

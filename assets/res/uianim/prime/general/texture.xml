@@ -1,0 +1,7 @@
+<TextureAtlas name="通用成功弹窗动画(导图)" imagePath="texture.png">
+ <SubTexture name="jxcivjdjfmhkdsfhklsdrh 副本" x="671" y="0" width="148" height="78"/>
+ <SubTexture name="jxcivjdjfmhkdsfhklsdrh" x="474" y="0" width="195" height="95"/>
+ <SubTexture name="sd45as1d5g3" x="671" y="80" width="95" height="77"/>
+ <SubTexture name="jxcivjdjfmhkdsfhklsdrh 副本 2" x="821" y="0" width="130" height="78"/>
+ <SubTexture name="jchxvbalsdga" x="0" y="0" width="473" height="473"/>
+</TextureAtlas>

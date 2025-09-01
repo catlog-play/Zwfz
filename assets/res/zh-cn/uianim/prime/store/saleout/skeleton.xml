@@ -1,0 +1,56 @@
+<dragonBones name="商店物品刷新动画（导图） (3)" frameRate="30" version="2.3">
+ <armature name="uianim/prime/store/saleout">
+  <bone name="售罄">
+   <transform x="0.25" y="0.3" skX="0" skY="0" scX="3" scY="3"/>
+  </bone>
+  <bone name="售罄_0">
+   <transform x="0.25" y="0.3" skX="0" skY="0" scX="0.8" scY="0.8"/>
+  </bone>
+  <skin name="default">
+   <slot name="售罄" parent="售罄" z="0">
+    <display name="滑雪场、" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="58.5" pY="22"/>
+    </display>
+   </slot>
+   <slot name="售罄_0" parent="售罄_0" z="1">
+    <display name="滑雪场、" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="58.5" pY="22"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="22" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="售罄" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="0.25" y="0.3" skX="0" skY="0" scX="3" scY="3" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="255" gO="255" bO="255" aM="100" rM="0" gM="0" bM="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="3">
+     <transform x="0.25" y="0.3" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="255" gO="255" bO="255" aM="100" rM="0" gM="0" bM="0"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="3">
+     <transform x="0.25" y="0.3" skX="0" skY="0" scX="1.1" scY="1.1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="128" gO="128" bO="128" aM="100" rM="50" gM="50" bM="50"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="2">
+     <transform x="0.25" y="0.3" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="10">
+     <transform x="0.25" y="0.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="售罄_0" scale="1" offset="0">
+    <frame duration="4" displayIndex="-1"/>
+    <frame z="1" tweenEasing="1" duration="7">
+     <transform x="0.25" y="0.3" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="255" gO="255" bO="255" aM="100" rM="0" gM="0" bM="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="0.25" y="0.3" skX="0" skY="0" scX="1.5" scY="1.5" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="10" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

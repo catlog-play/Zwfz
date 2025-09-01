@@ -1,0 +1,146 @@
+
+skeleton.png
+size: 1550,1550
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chengsejinengtx0001
+  rotate: false
+  xy: 2, 1228
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0002
+  rotate: true
+  xy: 444, 1108
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0003
+  rotate: true
+  xy: 2, 786
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0004
+  rotate: false
+  xy: 428, 786
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0005
+  rotate: false
+  xy: 766, 1228
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0006
+  rotate: true
+  xy: 870, 786
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0007
+  rotate: true
+  xy: 1192, 786
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0008
+  rotate: false
+  xy: 2, 464
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0009
+  rotate: false
+  xy: 444, 464
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0010
+  rotate: true
+  xy: 886, 344
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0011
+  rotate: true
+  xy: 1208, 344
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0012
+  rotate: false
+  xy: 2, 142
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0013
+  rotate: true
+  xy: 444, 22
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+chengsejinengtx0014
+  rotate: false
+  xy: 324, 1048
+  size: 102, 178
+  orig: 102, 178
+  offset: 0, 0
+  index: -1
+chengsejinengtx0015
+  rotate: false
+  xy: 766, 22
+  size: 440, 320
+  orig: 440, 320
+  offset: 0, 0
+  index: -1
+huohuaxx0001
+  rotate: false
+  xy: 1208, 1410
+  size: 294, 138
+  orig: 294, 138
+  offset: 0, 0
+  index: -1
+huohuaxx0002
+  rotate: false
+  xy: 1208, 1270
+  size: 294, 138
+  orig: 294, 138
+  offset: 0, 0
+  index: -1
+huohuaxx0003
+  rotate: false
+  xy: 2, 2
+  size: 294, 138
+  orig: 294, 138
+  offset: 0, 0
+  index: -1
+huohuaxx0004
+  rotate: false
+  xy: 1208, 204
+  size: 294, 138
+  orig: 294, 138
+  offset: 0, 0
+  index: -1
+huohuaxx0005
+  rotate: false
+  xy: 1208, 64
+  size: 294, 138
+  orig: 294, 138
+  offset: 0, 0
+  index: -1

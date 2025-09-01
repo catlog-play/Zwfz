@@ -1,0 +1,40 @@
+<TextureAtlas name="艾飒技能导图" imagePath="texture.png">
+ <SubTexture name="56 295" x="948" y="535" width="248" height="93"/>
+ <SubTexture name="56 299" x="1276" y="342" width="273" height="101"/>
+ <SubTexture name="56 302" x="1748" y="341" width="297" height="103"/>
+ <SubTexture name="56 305" x="1211" y="445" width="322" height="112"/>
+ <SubTexture name="56 308" x="1684" y="538" width="347" height="111"/>
+ <SubTexture name="56 311" x="917" y="702" width="372" height="101"/>
+ <SubTexture name="56 314" x="1367" y="692" width="396" height="89"/>
+ <SubTexture name="56 292" x="437" y="342" width="111" height="111"/>
+ <SubTexture name="cxzxcz" x="1748" y="446" width="290" height="90"/>
+ <SubTexture name="dsadasdasd" x="195" y="300" width="73" height="260"/>
+ <SubTexture name="dsaavasfca" x="1198" y="559" width="167" height="141"/>
+ <SubTexture name="dsajdasd" x="1034" y="341" width="16" height="15"/>
+ <SubTexture name="dsaassasvca" x="0" y="300" width="193" height="248"/>
+ <SubTexture name="vajsdfasd" x="270" y="300" width="23" height="23"/>
+ <SubTexture name="fadasda" x="768" y="341" width="29" height="29"/>
+ <SubTexture name="dasjdasda" x="1367" y="559" width="138" height="89"/>
+ <SubTexture name="fsakdasd" x="270" y="325" width="15" height="19"/>
+ <SubTexture name="补间 4" x="1211" y="341" width="63" height="53"/>
+ <SubTexture name="duasjkdlas" x="799" y="341" width="147" height="203"/>
+ <SubTexture name="fasujkdlasd" x="287" y="342" width="148" height="197"/>
+ <SubTexture name="dfsajkd" x="1535" y="495" width="147" height="195"/>
+ <SubTexture name="fuasjkdlas" x="768" y="546" width="147" height="194"/>
+ <SubTexture name="dfusajkdas" x="0" y="550" width="146" height="192"/>
+ <SubTexture name="fduasjkdas" x="609" y="556" width="146" height="184"/>
+ <SubTexture name="dufsakdas" x="461" y="556" width="146" height="190"/>
+ <SubTexture name="56 272" x="0" y="0" width="297" height="298"/>
+ <SubTexture name="56 271" x="553" y="341" width="213" height="213"/>
+ <SubTexture name="fasjkdasd" x="1054" y="0" width="247" height="339"/>
+ <SubTexture name="dusajkdas" x="805" y="0" width="247" height="339"/>
+ <SubTexture name="ufkasda" x="1799" y="0" width="246" height="339"/>
+ <SubTexture name="udfjkasl;d" x="1303" y="0" width="246" height="340"/>
+ <SubTexture name="duasjkdlasd" x="299" y="0" width="252" height="340"/>
+ <SubTexture name="dfuasjkdl" x="553" y="0" width="250" height="339"/>
+ <SubTexture name="duajskldas" x="1551" y="0" width="246" height="339"/>
+ <SubTexture name="重复项目文件夹/dsadasddasdazc 副本 2" x="948" y="341" width="84" height="111"/>
+ <SubTexture name="重复项目文件夹/dasdasda 副本 2" x="1052" y="341" width="157" height="192"/>
+ <SubTexture name="重复项目文件夹/dsadasd 副本 2" x="1551" y="341" width="195" height="152"/>
+ <SubTexture name="重复项目文件夹/dasdasd 副本 2" x="270" y="541" width="189" height="152"/>
+</TextureAtlas>

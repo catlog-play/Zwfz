@@ -1,0 +1,353 @@
+<dragonBones name="summonable_effect" frameRate="30" version="2.3">
+ <armature name="uianim/prime/hero/bag/summonable_effect">
+  <bone name="effect_13223_星云雷闪 06">
+   <transform x="106.3" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本">
+   <transform x="-102.55" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本_0">
+   <transform x="-91.6" y="-229.6" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本 2">
+   <transform x="-80.65" y="-229.6" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本 2_0">
+   <transform x="-69.6" y="-229.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本 2_1">
+   <transform x="-58.7" y="-229.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06_0">
+   <transform x="-105.8" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本_1">
+   <transform x="98.65" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本_2">
+   <transform x="87.8" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本 2_2">
+   <transform x="77.05" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本 2_3">
+   <transform x="66.25" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="effect_13223_星云雷闪 06 副本 2_4">
+   <transform x="55.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98"/>
+  </bone>
+  <bone name="图层 2">
+   <transform x="2.35" y="-8.75" skX="0" skY="0" scX="1.1" scY="0.98"/>
+  </bone>
+  <skin name="default">
+   <slot name="effect_13223_星云雷闪 06" parent="effect_13223_星云雷闪 06" z="0">
+    <display name="effect_13223_星云雷闪 06" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="18.15" pY="18.15"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本" parent="effect_13223_星云雷闪 06 副本" z="1">
+    <display name="effect_13223_星云雷闪 06 副本" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="17.95" pY="17.95"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本_0" parent="effect_13223_星云雷闪 06 副本_0" z="2">
+    <display name="effect_13223_星云雷闪 06 副本" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="17.95" pY="17.95"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本 2" parent="effect_13223_星云雷闪 06 副本 2" z="3">
+    <display name="effect_13223_星云雷闪 06 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="11.8" pY="11.8"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本 2_0" parent="effect_13223_星云雷闪 06 副本 2_0" z="4">
+    <display name="effect_13223_星云雷闪 06 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="11.8" pY="11.8"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本 2_1" parent="effect_13223_星云雷闪 06 副本 2_1" z="5">
+    <display name="effect_13223_星云雷闪 06 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="11.8" pY="11.8"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06_0" parent="effect_13223_星云雷闪 06_0" z="6">
+    <display name="effect_13223_星云雷闪 06" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="18.15" pY="18.15"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本_1" parent="effect_13223_星云雷闪 06 副本_1" z="7">
+    <display name="effect_13223_星云雷闪 06 副本" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="17.95" pY="17.95"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本_2" parent="effect_13223_星云雷闪 06 副本_2" z="8">
+    <display name="effect_13223_星云雷闪 06 副本" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="17.95" pY="17.95"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本 2_2" parent="effect_13223_星云雷闪 06 副本 2_2" z="9">
+    <display name="effect_13223_星云雷闪 06 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="11.8" pY="11.8"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本 2_3" parent="effect_13223_星云雷闪 06 副本 2_3" z="10">
+    <display name="effect_13223_星云雷闪 06 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="11.8" pY="11.8"/>
+    </display>
+   </slot>
+   <slot name="effect_13223_星云雷闪 06 副本 2_4" parent="effect_13223_星云雷闪 06 副本 2_4" z="11">
+    <display name="effect_13223_星云雷闪 06 副本 2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="11.8" pY="11.8"/>
+    </display>
+   </slot>
+   <slot name="图层 2" parent="图层 2" z="12" blendMode="add">
+    <display name="sjdbgvjaergeth" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="116.15" pY="243.35"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="20" fadeInTime="0" duration="60" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="effect_13223_星云雷闪 06" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="38">
+     <transform x="106.3" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="106.3" y="-207.05" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="17">
+     <transform x="83.9" y="-230" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-102.55" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本" scale="1" offset="0">
+    <frame z="1" duration="1">
+     <transform x="-102.55" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="38">
+     <transform x="106.3" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="4">
+     <transform x="106.3" y="-207.05" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="16">
+     <transform x="83.9" y="-230" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="-91.6" y="-229.6" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本_0" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="1">
+     <transform x="-91.6" y="-229.6" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="-102.55" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="38">
+     <transform x="106.3" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="4">
+     <transform x="106.3" y="-207.05" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="15">
+     <transform x="83.9" y="-230" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="1">
+     <transform x="-80.65" y="-229.6" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本 2" scale="1" offset="0">
+    <frame z="3" tweenEasing="0" duration="2">
+     <transform x="-80.65" y="-229.6" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="1">
+     <transform x="-102.55" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="38">
+     <transform x="106.3" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="4">
+     <transform x="106.3" y="-207.05" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="14">
+     <transform x="83.9" y="-230" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="1">
+     <transform x="-69.6" y="-229.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本 2_0" scale="1" offset="0">
+    <frame z="4" tweenEasing="0" duration="3">
+     <transform x="-69.6" y="-229.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="1">
+     <transform x="-102.55" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="38">
+     <transform x="106.3" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="4">
+     <transform x="106.3" y="-207.05" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="13">
+     <transform x="83.9" y="-230" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="1">
+     <transform x="-58.7" y="-229.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本 2_1" scale="1" offset="0">
+    <frame z="5" tweenEasing="0" duration="4">
+     <transform x="-58.7" y="-229.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" duration="1">
+     <transform x="-102.55" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" tweenEasing="0" duration="38">
+     <transform x="106.3" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" tweenEasing="0" duration="4">
+     <transform x="106.3" y="-207.05" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" tweenEasing="0" duration="12">
+     <transform x="83.9" y="-230" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" tweenEasing="0" duration="1">
+     <transform x="-47.65" y="-229.7" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06_0" scale="1" offset="0">
+    <frame z="6" tweenEasing="0" duration="38">
+     <transform x="-105.8" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" tweenEasing="0" duration="4">
+     <transform x="-106.9" y="205.7" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" tweenEasing="0" duration="17">
+     <transform x="-84.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" duration="1">
+     <transform x="98.65" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本_1" scale="1" offset="0">
+    <frame z="7" duration="1">
+     <transform x="98.65" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" tweenEasing="0" duration="38">
+     <transform x="-105.8" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" tweenEasing="0" duration="4">
+     <transform x="-106.9" y="205.7" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" tweenEasing="0" duration="16">
+     <transform x="-84.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" tweenEasing="0" duration="1">
+     <transform x="87.8" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本_2" scale="1" offset="0">
+    <frame z="8" tweenEasing="0" duration="1">
+     <transform x="87.8" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="8" duration="1">
+     <transform x="98.65" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="8" tweenEasing="0" duration="38">
+     <transform x="-105.8" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="8" tweenEasing="0" duration="4">
+     <transform x="-106.9" y="205.7" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="8" tweenEasing="0" duration="15">
+     <transform x="-84.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="8" tweenEasing="0" duration="1">
+     <transform x="77.05" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本 2_2" scale="1" offset="0">
+    <frame z="9" tweenEasing="0" duration="2">
+     <transform x="77.05" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="9" duration="1">
+     <transform x="98.65" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="9" tweenEasing="0" duration="38">
+     <transform x="-105.8" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="9" tweenEasing="0" duration="4">
+     <transform x="-106.9" y="205.7" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="9" tweenEasing="0" duration="14">
+     <transform x="-84.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="9" tweenEasing="0" duration="1">
+     <transform x="66.25" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本 2_3" scale="1" offset="0">
+    <frame z="10" tweenEasing="0" duration="3">
+     <transform x="66.25" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="10" duration="1">
+     <transform x="98.65" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="10" tweenEasing="0" duration="38">
+     <transform x="-105.8" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="10" tweenEasing="0" duration="4">
+     <transform x="-106.9" y="205.7" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="10" tweenEasing="0" duration="13">
+     <transform x="-84.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="10" tweenEasing="0" duration="1">
+     <transform x="55.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="effect_13223_星云雷闪 06 副本 2_4" scale="1" offset="0">
+    <frame z="11" tweenEasing="0" duration="4">
+     <transform x="55.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="11" duration="1">
+     <transform x="98.65" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="11" tweenEasing="0" duration="38">
+     <transform x="-105.8" y="-229.55" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="11" tweenEasing="0" duration="4">
+     <transform x="-106.9" y="205.7" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="11" tweenEasing="0" duration="12">
+     <transform x="-84.5" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="11" tweenEasing="0" duration="1">
+     <transform x="44.75" y="228.65" skX="180" skY="180" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="12" tweenEasing="0" duration="15">
+     <transform x="2.35" y="-8.75" skX="0" skY="0" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="12" tweenEasing="0" duration="15">
+     <transform x="2.35" y="-8.75" skX="0" skY="0" scX="1.1" scY="0.98" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="30" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="12" tweenEasing="0" duration="15">
+     <transform x="2.35" y="-8.75" skX="0" skY="0" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+    <frame z="12" tweenEasing="0" duration="14">
+     <transform x="2.35" y="-8.75" skX="0" skY="0" scX="1.1" scY="0.98" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="30" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="12" tweenEasing="0" duration="1">
+     <transform x="2.35" y="-8.75" skX="0" skY="0" scX="1.1" scY="0.98" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

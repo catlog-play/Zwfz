@@ -1,0 +1,90 @@
+
+skeleton.png
+size: 617,617
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozbaoz0001
+  rotate: false
+  xy: 424, 402
+  size: 98, 93
+  orig: 232, 225
+  offset: 67, 65
+  index: -1
+baozbaoz0002
+  rotate: false
+  xy: 2, 415
+  size: 209, 200
+  orig: 232, 225
+  offset: 11, 12
+  index: -1
+baozbaoz0003
+  rotate: false
+  xy: 213, 415
+  size: 209, 200
+  orig: 232, 225
+  offset: 11, 12
+  index: -1
+baozbaoz0004
+  rotate: true
+  xy: 2, 204
+  size: 209, 200
+  orig: 232, 225
+  offset: 11, 12
+  index: -1
+baozbaoz0005
+  rotate: false
+  xy: 204, 213
+  size: 209, 200
+  orig: 232, 225
+  offset: 11, 12
+  index: -1
+baozbaoz0006
+  rotate: true
+  xy: 415, 191
+  size: 209, 200
+  orig: 232, 225
+  offset: 11, 12
+  index: -1
+baozbaoz0007
+  rotate: false
+  xy: 204, 11
+  size: 209, 200
+  orig: 232, 225
+  offset: 11, 12
+  index: -1
+baozbaoz0008
+  rotate: false
+  xy: 2, 9
+  size: 195, 193
+  orig: 232, 225
+  offset: 17, 12
+  index: -1
+biaoji1
+  rotate: false
+  xy: 564, 532
+  size: 42, 40
+  orig: 42, 40
+  offset: 0, 0
+  index: -1
+biaoji2
+  rotate: false
+  xy: 564, 490
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1
+biaoji3
+  rotate: false
+  xy: 564, 574
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+kuloutou
+  rotate: false
+  xy: 424, 497
+  size: 138, 118
+  orig: 153, 132
+  offset: 7, 7
+  index: -1

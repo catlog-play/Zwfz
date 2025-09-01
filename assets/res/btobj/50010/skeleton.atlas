@@ -1,0 +1,13 @@
+
+buff.png
+size: 58,58
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shu3
+  rotate: false
+  xy: 2, 2
+  size: 44, 54
+  orig: 50, 56
+  offset: 3, 1
+  index: -1

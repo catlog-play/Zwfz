@@ -1,0 +1,118 @@
+
+skeleton.png
+size: 174,174
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 130, 20
+  size: 12, 21
+  orig: 13, 21
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 55, 6
+  size: 35, 29
+  orig: 35, 29
+  offset: 0, 0
+  index: -1
+gx2
+  rotate: false
+  xy: 2, 6
+  size: 51, 45
+  orig: 51, 45
+  offset: 0, 0
+  index: -1
+touying
+  rotate: true
+  xy: 60, 37
+  size: 71, 28
+  orig: 95, 34
+  offset: 13, 5
+  index: -1
+xiaomonv_0000_-----1
+  rotate: false
+  xy: 2, 53
+  size: 56, 55
+  orig: 56, 55
+  offset: 0, 0
+  index: -1
+xiaomonv_0001_-----14
+  rotate: false
+  xy: 2, 110
+  size: 96, 62
+  orig: 96, 62
+  offset: 0, 0
+  index: -1
+xiaomonv_0002_-----3
+  rotate: false
+  xy: 100, 149
+  size: 72, 23
+  orig: 72, 23
+  offset: 0, 0
+  index: -1
+xiaomonv_0003_-----6
+  rotate: false
+  xy: 100, 115
+  size: 69, 32
+  orig: 69, 32
+  offset: 0, 0
+  index: -1
+xiaomonv_0004_-----8
+  rotate: true
+  xy: 90, 48
+  size: 60, 23
+  orig: 60, 23
+  offset: 0, 0
+  index: -1
+xiaomonv_0005_-----13
+  rotate: false
+  xy: 144, 27
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+xiaomonv_0007_---16-----
+  rotate: false
+  xy: 115, 43
+  size: 54, 25
+  orig: 54, 25
+  offset: 0, 0
+  index: -1
+xiaomonv_0008_-----9
+  rotate: false
+  xy: 92, 14
+  size: 36, 27
+  orig: 36, 27
+  offset: 0, 0
+  index: -1
+xiaomonv_0009_-----7
+  rotate: true
+  xy: 92, 2
+  size: 10, 17
+  orig: 10, 17
+  offset: 0, 0
+  index: -1
+xiaomonv_0010_-----15
+  rotate: false
+  xy: 115, 70
+  size: 45, 43
+  orig: 45, 43
+  offset: 0, 0
+  index: -1
+xiaomonv_0011_-----5-----
+  rotate: false
+  xy: 165, 30
+  size: 7, 11
+  orig: 7, 11
+  offset: 0, 0
+  index: -1
+xiaomonv_0012_-----2
+  rotate: true
+  xy: 162, 74
+  size: 39, 10
+  orig: 39, 10
+  offset: 0, 0
+  index: -1

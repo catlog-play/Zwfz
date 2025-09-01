@@ -1,0 +1,3 @@
+<TextureAtlas name="大门右龙骨提交版" imagePath="texture.png">
+ <SubTexture name="位图 52" x="0" y="0" width="89" height="14"/>
+</TextureAtlas>

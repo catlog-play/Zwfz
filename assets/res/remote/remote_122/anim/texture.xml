@@ -1,0 +1,8 @@
+<TextureAtlas name="大门右龙骨提交版" imagePath="texture.png">
+ <SubTexture name="位图 45" x="0" y="0" width="120" height="51"/>
+ <SubTexture name="位图 46" x="162" y="79" width="69" height="36"/>
+ <SubTexture name="位图 47" x="0" y="53" width="84" height="40"/>
+ <SubTexture name="位图 48" x="122" y="0" width="99" height="37"/>
+ <SubTexture name="位图 49" x="86" y="79" width="74" height="41"/>
+ <SubTexture name="位图 50" x="122" y="39" width="95" height="38"/>
+</TextureAtlas>

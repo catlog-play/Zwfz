@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/hero/talent/main/pic/01.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,377},{34,450}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{34,450}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/02.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,358},{1008,17}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{1008,17}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/03.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{371,413},{81,80}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{81,80}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,413},{183,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,72}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{186,413},{183,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,72}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/hongxian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,487},{3,143}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{3,143}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/tubiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{453,377},{55,69}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{55,69}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/yellow.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{622,1},{242,166}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{242,166}</string>
+			</dict>
+			<key>ui/prime/hero/talent/main/pic/3456789.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{619,355}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{619,355}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{1010,495}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1010</integer>
+			<key>height</key>
+			<integer>495</integer>
+		</dict>
+	</dict>
+</plist>

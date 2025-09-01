@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/battle/hud/boss/pic/bosshp_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,21},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/bosshp_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,39},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/bosshp_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,57},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/bosshp_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,75},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/bosshpbar_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{338,18}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{338,18}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/daduntiao-01.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,93},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/daduntiao-02.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,111},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/daduntiao-03.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,129},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/boss_loss_hp.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,147},{334,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{334,16}</string>
+			</dict>
+			<key>ui/battle/hud/boss/pic/bosshpx.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{341,1},{26,19}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{26,19}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{368,164}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>368</integer>
+			<key>height</key>
+			<integer>164</integer>
+		</dict>
+	</dict>
+</plist>

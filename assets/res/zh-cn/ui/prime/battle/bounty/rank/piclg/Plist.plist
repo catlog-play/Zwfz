@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/battle/bounty/rank/piclg/2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{389,1},{478,25}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{478,25}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/bounty/rank/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{321,1},{213,66}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{213,66}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/bounty/rank/piclg/rwd.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{168,318}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{168,318}</string>
+			</dict>
+			<key>zh-cn/ui/prime/battle/bounty/rank/piclg/we.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{416,1},{48,41}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{48,41}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{465,480}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>465</integer>
+			<key>height</key>
+			<integer>480</integer>
+		</dict>
+	</dict>
+</plist>

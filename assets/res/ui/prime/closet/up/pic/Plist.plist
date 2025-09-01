@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/closet/up/pic/123e13.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{758,116}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{758,116}</string>
+			</dict>
+			<key>ui/prime/closet/up/pic/3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{822,79},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/closet/up/pic/4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{839,1},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/closet/up/pic/fengexian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{839,43},{2,18}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{2,18}</string>
+			</dict>
+			<key>ui/prime/closet/up/pic/plus.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{761,1},{76,76}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{76,76}</string>
+			</dict>
+			<key>ui/prime/closet/up/pic/xian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,119},{369,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{369,43}</string>
+			</dict>
+			<key>ui/prime/closet/up/pic/shengjianniu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{761,79},{59,67}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{59,67}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{880,163}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>880</integer>
+			<key>height</key>
+			<integer>163</integer>
+		</dict>
+	</dict>
+</plist>

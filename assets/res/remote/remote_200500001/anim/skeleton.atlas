@@ -1,0 +1,146 @@
+
+skeleton.png
+size: 299,299
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1bb0001
+  rotate: false
+  xy: 2, 152
+  size: 82, 67
+  orig: 82, 79
+  offset: 0, 8
+  index: -1
+images/1bb0002
+  rotate: false
+  xy: 2, 221
+  size: 82, 76
+  orig: 82, 79
+  offset: 0, 3
+  index: -1
+images/1bb0003
+  rotate: false
+  xy: 86, 222
+  size: 71, 75
+  orig: 82, 79
+  offset: 5, 3
+  index: -1
+images/1bb0004
+  rotate: false
+  xy: 2, 75
+  size: 71, 75
+  orig: 82, 79
+  offset: 5, 3
+  index: -1
+images/1bb0005
+  rotate: true
+  xy: 2, 2
+  size: 71, 75
+  orig: 82, 79
+  offset: 5, 3
+  index: -1
+images/1bb0006
+  rotate: false
+  xy: 159, 226
+  size: 69, 71
+  orig: 82, 79
+  offset: 6, 4
+  index: -1
+images/1bb0007
+  rotate: true
+  xy: 86, 151
+  size: 69, 71
+  orig: 82, 79
+  offset: 6, 4
+  index: -1
+images/1bb0008
+  rotate: false
+  xy: 230, 228
+  size: 67, 69
+  orig: 82, 79
+  offset: 7, 5
+  index: -1
+images/1bb0009
+  rotate: true
+  xy: 122, 70
+  size: 36, 34
+  orig: 82, 79
+  offset: 20, 25
+  index: -1
+images/1bb0010
+  rotate: true
+  xy: 122, 33
+  size: 35, 34
+  orig: 82, 79
+  offset: 20, 25
+  index: -1
+images/1bb0012
+  rotate: true
+  xy: 243, 95
+  size: 35, 34
+  orig: 82, 79
+  offset: 20, 25
+  index: -1
+images/pugong10021
+  rotate: true
+  xy: 79, 26
+  size: 80, 41
+  orig: 113, 53
+  offset: 17, 3
+  index: -1
+images/pugong10022
+  rotate: false
+  xy: 75, 108
+  size: 81, 41
+  orig: 113, 53
+  offset: 16, 4
+  index: -1
+images/pugong10023
+  rotate: false
+  xy: 158, 50
+  size: 79, 36
+  orig: 113, 53
+  offset: 17, 5
+  index: -1
+images/pugong10024
+  rotate: false
+  xy: 158, 6
+  size: 79, 42
+  orig: 113, 53
+  offset: 18, 3
+  index: -1
+images/pugong10025
+  rotate: true
+  xy: 239, 7
+  size: 79, 42
+  orig: 113, 53
+  offset: 18, 4
+  index: -1
+images/pugong10026
+  rotate: false
+  xy: 158, 88
+  size: 83, 42
+  orig: 113, 53
+  offset: 14, 2
+  index: -1
+images/pugong10027
+  rotate: true
+  xy: 205, 132
+  size: 92, 42
+  orig: 113, 53
+  offset: 5, 3
+  index: -1
+images/pugong10028
+  rotate: true
+  xy: 159, 132
+  size: 92, 44
+  orig: 113, 53
+  offset: 5, 2
+  index: -1
+images/pugong10029
+  rotate: true
+  xy: 249, 133
+  size: 93, 39
+  orig: 113, 53
+  offset: 6, 4
+  index: -1

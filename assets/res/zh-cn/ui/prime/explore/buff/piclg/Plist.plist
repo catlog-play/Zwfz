@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{448,1},{222,52}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{222,52}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/buff1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{147,81}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{147,81}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/buff2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,1},{147,81}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{147,81}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/buff3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{299,1},{147,81}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{147,81}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/buff4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,225},{147,81}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{147,81}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/buff5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,84},{147,81}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{147,81}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/buff6.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,84},{147,81}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{147,81}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/buy.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,167},{127,53}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{127,53}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/title_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{433,225},{139,59}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{139,59}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/title_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{292,208},{139,60}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{139,60}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/title_3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,229},{139,58}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{139,58}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/title_4.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{299,146},{140,60}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{140,60}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/title_5.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{150,167},{140,60}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{140,60}</string>
+			</dict>
+			<key>zh-cn/ui/prime/explore/buff/piclg/title_6.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{299,84},{141,60}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{141,60}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{501,365}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>501</integer>
+			<key>height</key>
+			<integer>365</integer>
+		</dict>
+	</dict>
+</plist>

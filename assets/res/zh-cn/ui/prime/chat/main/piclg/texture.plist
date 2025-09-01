@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/1_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{47,1},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/1_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{56,87},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/2_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{93,1},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/2_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{56,173},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/3_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{102,87},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/3_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{142,173},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/5_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{194,87},{39,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{39,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/5_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{139,1},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/fasong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{120,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{120,44}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/h.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,123},{53,93}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{53,93}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/4_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{148,87},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+			<key>zh-cn/ui/prime/chat/main/piclg/4_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{185,1},{44,84}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,84}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{234,218}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>234</integer>
+			<key>height</key>
+			<integer>218</integer>
+		</dict>
+	</dict>
+</plist>

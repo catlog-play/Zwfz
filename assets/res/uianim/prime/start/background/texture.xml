@@ -1,0 +1,12 @@
+<TextureAtlas name="sjdgdst;hsdt" imagePath="texture.png">
+ <SubTexture name="sauegsdtjs 副本 4" x="642" y="296" width="291" height="301"/>
+ <SubTexture name="sauegsdtjs 副本 3" x="642" y="0" width="301" height="294"/>
+ <SubTexture name="sauegsdtjs 副本 2" x="397" y="835" width="272" height="138"/>
+ <SubTexture name="sauegsdtjs 副本" x="0" y="0" width="640" height="702"/>
+ <SubTexture name="sauegsdtjs" x="0" y="703" width="396" height="721"/>
+ <SubTexture name="hdzxvsadgasdg" x="642" y="599" width="234" height="234"/>
+ <SubTexture name="udscvdscxb" x="935" y="353" width="79" height="33"/>
+ <SubTexture name="udscvdscxb 副本" x="935" y="296" width="82" height="56"/>
+ <SubTexture name="ujxcvsadASDG" x="0" y="1426" width="774" height="17"/>
+ <SubTexture name="MovieClip/sprite 111" x="945" y="0" width="10" height="8"/>
+</TextureAtlas>

@@ -1,0 +1,17 @@
+<TextureAtlas name="角色出现光效(导图)" imagePath="texture.png">
+ <SubTexture name="sprite 73" x="1807" y="411" width="89" height="50"/>
+ <SubTexture name="suvcjdfdf" x="473" y="1060" width="459" height="468"/>
+ <SubTexture name="jxocdfdh" x="526" y="0" width="547" height="561"/>
+ <SubTexture name="jcx9iodfbsdrth" x="1074" y="0" width="547" height="559"/>
+ <SubTexture name="kjocvldnsdftn" x="1074" y="561" width="499" height="510"/>
+ <SubTexture name="kjx9cakdshbsdth" x="526" y="562" width="487" height="497"/>
+ <SubTexture name="k9kcbadfh" x="1575" y="1032" width="461" height="470"/>
+ <SubTexture name="io9kjsdxcerh" x="0" y="1061" width="458" height="462"/>
+ <SubTexture name="ioicxjasddh" x="933" y="1072" width="440" height="437"/>
+ <SubTexture name="jicksdbrtfhg" x="0" y="592" width="472" height="468"/>
+ <SubTexture name="j83jdkfbxcdsfh" x="1622" y="0" width="412" height="410"/>
+ <SubTexture name="jxcvasbadh" x="1719" y="1503" width="266" height="232"/>
+ <SubTexture name="hxcvbasdfgsdvcnfdgj" x="1374" y="1503" width="343" height="298"/>
+ <SubTexture name="xcvdfhsd" x="1622" y="411" width="183" height="619"/>
+ <SubTexture name="jhvszdgadrh" x="0" y="0" width="524" height="590"/>
+</TextureAtlas>

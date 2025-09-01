@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/class/area/pic/bt-zyfb.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{211,316},{179,172}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{179,172}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/bt-zyjc.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{477,313}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{477,313}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/bt-zyxy.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{480,1},{328,227}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{328,227}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/di2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{392,459},{227,90}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{227,90}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/ggb.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{392,316},{79,103}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{79,103}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/tb-zyfyz.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{771,320},{295,193}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{295,193}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/tb-zymj.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,316},{208,189}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{208,189}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/tb-zysd.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{810,1},{317,206}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{317,206}</string>
+			</dict>
+			<key>ui/prime/class/area/pic/bt-zyyjy.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{480,230},{289,227}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{289,227}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{1017,616}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1017</integer>
+			<key>height</key>
+			<integer>616</integer>
+		</dict>
+	</dict>
+</plist>

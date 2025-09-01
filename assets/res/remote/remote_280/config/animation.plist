@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>type</key>
+		<integer>5</integer>
+		<key>path</key>
+		<string>remote/remote_%i/anim/skeleton</string>
+		<key>sources</key>
+		<array>
+			<dict>
+				<key>action</key>
+				<string>atk3 bomb1:1#atk3 bomb:1</string>
+				<key>id</key>
+				<integer>1</integer>
+				<key>remark</key>
+				<string>atk3 bomb2</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array>
+					<dict>
+						<key>frame</key>
+						<integer>71</integer>
+						<key>name</key>
+						<string>ShakeScene</string>
+					</dict>
+				</array>
+				<key>duration</key>
+				<integer>125</integer>
+			</dict>
+		</array>
+		<key>fusions</key>
+		<array />
+	</dict>
+</plist>

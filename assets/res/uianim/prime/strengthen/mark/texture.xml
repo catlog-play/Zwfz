@@ -1,0 +1,4 @@
+<TextureAtlas name="！(导图)" imagePath="texture.png">
+ <SubTexture name="sdgjkasdrha 副本" x="0" y="56" width="33" height="32"/>
+ <SubTexture name="sdgjkasdrha" x="0" y="0" width="54" height="54"/>
+</TextureAtlas>

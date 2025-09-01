@@ -1,0 +1,75 @@
+
+skeleton.png
+size: 981,981
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shuipaogongji/feixing/shuiqiu/0023
+  rotate: false
+  xy: 2, 2
+  size: 320, 321
+  orig: 342, 342
+  offset: 12, 8
+  index: -1
+images/shuipaogongji/feixing/shuiqiu/0024
+  rotate: false
+  xy: 324, 2
+  size: 320, 321
+  orig: 342, 342
+  offset: 12, 8
+  index: -1
+images/shuipaogongji/feixing/shuiqiu/0025
+  rotate: false
+  xy: 337, 330
+  size: 320, 321
+  orig: 342, 342
+  offset: 12, 8
+  index: -1
+images/shuipaogongji/feixing/shuiqiu/0026
+  rotate: false
+  xy: 646, 7
+  size: 320, 321
+  orig: 342, 342
+  offset: 12, 8
+  index: -1
+images/shuipaogongji/feixing/shuiqiu/0027
+  rotate: false
+  xy: 659, 330
+  size: 320, 321
+  orig: 342, 342
+  offset: 12, 8
+  index: -1
+images/shuipaogongji/feixing/tuowei/0028
+  rotate: false
+  xy: 2, 657
+  size: 478, 322
+  orig: 630, 360
+  offset: 112, 18
+  index: -1
+images/shuipaogongji/feixing/tuowei/0029
+  rotate: false
+  xy: 482, 653
+  size: 467, 326
+  orig: 630, 360
+  offset: 136, 16
+  index: -1
+images/shuipaogongji/feixing/tuowei/0031
+  rotate: true
+  xy: 2, 325
+  size: 330, 333
+  orig: 630, 360
+  offset: 282, 13
+  index: -1
+
+skeleton2.png
+size: 333,333
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shuipaogongji/feixing/tuowei/0032
+  rotate: false
+  xy: 2, 2
+  size: 310, 329
+  orig: 630, 360
+  offset: 296, 15
+  index: -1

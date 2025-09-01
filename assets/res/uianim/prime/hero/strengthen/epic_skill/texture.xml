@@ -1,0 +1,4 @@
+<TextureAtlas name="uianim/prime/hero/strengthen/epic_skill" imagePath="texture.png">
+ <SubTexture name="sjdbgvjaergeth" x="0" y="0" width="215" height="507"/>
+ <SubTexture name="yfgsrhdtkly;" x="217" y="0" width="46" height="46"/>
+</TextureAtlas>

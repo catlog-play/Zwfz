@@ -1,0 +1,15 @@
+<TextureAtlas name="潘多拉 大招光效" imagePath="texture.png">
+ <SubTexture name="位图 2" x="1232" y="0" width="306" height="306"/>
+ <SubTexture name="位图 4" x="616" y="0" width="306" height="306"/>
+ <SubTexture name="位图 6" x="1540" y="308" width="306" height="306"/>
+ <SubTexture name="位图 8" x="1540" y="0" width="306" height="306"/>
+ <SubTexture name="位图 9" x="1232" y="308" width="306" height="306"/>
+ <SubTexture name="位图 11" x="0" y="308" width="306" height="306"/>
+ <SubTexture name="位图 12" x="308" y="0" width="306" height="306"/>
+ <SubTexture name="位图 14" x="924" y="308" width="306" height="306"/>
+ <SubTexture name="位图 15" x="616" y="308" width="306" height="306"/>
+ <SubTexture name="位图 16" x="308" y="308" width="306" height="306"/>
+ <SubTexture name="位图 17" x="0" y="0" width="306" height="306"/>
+ <SubTexture name="位图 18" x="924" y="0" width="306" height="306"/>
+ <SubTexture name="位图 20" x="0" y="616" width="306" height="306"/>
+</TextureAtlas>

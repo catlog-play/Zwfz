@@ -1,0 +1,21 @@
+<dragonBones name="立体废墟 唐技能导图" frameRate="30" version="2.3">
+ <armature name="remote/remote_116/anim">
+  <bone name="图层 1">
+   <transform x="-0.35" y="0.55" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0" blendMode="add">
+    <display name="dasdxcz" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="31.45" pY="28"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="1" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="-0.35" y="0.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

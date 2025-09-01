@@ -1,0 +1,45 @@
+<dragonBones name="商城娘眨眼动画" frameRate="30" version="2.3">
+ <armature name="uianim/prime/store/eye">
+  <bone name="1.png">
+   <transform x="-313.95" y="8.1" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="1.png" parent="1.png" z="0">
+    <display name="jsdgadrhhd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="64" pY="38"/>
+    </display>
+    <display name="jcvphdfgtyj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="60" pY="33.5"/>
+    </display>
+    <display name="jxoicbdsgjfj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="54" pY="33"/>
+    </display>
+    <display name="jisjdkdgjtyj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="60" pY="33.5"/>
+    </display>
+    <display name="jixjcmgsdfhdftuj" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="64" pY="38"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="90" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="1.png" scale="1" offset="0">
+    <frame z="0" duration="11">
+     <transform x="-313.95" y="8.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-311.95" y="12.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="5">
+     <transform x="-309.95" y="13.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-311.95" y="12.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="70">
+     <transform x="-313.95" y="8.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

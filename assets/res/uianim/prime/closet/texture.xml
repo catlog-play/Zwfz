@@ -1,0 +1,5 @@
+<TextureAtlas name="提示点击" imagePath="texture.png">
+ <SubTexture name="jxcgasrgasrg 副本" x="211" y="0" width="148" height="146"/>
+ <SubTexture name="xhdvawsegaw 副本" x="0" y="0" width="209" height="180"/>
+ <SubTexture name="xdhvadrsdth" x="361" y="0" width="110" height="110"/>
+</TextureAtlas>

@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/0.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{234,68}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{234,68}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/in_team_img.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{321,205},{74,68}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{74,68}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/jn.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{360,61},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/jn-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{404,187},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/kapaiqianghua.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{431,1},{184,47}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{184,47}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/mofang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,115},{38,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{38,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/shengjienew.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{237,1},{192,58}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{192,58}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/shengming.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{41,115},{38,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{38,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/sj.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{448,187},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/sj00.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,71},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/sj00-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{145,71},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/sj-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{189,71},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/sx.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{233,117},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/sx-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{277,117},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/wufang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{81,115},{38,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{38,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/wugong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,155},{38,38}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{38,38}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/zhanli.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{480,1},{59,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{59,29}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/strengthen/main/piclg/zongzhandouli.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{237,61},{121,54}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{121,54}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{510,330}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>510</integer>
+			<key>height</key>
+			<integer>330</integer>
+		</dict>
+	</dict>
+</plist>

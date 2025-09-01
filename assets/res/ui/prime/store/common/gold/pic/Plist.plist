@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/store/common/gold/pic/plus.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{924,1},{19,21}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{19,21}</string>
+			</dict>
+			<key>ui/prime/store/common/gold/pic/32456.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{615,1},{258,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{258,39}</string>
+			</dict>
+			<key>ui/prime/store/common/gold/pic/progress-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,55},{605,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{605,43}</string>
+			</dict>
+			<key>ui/prime/store/common/gold/pic/progressdi-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{612,52}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{612,52}</string>
+			</dict>
+			<key>ui/prime/store/common/gold/pic/gou.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{875,1},{47,47}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{47,47}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{946,99}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>946</integer>
+			<key>height</key>
+			<integer>99</integer>
+		</dict>
+	</dict>
+</plist>

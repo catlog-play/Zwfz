@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/entityexchange/pic/jindutiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{332,1},{174,16}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{174,16}</string>
+			</dict>
+			<key>ui/prime/activity/entityexchange/pic/jindutiaodi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{292,363},{178,20}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{178,20}</string>
+			</dict>
+			<key>ui/prime/activity/entityexchange/pic/3ewq.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{329,360}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{329,360}</string>
+			</dict>
+			<key>ui/prime/activity/entityexchange/pic/567890.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,363},{289,174}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{289,174}</string>
+			</dict>
+			<key>ui/prime/activity/entityexchange/pic/xuxian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{332,19},{166,4}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{166,4}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{507,538}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>507</integer>
+			<key>height</key>
+			<integer>538</integer>
+		</dict>
+	</dict>
+</plist>

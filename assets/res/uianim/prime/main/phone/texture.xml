@@ -1,0 +1,4 @@
+<TextureAtlas name="sdfs" imagePath="texture.png">
+ <SubTexture name="wee" x="0" y="65" width="42" height="56"/>
+ <SubTexture name="cvv" x="0" y="0" width="102" height="63"/>
+</TextureAtlas>

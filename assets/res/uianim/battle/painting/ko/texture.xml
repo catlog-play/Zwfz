@@ -1,0 +1,14 @@
+<TextureAtlas name="战斗结束(导图)" imagePath="texture.png">
+ <SubTexture name="usdjgzxbzdf" x="837" y="684" width="198" height="243"/>
+ <SubTexture name="ydxcvbszdfbdzf" x="1235" y="684" width="191" height="243"/>
+ <SubTexture name="jmg&lt;xcbzsfg" x="1036" y="684" width="198" height="243"/>
+ <SubTexture name="uaxdvbzdfgdafg" x="1427" y="684" width="172" height="243"/>
+ <SubTexture name="y9oxbzxcbdrgkidf" x="1600" y="684" width="179" height="201"/>
+ <SubTexture name="重复项目文件夹/ni8jkfxcbsdr" x="598" y="684" width="238" height="341"/>
+ <SubTexture name="重复项目文件夹/hixckbwcxdsr" x="1588" y="342" width="430" height="341"/>
+ <SubTexture name="重复项目文件夹/hu7xcvasdgads" x="0" y="684" width="596" height="341"/>
+ <SubTexture name="重复项目文件夹/h8ixcbasdf" x="844" y="342" width="743" height="341"/>
+ <SubTexture name="重复项目文件夹/h8jcbsdarhs" x="0" y="342" width="843" height="341"/>
+ <SubTexture name="重复项目文件夹/wejgsdgserh" x="0" y="0" width="937" height="341"/>
+ <SubTexture name="重复项目文件夹/xdhvadfhsdj 副本" x="938" y="0" width="936" height="340"/>
+</TextureAtlas>

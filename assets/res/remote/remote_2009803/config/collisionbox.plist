@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<array>
+		<dict>
+			<key>id</key>
+			<integer>1</integer>
+			<key>remark</key>
+			<string>attack_103_2</string>
+			<key>attack</key>
+			<dict>
+				<key>timeline</key>
+				<array>
+					<dict>
+						<key>decision</key>
+						<integer>1</integer>
+						<key>target</key>
+						<integer>1</integer>
+						<key>frame</key>
+						<integer>82</integer>
+						<key>rects</key>
+						<array />
+						<key>cd</key>
+						<integer>0</integer>
+					</dict>
+				</array>
+				<key>decision</key>
+				<integer>0</integer>
+				<key>target</key>
+				<integer>1</integer>
+				<key>cd</key>
+				<integer>0</integer>
+				<key>amity</key>
+				<false/>
+				<key>lock</key>
+				<false/>
+			</dict>
+			<key>defence</key>
+			<dict>
+				<key>timeline</key>
+				<array>
+					<dict>
+						<key>frame</key>
+						<integer>82</integer>
+						<key>rects</key>
+						<array />
+					</dict>
+				</array>
+			</dict>
+		</dict>
+	</array>
+</plist>

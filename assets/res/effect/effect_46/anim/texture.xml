@@ -1,0 +1,15 @@
+<TextureAtlas name="sdiufajskldgasigk" imagePath="texture.png">
+ <SubTexture name="Graphic/shape 4" x="466" y="225" width="201" height="201"/>
+ <SubTexture name="Graphic/shape 6" x="258" y="221" width="206" height="200"/>
+ <SubTexture name="Graphic/shape 8" x="681" y="0" width="212" height="215"/>
+ <SubTexture name="Graphic/shape 10" x="258" y="0" width="213" height="219"/>
+ <SubTexture name="Graphic/shape 12" x="473" y="0" width="206" height="223"/>
+ <SubTexture name="Graphic/shape 14" x="681" y="217" width="196" height="219"/>
+ <SubTexture name="Graphic/shape 16" x="0" y="435" width="161" height="210"/>
+ <SubTexture name="Graphic/shape 18" x="199" y="423" width="182" height="198"/>
+ <SubTexture name="Graphic/shape 20" x="383" y="428" width="188" height="188"/>
+ <SubTexture name="Graphic/shape 22" x="0" y="236" width="197" height="197"/>
+ <SubTexture name="wefguasgasrg 副本" x="0" y="0" width="256" height="234"/>
+ <SubTexture name="uyuxgdzfth" x="895" y="0" width="123" height="124"/>
+ <SubTexture name="sdgjsarsagr 副本" x="573" y="438" width="174" height="174"/>
+</TextureAtlas>

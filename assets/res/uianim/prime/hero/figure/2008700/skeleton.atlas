@@ -1,0 +1,538 @@
+
+hope.png
+size: 929,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ball3_touying
+  rotate: false
+  xy: 472, 22
+  size: 58, 31
+  orig: 58, 31
+  offset: 0, 0
+  index: -1
+hope_yy_duzi
+  rotate: false
+  xy: 136, 47
+  size: 150, 152
+  orig: 150, 152
+  offset: 0, 0
+  index: -1
+hope_yy_fa1
+  rotate: true
+  xy: 892, 237
+  size: 30, 35
+  orig: 30, 35
+  offset: 0, 0
+  index: -1
+hope_yy_fa2
+  rotate: false
+  xy: 893, 363
+  size: 34, 55
+  orig: 34, 55
+  offset: 0, 0
+  index: -1
+hope_yy_fa3
+  rotate: true
+  xy: 532, 2
+  size: 20, 30
+  orig: 20, 30
+  offset: 0, 0
+  index: -1
+hope_yy_fa4
+  rotate: true
+  xy: 845, 420
+  size: 30, 73
+  orig: 30, 73
+  offset: 0, 0
+  index: -1
+hope_yy_fa5
+  rotate: false
+  xy: 546, 184
+  size: 24, 39
+  orig: 24, 39
+  offset: 0, 0
+  index: -1
+hope_yy_fa6
+  rotate: true
+  xy: 467, 175
+  size: 48, 77
+  orig: 48, 77
+  offset: 0, 0
+  index: -1
+hope_yy_fa7
+  rotate: true
+  xy: 61, 3
+  size: 14, 56
+  orig: 14, 56
+  offset: 0, 0
+  index: -1
+hope_yy_fa8
+  rotate: true
+  xy: 833, 318
+  size: 40, 65
+  orig: 40, 65
+  offset: 0, 0
+  index: -1
+hope_yy_fa9
+  rotate: true
+  xy: 2, 2
+  size: 15, 57
+  orig: 15, 57
+  offset: 0, 0
+  index: -1
+hope_yy_face
+  rotate: true
+  xy: 723, 323
+  size: 99, 108
+  orig: 99, 108
+  offset: 0, 0
+  index: -1
+hope_yy_houfa
+  rotate: true
+  xy: 480, 225
+  size: 83, 90
+  orig: 83, 90
+  offset: 0, 0
+  index: -1
+hope_yy_hua1
+  rotate: false
+  xy: 136, 14
+  size: 112, 31
+  orig: 112, 31
+  offset: 0, 0
+  index: -1
+hope_yy_hua2
+  rotate: false
+  xy: 532, 24
+  size: 66, 29
+  orig: 66, 29
+  offset: 0, 0
+  index: -1
+hope_yy_hua3
+  rotate: true
+  xy: 355, 14
+  size: 25, 47
+  orig: 25, 47
+  offset: 0, 0
+  index: -1
+hope_yy_humujing
+  rotate: false
+  xy: 268, 213
+  size: 103, 68
+  orig: 103, 68
+  offset: 0, 0
+  index: -1
+hope_yy_kuzi
+  rotate: true
+  xy: 288, 80
+  size: 131, 118
+  orig: 131, 118
+  offset: 0, 0
+  index: -1
+hope_yy_pp
+  rotate: false
+  xy: 888, 170
+  size: 31, 27
+  orig: 31, 27
+  offset: 0, 0
+  index: -1
+hope_yy_shangyi1
+  rotate: false
+  xy: 386, 310
+  size: 121, 129
+  orig: 121, 129
+  offset: 0, 0
+  index: -1
+hope_yy_shangyi2
+  rotate: false
+  xy: 783, 267
+  size: 44, 54
+  orig: 44, 54
+  offset: 0, 0
+  index: -1
+hope_yy_shou1
+  rotate: true
+  xy: 564, 6
+  size: 16, 31
+  orig: 16, 31
+  offset: 0, 0
+  index: -1
+hope_yy_shou2
+  rotate: false
+  xy: 889, 269
+  size: 38, 23
+  orig: 38, 23
+  offset: 0, 0
+  index: -1
+hope_yy_shou3
+  rotate: false
+  xy: 355, 2
+  size: 39, 10
+  orig: 39, 10
+  offset: 0, 0
+  index: -1
+hope_yy_shou4
+  rotate: false
+  xy: 308, 427
+  size: 28, 12
+  orig: 28, 12
+  offset: 0, 0
+  index: -1
+hope_yy_shou5
+  rotate: true
+  xy: 572, 240
+  size: 68, 29
+  orig: 68, 29
+  offset: 0, 0
+  index: -1
+hope_yy_shuihua_1
+  rotate: false
+  xy: 590, 424
+  size: 253, 220
+  orig: 253, 220
+  offset: 0, 0
+  index: -1
+hope_yy_shuihua_2
+  rotate: false
+  xy: 2, 201
+  size: 264, 223
+  orig: 264, 223
+  offset: 0, 0
+  index: -1
+hope_yy_shuihua_3
+  rotate: false
+  xy: 308, 441
+  size: 280, 203
+  orig: 280, 203
+  offset: 0, 0
+  index: -1
+hope_yy_shuihua_4
+  rotate: false
+  xy: 2, 426
+  size: 304, 218
+  orig: 304, 218
+  offset: 0, 0
+  index: -1
+hope_yy_shuiqiang
+  rotate: false
+  xy: 845, 517
+  size: 82, 127
+  orig: 82, 127
+  offset: 0, 0
+  index: -1
+hope_yy_xing
+  rotate: false
+  xy: 572, 207
+  size: 29, 31
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+hope_yy_yan
+  rotate: true
+  xy: 900, 294
+  size: 67, 27
+  orig: 67, 27
+  offset: 0, 0
+  index: -1
+hope_yy_yaoshi
+  rotate: false
+  xy: 887, 199
+  size: 33, 36
+  orig: 33, 36
+  offset: 0, 0
+  index: -1
+hope_yy_youbi1
+  rotate: true
+  xy: 288, 41
+  size: 37, 122
+  orig: 37, 122
+  offset: 0, 0
+  index: -1
+hope_yy_youbi2
+  rotate: false
+  xy: 386, 239
+  size: 92, 69
+  orig: 92, 69
+  offset: 0, 0
+  index: -1
+hope_yy_youjiao
+  rotate: true
+  xy: 509, 373
+  size: 66, 79
+  orig: 66, 79
+  offset: 0, 0
+  index: -1
+hope_yy_youshou
+  rotate: true
+  xy: 783, 220
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+hope_yy_youtui
+  rotate: true
+  xy: 250, 2
+  size: 37, 103
+  orig: 37, 103
+  offset: 0, 0
+  index: -1
+hope_yy_youtui1
+  rotate: false
+  xy: 268, 283
+  size: 116, 141
+  orig: 116, 141
+  offset: 0, 0
+  index: -1
+hope_yy_zui
+  rotate: true
+  xy: 373, 263
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+hope_yy_zuobi1
+  rotate: false
+  xy: 845, 452
+  size: 82, 63
+  orig: 82, 63
+  offset: 0, 0
+  index: -1
+hope_yy_zuobi2
+  rotate: true
+  xy: 509, 310
+  size: 61, 71
+  orig: 61, 71
+  offset: 0, 0
+  index: -1
+hope_yy_zuojiao
+  rotate: true
+  xy: 408, 149
+  size: 88, 57
+  orig: 88, 57
+  offset: 0, 0
+  index: -1
+hope_yy_zuotui1
+  rotate: true
+  xy: 590, 318
+  size: 104, 131
+  orig: 104, 131
+  offset: 0, 0
+  index: -1
+hope_yy_zuotui2
+  rotate: false
+  xy: 2, 19
+  size: 132, 180
+  orig: 132, 180
+  offset: 0, 0
+  index: -1
+qiu/ball00
+  rotate: false
+  xy: 408, 89
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball02
+  rotate: false
+  xy: 833, 360
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball04
+  rotate: false
+  xy: 412, 29
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball06
+  rotate: false
+  xy: 468, 115
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball08
+  rotate: false
+  xy: 472, 55
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball10
+  rotate: false
+  xy: 528, 115
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball12
+  rotate: false
+  xy: 532, 55
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball14
+  rotate: false
+  xy: 603, 258
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball16
+  rotate: false
+  xy: 663, 258
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball18
+  rotate: false
+  xy: 723, 263
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball20
+  rotate: false
+  xy: 829, 258
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball22
+  rotate: false
+  xy: 603, 198
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball24
+  rotate: false
+  xy: 663, 198
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball26
+  rotate: false
+  xy: 723, 203
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball28
+  rotate: false
+  xy: 827, 198
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball30
+  rotate: false
+  xy: 588, 138
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball32
+  rotate: false
+  xy: 648, 138
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball34
+  rotate: false
+  xy: 592, 78
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball36
+  rotate: false
+  xy: 652, 78
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball38
+  rotate: false
+  xy: 600, 18
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball40
+  rotate: false
+  xy: 660, 18
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball42
+  rotate: false
+  xy: 708, 138
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball44
+  rotate: false
+  xy: 712, 78
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball46
+  rotate: false
+  xy: 720, 18
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball48
+  rotate: false
+  xy: 768, 138
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball50
+  rotate: false
+  xy: 772, 78
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball52
+  rotate: false
+  xy: 828, 138
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball54
+  rotate: false
+  xy: 832, 78
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball56
+  rotate: false
+  xy: 780, 18
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+qiu/ball58
+  rotate: false
+  xy: 840, 18
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1

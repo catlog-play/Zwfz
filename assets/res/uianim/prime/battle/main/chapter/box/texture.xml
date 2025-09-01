@@ -1,0 +1,5 @@
+<TextureAtlas name="new动画+宝箱(修改版)" imagePath="texture.png">
+ <SubTexture name="hsudvhjsdhfgawe 副本 2" x="122" y="0" width="79" height="79"/>
+ <SubTexture name="dsadasd" x="0" y="0" width="120" height="120"/>
+ <SubTexture name="dsajdasdasd" x="203" y="0" width="21" height="21"/>
+</TextureAtlas>

@@ -1,0 +1,17 @@
+<TextureAtlas name="黑暗出现光效(导图)" imagePath="texture.png">
+ <SubTexture name="sprite 73" x="345" y="592" width="89" height="50"/>
+ <SubTexture name="suvcjdfdf" x="1398" y="433" width="282" height="296"/>
+ <SubTexture name="jxocdfdh" x="1059" y="0" width="337" height="462"/>
+ <SubTexture name="jcx9iodfbsdrth" x="526" y="0" width="346" height="459"/>
+ <SubTexture name="kjocvldnsdftn" x="1398" y="0" width="314" height="431"/>
+ <SubTexture name="kjx9cakdshbsdth" x="526" y="461" width="333" height="407"/>
+ <SubTexture name="k9kcbadfh" x="1714" y="0" width="320" height="321"/>
+ <SubTexture name="io9kjsdxcerh" x="1714" y="323" width="301" height="292"/>
+ <SubTexture name="ioicxjasddh" x="1059" y="464" width="288" height="288"/>
+ <SubTexture name="jicksdbrtfhg" x="1682" y="617" width="273" height="254"/>
+ <SubTexture name="j83jdkfbxcdsfh" x="861" y="754" width="245" height="234"/>
+ <SubTexture name="jxcvasbadh" x="1349" y="731" width="266" height="232"/>
+ <SubTexture name="hxcvbasdfgsdvcnfdgj" x="0" y="592" width="343" height="298"/>
+ <SubTexture name="xcvdfhsd" x="874" y="0" width="183" height="619"/>
+ <SubTexture name="jhvszdgadrh" x="0" y="0" width="524" height="590"/>
+</TextureAtlas>

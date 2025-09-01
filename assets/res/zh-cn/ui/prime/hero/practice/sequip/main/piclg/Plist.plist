@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/3456.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{221,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{221,51}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/fj1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{224,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/fj2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{368,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/lf2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{224,45},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/lj1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{368,45},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/qh1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,54},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/qh2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{145,54},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/rw1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,98},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/practice/sequip/main/piclg/rw2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,142},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{511,197}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>511</integer>
+			<key>height</key>
+			<integer>197</integer>
+		</dict>
+	</dict>
+</plist>

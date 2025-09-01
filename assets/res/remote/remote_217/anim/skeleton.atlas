@@ -1,0 +1,125 @@
+
+skeleton.png
+size: 508,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+csbao1
+  rotate: false
+  xy: 305, 153
+  size: 34, 33
+  orig: 138, 122
+  offset: 48, 43
+  index: -1
+csbao10
+  rotate: true
+  xy: 305, 312
+  size: 74, 64
+  orig: 138, 122
+  offset: 25, 39
+  index: -1
+csbao2
+  rotate: false
+  xy: 305, 188
+  size: 53, 53
+  orig: 138, 122
+  offset: 41, 33
+  index: -1
+csbao3
+  rotate: true
+  xy: 305, 243
+  size: 67, 60
+  orig: 138, 122
+  offset: 38, 26
+  index: -1
+csbao4
+  rotate: false
+  xy: 190, 2
+  size: 89, 95
+  orig: 138, 122
+  offset: 23, 14
+  index: -1
+csbao5
+  rotate: true
+  xy: 2, 54
+  size: 103, 94
+  orig: 138, 122
+  offset: 16, 14
+  index: -1
+csbao6
+  rotate: true
+  xy: 402, 25
+  size: 107, 91
+  orig: 138, 122
+  offset: 13, 14
+  index: -1
+csbao7
+  rotate: true
+  xy: 305, 20
+  size: 112, 95
+  orig: 138, 122
+  offset: 12, 11
+  index: -1
+csbao8
+  rotate: false
+  xy: 188, 99
+  size: 115, 99
+  orig: 138, 122
+  offset: 9, 9
+  index: -1
+csbao9
+  rotate: true
+  xy: 98, 2
+  size: 95, 90
+  orig: 138, 122
+  offset: 27, 13
+  index: -1
+pg1
+  rotate: false
+  xy: 2, 388
+  size: 187, 118
+  orig: 250, 125
+  offset: 43, 2
+  index: -1
+pg2
+  rotate: true
+  xy: 192, 200
+  size: 186, 111
+  orig: 250, 125
+  offset: 42, 5
+  index: -1
+pg3
+  rotate: true
+  xy: 371, 134
+  size: 177, 115
+  orig: 250, 125
+  offset: 54, 3
+  index: -1
+pg4
+  rotate: false
+  xy: 2, 159
+  size: 184, 109
+  orig: 250, 125
+  offset: 46, 6
+  index: -1
+pg5
+  rotate: true
+  xy: 378, 313
+  size: 193, 113
+  orig: 250, 125
+  offset: 37, 4
+  index: -1
+pg6
+  rotate: false
+  xy: 2, 270
+  size: 188, 116
+  orig: 250, 125
+  offset: 42, 3
+  index: -1
+pg7
+  rotate: false
+  xy: 191, 388
+  size: 185, 118
+  orig: 250, 125
+  offset: 45, 2
+  index: -1

@@ -1,0 +1,5 @@
+<TextureAtlas name="扫荡成功(导图)" imagePath="texture.png">
+ <SubTexture name="sdjfasdgas" x="0" y="326" width="280" height="280"/>
+ <SubTexture name="idfgsadgrth" x="0" y="608" width="242" height="104"/>
+ <SubTexture name="sudfjasdgzdrh" x="0" y="0" width="324" height="324"/>
+</TextureAtlas>

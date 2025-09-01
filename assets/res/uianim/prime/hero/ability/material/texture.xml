@@ -1,0 +1,24 @@
+<TextureAtlas name="uianim/prime/hero/ability/material" imagePath="texture.png">
+ <SubTexture name="wsrytdfg" x="919" y="0" width="83" height="95"/>
+ <SubTexture name="rstdyfug" x="867" y="291" width="131" height="92"/>
+ <SubTexture name="aesrtdf" x="718" y="282" width="147" height="89"/>
+ <SubTexture name="ws5drftg]" x="599" y="0" width="171" height="124"/>
+ <SubTexture name="earstdyf" x="151" y="157" width="143" height="108"/>
+ <SubTexture name="sdtyfugh" x="121" y="267" width="155" height="105"/>
+ <SubTexture name="sa5xd6cf7g8h" x="296" y="157" width="143" height="99"/>
+ <SubTexture name="srdtfygh" x="450" y="154" width="137" height="116"/>
+ <SubTexture name="a4sr5dfg" x="415" y="272" width="156" height="97"/>
+ <SubTexture name="weasrtdfugh" x="735" y="152" width="140" height="128"/>
+ <SubTexture name="3A74S5DTFY" x="599" y="126" width="134" height="136"/>
+ <SubTexture name="4S5RTDYFVU" x="877" y="152" width="128" height="137"/>
+ <SubTexture name="4SR5TDFYU" x="589" y="264" width="127" height="108"/>
+ <SubTexture name="Q4WSR5TDYFUG" x="415" y="371" width="119" height="92"/>
+ <SubTexture name="gdsfhdgfkl" x="0" y="283" width="118" height="116"/>
+ <SubTexture name="fdsfjkl" x="0" y="159" width="119" height="122"/>
+ <SubTexture name="gfgfgkl;" x="296" y="258" width="117" height="120"/>
+ <SubTexture name="gfghjkl;'" x="772" y="0" width="145" height="150"/>
+ <SubTexture name="fghjkl;" x="450" y="0" width="147" height="152"/>
+ <SubTexture name="fgdhfjkl;" x="301" y="0" width="147" height="155"/>
+ <SubTexture name="fgjkl;" x="151" y="0" width="148" height="155"/>
+ <SubTexture name="fghjkl;'" x="0" y="0" width="149" height="157"/>
+</TextureAtlas>

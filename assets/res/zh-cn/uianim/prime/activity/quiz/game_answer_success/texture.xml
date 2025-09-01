@@ -1,0 +1,7 @@
+<TextureAtlas name="uianim/prime/activity/yuanxiao/game_answer_success" imagePath="texture.png">
+ <SubTexture name="aetsrdtfg" x="0" y="0" width="243" height="42"/>
+ <SubTexture name="afdgfkl" x="0" y="44" width="75" height="42"/>
+ <SubTexture name="raetsydf" x="0" y="88" width="55" height="41"/>
+ <SubTexture name="asdfsg" x="151" y="44" width="61" height="42"/>
+ <SubTexture name="5estyufg" x="77" y="44" width="72" height="43"/>
+</TextureAtlas>

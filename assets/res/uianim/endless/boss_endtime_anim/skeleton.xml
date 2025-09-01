@@ -1,0 +1,282 @@
+<dragonBones name="udfxcbisdgjh" frameRate="30" version="2.3">
+  <armature name="uianim/endless/boss_endtime_anim">
+    <bone name="0.png">
+      <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" />
+    </bone>
+    <bone name="0.png_0">
+      <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" />
+    </bone>
+    <bone name="1.png">
+      <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" />
+    </bone>
+    <bone name="1.png_0">
+      <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" />
+    </bone>
+    <bone name="2.png">
+      <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" />
+    </bone>
+    <bone name="2.png_0">
+      <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" />
+    </bone>
+    <bone name="3.png">
+      <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" />
+    </bone>
+    <bone name="3.png_0">
+      <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" />
+    </bone>
+    <bone name="4.png">
+      <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" />
+    </bone>
+    <bone name="4.png_0">
+      <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" />
+    </bone>
+    <bone name="5.png">
+      <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" />
+    </bone>
+    <bone name="5.png_0">
+      <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" />
+    </bone>
+    <skin name="default">
+      <slot name="0.png" parent="0.png" z="0">
+        <display name="ucigasfdgjrkdtdh" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="0.png_0" parent="0.png_0" z="1" blendMode="add">
+        <display name="ucigasfdgjrkdtdh" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="1.png" parent="1.png" z="2">
+        <display name="uj8ucbsdth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="1.png_0" parent="1.png_0" z="3" blendMode="add">
+        <display name="uj8ucbsdth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="2.png" parent="2.png" z="4">
+        <display name="uug8ixcsdth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="2.png_0" parent="2.png_0" z="5" blendMode="add">
+        <display name="uug8ixcsdth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="3.png" parent="3.png" z="6">
+        <display name="h7uwikvdfth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="3.png_0" parent="3.png_0" z="7" blendMode="add">
+        <display name="h7uwikvdfth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="4.png" parent="4.png" z="8">
+        <display name="jifbjckvhdfth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="4.png_0" parent="4.png_0" z="9" blendMode="add">
+        <display name="jifbjckvhdfth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="5.png" parent="5.png" z="10">
+        <display name="xycgvsdfisrth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+      <slot name="5.png_0" parent="5.png_0" z="11" blendMode="add">
+        <display name="xycgvsdfisrth" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="15.5" pY="16.5" />
+        </display>
+      </slot>
+    </skin>
+    <animation name="0" fadeInTime="0" duration="200" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+      <timeline name="0.png" scale="1" offset="0">
+        <frame duration="149" displayIndex="-1" />
+        <frame z="0" tweenEasing="1" duration="5">
+          <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0" />
+        </frame>
+        <frame z="0" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="0" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="1.1" scY="1.1" pX="0" pY="0" />
+        </frame>
+        <frame z="0" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0" />
+        </frame>
+        <frame z="0" duration="40">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+      </timeline>
+      <timeline name="0.png_0" scale="1" offset="0">
+        <frame duration="154" displayIndex="-1" />
+        <frame z="1" tweenEasing="1" duration="13">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="1" tweenEasing="0" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0" />
+          <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100" />
+        </frame>
+        <frame duration="32" displayIndex="-1" />
+      </timeline>
+      <timeline name="1.png" scale="1" offset="0">
+        <frame duration="119" displayIndex="-1" />
+        <frame z="2" tweenEasing="1" duration="5">
+          <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0" />
+        </frame>
+        <frame z="2" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="2" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="1.1" scY="1.1" pX="0" pY="0" />
+        </frame>
+        <frame z="2" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0" />
+        </frame>
+        <frame z="2" duration="19">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame duration="51" displayIndex="-1" />
+      </timeline>
+      <timeline name="1.png_0" scale="1" offset="0">
+        <frame duration="124" displayIndex="-1" />
+        <frame z="3" tweenEasing="1" duration="12">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="3" tweenEasing="0" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0" />
+          <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100" />
+        </frame>
+        <frame duration="63" displayIndex="-1" />
+      </timeline>
+      <timeline name="2.png" scale="1" offset="0">
+        <frame duration="89" displayIndex="-1" />
+        <frame z="4" tweenEasing="1" duration="5">
+          <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0" />
+        </frame>
+        <frame z="4" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="4" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="1.1" scY="1.1" pX="0" pY="0" />
+        </frame>
+        <frame z="4" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0" />
+        </frame>
+        <frame z="4" duration="19">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame duration="81" displayIndex="-1" />
+      </timeline>
+      <timeline name="2.png_0" scale="1" offset="0">
+        <frame duration="94" displayIndex="-1" />
+        <frame z="5" tweenEasing="1" duration="13">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="5" tweenEasing="0" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0" />
+          <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100" />
+        </frame>
+        <frame duration="92" displayIndex="-1" />
+      </timeline>
+      <timeline name="3.png" scale="1" offset="0">
+        <frame duration="59" displayIndex="-1" />
+        <frame z="6" tweenEasing="1" duration="5">
+          <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0" />
+        </frame>
+        <frame z="6" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="6" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="1.1" scY="1.1" pX="0" pY="0" />
+        </frame>
+        <frame z="6" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0" />
+        </frame>
+        <frame z="6" duration="19">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame duration="111" displayIndex="-1" />
+      </timeline>
+      <timeline name="3.png_0" scale="1" offset="0">
+        <frame duration="64" displayIndex="-1" />
+        <frame z="7" tweenEasing="1" duration="12">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="7" tweenEasing="0" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0" />
+          <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100" />
+        </frame>
+        <frame duration="123" displayIndex="-1" />
+      </timeline>
+      <timeline name="4.png" scale="1" offset="0">
+        <frame duration="29" displayIndex="-1" />
+        <frame z="8" tweenEasing="1" duration="5">
+          <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0" />
+        </frame>
+        <frame z="8" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="8" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="1.1" scY="1.1" pX="0" pY="0" />
+        </frame>
+        <frame z="8" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0" />
+        </frame>
+        <frame z="8" duration="19">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame duration="141" displayIndex="-1" />
+      </timeline>
+      <timeline name="4.png_0" scale="1" offset="0">
+        <frame duration="34" displayIndex="-1" />
+        <frame z="9" tweenEasing="1" duration="12">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="9" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0" />
+          <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100" />
+        </frame>
+        <frame duration="153" displayIndex="-1" />
+      </timeline>
+      <timeline name="5.png" scale="1" offset="0">
+        <frame z="10" tweenEasing="1" duration="5">
+          <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0" />
+        </frame>
+        <frame z="10" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="10" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="1.1" scY="1.1" pX="0" pY="0" />
+        </frame>
+        <frame z="10" tweenEasing="1" duration="2">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.95" scY="0.95" pX="0" pY="0" />
+        </frame>
+        <frame z="10" duration="18">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame duration="171" displayIndex="-1" />
+      </timeline>
+      <timeline name="5.png_0" scale="1" offset="0">
+        <frame duration="5" displayIndex="-1" />
+        <frame z="11" tweenEasing="1" duration="11">
+          <transform x="0" y="0" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0" />
+        </frame>
+        <frame z="11" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0" />
+          <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100" />
+        </frame>
+        <frame duration="183" displayIndex="-1" />
+      </timeline>
+    </animation>
+  </armature>
+</dragonBones>

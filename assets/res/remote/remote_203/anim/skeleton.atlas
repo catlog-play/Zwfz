@@ -1,0 +1,76 @@
+
+skeleton.png
+size: 306,306
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/atk3 bb0001
+  rotate: false
+  xy: 271, 273
+  size: 33, 31
+  orig: 197, 195
+  offset: 81, 81
+  index: -1
+images/atk3 bb0002
+  rotate: false
+  xy: 2, 118
+  size: 117, 82
+  orig: 197, 195
+  offset: 43, 56
+  index: -1
+images/atk3 bb0003
+  rotate: false
+  xy: 2, 202
+  size: 168, 102
+  orig: 197, 195
+  offset: 18, 44
+  index: -1
+images/atk3 bb0004
+  rotate: false
+  xy: 2, 29
+  size: 92, 87
+  orig: 197, 195
+  offset: 47, 57
+  index: -1
+images/atk3 bb0005
+  rotate: false
+  xy: 172, 210
+  size: 97, 94
+  orig: 197, 195
+  offset: 47, 50
+  index: -1
+images/atk3 bb0006
+  rotate: false
+  xy: 96, 41
+  size: 79, 74
+  orig: 197, 195
+  offset: 45, 56
+  index: -1
+images/atk3 bb0007
+  rotate: true
+  xy: 121, 117
+  size: 83, 77
+  orig: 197, 195
+  offset: 42, 55
+  index: -1
+images/atk3 bb0008
+  rotate: true
+  xy: 200, 123
+  size: 85, 81
+  orig: 197, 195
+  offset: 40, 53
+  index: -1
+images/atk3 bb0009
+  rotate: false
+  xy: 177, 33
+  size: 55, 82
+  orig: 197, 195
+  offset: 39, 53
+  index: -1
+images/atk3 bb0010
+  rotate: false
+  xy: 234, 33
+  size: 57, 88
+  orig: 197, 195
+  offset: 37, 48
+  index: -1

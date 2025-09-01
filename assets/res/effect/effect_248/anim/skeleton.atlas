@@ -1,0 +1,90 @@
+
+skeleton.png
+size: 639,639
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bombX0001
+  rotate: false
+  xy: 533, 68
+  size: 76, 94
+  orig: 221, 221
+  offset: 74, 66
+  index: -1
+bombX0002
+  rotate: false
+  xy: 2, 444
+  size: 192, 193
+  orig: 221, 221
+  offset: 18, 13
+  index: -1
+bombX0003
+  rotate: false
+  xy: 380, 164
+  size: 194, 157
+  orig: 221, 221
+  offset: 4, 37
+  index: -1
+bombX0004
+  rotate: false
+  xy: 409, 484
+  size: 207, 153
+  orig: 221, 221
+  offset: 2, 43
+  index: -1
+bombX0005
+  rotate: false
+  xy: 196, 330
+  size: 210, 144
+  orig: 221, 221
+  offset: 0, 51
+  index: -1
+bombX0006
+  rotate: false
+  xy: 196, 476
+  size: 211, 161
+  orig: 221, 221
+  offset: 2, 41
+  index: -1
+bombX0007
+  rotate: true
+  xy: 2, 43
+  size: 198, 167
+  orig: 221, 221
+  offset: 15, 35
+  index: -1
+bombX0008
+  rotate: true
+  xy: 2, 243
+  size: 199, 175
+  orig: 221, 221
+  offset: 13, 25
+  index: -1
+bombX0009
+  rotate: false
+  xy: 171, 8
+  size: 196, 156
+  orig: 221, 221
+  offset: 10, 18
+  index: -1
+bombX0010
+  rotate: false
+  xy: 409, 323
+  size: 195, 159
+  orig: 221, 221
+  offset: 10, 15
+  index: -1
+bombX0011
+  rotate: false
+  xy: 179, 166
+  size: 199, 162
+  orig: 221, 221
+  offset: 10, 12
+  index: -1
+bombX0012
+  rotate: true
+  xy: 369, 2
+  size: 160, 162
+  orig: 221, 221
+  offset: 50, 11
+  index: -1

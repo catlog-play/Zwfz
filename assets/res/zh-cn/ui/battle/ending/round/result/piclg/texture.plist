@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/di-2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{476,246}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{476,246}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/doubl_1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{479,1},{200,31}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{200,31}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/doubl_2.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{479,203},{200,31}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{200,31}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/double.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,435},{102,31}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{102,31}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/jinbi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{79,468},{61,32}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{61,32}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/material.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,405},{129,28}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{129,28}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/yinzhang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{161,249},{214,214}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{214,214}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/EXP.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{105,435},{54,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{54,29}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/result/piclg/LV.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,468},{76,34}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{76,34}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{511,503}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>511</integer>
+			<key>height</key>
+			<integer>503</integer>
+		</dict>
+	</dict>
+</plist>

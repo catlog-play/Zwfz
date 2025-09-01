@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/battle/ending/round/lose/piclg/dianjitishi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{253,24}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{253,24}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/lose/piclg/duanlianjuese.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,27},{105,30}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{105,30}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/lose/piclg/qianghuazhuangbei.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{108,27},{104,30}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{104,30}</string>
+			</dict>
+			<key>zh-cn/ui/battle/ending/round/lose/piclg/qiyuehuoban.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{256,1},{106,30}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{106,30}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{363,58}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>363</integer>
+			<key>height</key>
+			<integer>58</integer>
+		</dict>
+	</dict>
+</plist>

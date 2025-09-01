@@ -1,0 +1,4 @@
+<TextureAtlas name="眩晕" imagePath="texture.png">
+ <SubTexture name="4523483" x="82" y="0" width="30" height="29"/>
+ <SubTexture name="segasg" x="0" y="0" width="81" height="20"/>
+</TextureAtlas>

@@ -1,0 +1,877 @@
+<dragonBones name="生存副本的翻卡动画(导图)" frameRate="24" version="2.3">
+ <armature name="uianim/battle/draw">
+  <bone name="d恶魔卡卡底">
+   <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="d恶魔卡卡底_0">
+   <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="d蝙蝠2">
+   <transform x="4.75" y="60.05" skX="2.26" skY="2.26" scX="-0.45" scY="0.45"/>
+  </bone>
+  <bone name="d蝙蝠2_0">
+   <transform x="136.05" y="109.1" skX="14.23" skY="14.23" scX="-0.45" scY="0.45"/>
+  </bone>
+  <bone name="d蝙蝠2_1">
+   <transform x="127.2" y="16.8" skX="0" skY="0" scX="-0.45" scY="0.45"/>
+  </bone>
+  <bone name="d蝙蝠1">
+   <transform x="-11.5" y="60.05" skX="-2.26" skY="-2.26" scX="0.45" scY="0.45"/>
+  </bone>
+  <bone name="d蝙蝠1_0">
+   <transform x="-142.8" y="109.1" skX="-14.23" skY="-14.23" scX="0.45" scY="0.45"/>
+  </bone>
+  <bone name="d蝙蝠1_1">
+   <transform x="-133.9" y="16.8" skX="0" skY="0" scX="0.45" scY="0.45"/>
+  </bone>
+  <bone name="d恶魔翅膀">
+   <transform x="114.5" y="-59.8" skX="39.22" skY="39.22" scX="-0.47" scY="0.47"/>
+  </bone>
+  <bone name="d恶魔翅膀1">
+   <transform x="-112.9" y="-59.8" skX="-39.22" skY="-39.22" scX="0.47" scY="0.47"/>
+  </bone>
+  <bone name="d死神卡">
+   <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="a天使卡卡底">
+   <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="a天使卡卡底_0">
+   <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="a羽毛2">
+   <transform x="28" y="26.4" skX="0" skY="0" scX="-0.49" scY="0.49"/>
+  </bone>
+  <bone name="a羽毛1">
+   <transform x="-31.1" y="26.4" skX="0" skY="0" scX="0.49" scY="0.49"/>
+  </bone>
+  <bone name="a天使翅膀2">
+   <transform x="116.2" y="-59.8" skX="39.22" skY="39.22" scX="-0.47" scY="0.47"/>
+  </bone>
+  <bone name="a天使翅膀1">
+   <transform x="-112.9" y="-59.8" skX="-39.22" skY="-39.22" scX="0.47" scY="0.47"/>
+  </bone>
+  <bone name="a天使卡">
+   <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="introduction">
+   <transform x="18.45" y="136.15" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="name">
+   <transform x="-116.75" y="169.05" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="法阵">
+   <transform x="1.1" y="13.1" skX="0" skY="0" scX="0.76" scY="0.76"/>
+  </bone>
+  <bone name="法阵_0">
+   <transform x="1.95" y="-107.85" skX="0" skY="0" scX="1.04" scY="1.04"/>
+  </bone>
+  <bone name="发光卡牌">
+   <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.21" scY="0.21"/>
+  </bone>
+  <bone name="发光卡牌_0">
+   <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.21" scY="0.21"/>
+  </bone>
+  <bone name="爆开光环">
+   <transform x="-8.4" y="-68.2" skX="0" skY="0" scX="0.46" scY="0.46"/>
+  </bone>
+  <skin name="default">
+   <slot name="d恶魔卡卡底" parent="d恶魔卡卡底" z="0">
+    <display name="sdajg44563453" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="1.25" pY="338.15"/>
+    </display>
+   </slot>
+   <slot name="d恶魔卡卡底_0" parent="d恶魔卡卡底_0" z="1">
+    <display name="sdajg44563453 副本" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="327.85" pY="338.15"/>
+    </display>
+   </slot>
+   <slot name="d蝙蝠2" parent="d蝙蝠2" z="2">
+    <display name="asdngasrgh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sdikgasersarh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="jsdmgaesrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sjdgnksxxijgkrsdg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+   </slot>
+   <slot name="d蝙蝠2_0" parent="d蝙蝠2_0" z="3">
+    <display name="asdngasrgh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sdikgasersarh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="jsdmgaesrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sjdgnksxxijgkrsdg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+   </slot>
+   <slot name="d蝙蝠2_1" parent="d蝙蝠2_1" z="4">
+    <display name="asdngasrgh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sdikgasersarh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="jsdmgaesrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sjdgnksxxijgkrsdg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+   </slot>
+   <slot name="d蝙蝠1" parent="d蝙蝠1" z="5">
+    <display name="asdngasrgh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sdikgasersarh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="jsdmgaesrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sjdgnksxxijgkrsdg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+   </slot>
+   <slot name="d蝙蝠1_0" parent="d蝙蝠1_0" z="6">
+    <display name="asdngasrgh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sdikgasersarh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="jsdmgaesrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sjdgnksxxijgkrsdg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+   </slot>
+   <slot name="d蝙蝠1_1" parent="d蝙蝠1_1" z="7">
+    <display name="asdngasrgh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sdikgasersarh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="jsdmgaesrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+    <display name="sjdgnksxxijgkrsdg" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="93" pY="90.5"/>
+    </display>
+   </slot>
+   <slot name="d恶魔翅膀" parent="d恶魔翅膀" z="8" blendMode="add">
+    <display name="sai4537483453" type="image">
+     <transform x="-236.15" y="57.95" skX="0" skY="0" scX="1" scY="1" pX="236.95" pY="151.9"/>
+    </display>
+   </slot>
+   <slot name="d恶魔翅膀1" parent="d恶魔翅膀1" z="9" blendMode="add">
+    <display name="sai4537483453" type="image">
+     <transform x="-236.05" y="58" skX="0" skY="0" scX="1" scY="1" pX="236.95" pY="151.9"/>
+    </display>
+   </slot>
+   <slot name="d死神卡" parent="d死神卡" z="10">
+    <display name="kdgjkasndgkasrjgk" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="167" pY="273"/>
+    </display>
+   </slot>
+   <slot name="a天使卡卡底" parent="a天使卡卡底" z="11" blendMode="add">
+    <display name="65341234135" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="0.75" pY="346.85"/>
+    </display>
+   </slot>
+   <slot name="a天使卡卡底_0" parent="a天使卡卡底_0" z="12" blendMode="add">
+    <display name="65341234135 副本" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="260.75" pY="346.85"/>
+    </display>
+   </slot>
+   <slot name="a羽毛2" parent="a羽毛2" z="13" blendMode="add">
+    <display name="13821453" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="182.85" pY="166.35"/>
+    </display>
+   </slot>
+   <slot name="a羽毛1" parent="a羽毛1" z="14" blendMode="add">
+    <display name="13821453" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="182.85" pY="166.35"/>
+    </display>
+   </slot>
+   <slot name="a天使翅膀2" parent="a天使翅膀2" z="15" blendMode="add">
+    <display name="48483545213" type="image">
+     <transform x="-236.05" y="58" skX="0" skY="0" scX="1" scY="1" pX="359.1" pY="176.35"/>
+    </display>
+   </slot>
+   <slot name="a天使翅膀1" parent="a天使翅膀1" z="16" blendMode="add">
+    <display name="48483545213" type="image">
+     <transform x="-236.05" y="58" skX="0" skY="0" scX="1" scY="1" pX="359.1" pY="176.35"/>
+    </display>
+   </slot>
+   <slot name="a天使卡" parent="a天使卡" z="17">
+    <display name="sdgkajsrkgjkxdgzsr" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="167" pY="273"/>
+    </display>
+   </slot>
+   <slot name="introduction" parent="introduction" z="18"/>
+   <slot name="name" parent="name" z="19"/>
+   <slot name="法阵" parent="法阵" z="20" blendMode="add">
+    <display name="453483483" type="image">
+     <transform x="-76" y="-76.05" skX="0" skY="0" scX="1" scY="1" pX="3.8" pY="-28.8"/>
+    </display>
+   </slot>
+   <slot name="法阵_0" parent="法阵_0" z="21" blendMode="add">
+    <display name="42453563" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="117.5" pY="119.2"/>
+    </display>
+   </slot>
+   <slot name="发光卡牌" parent="发光卡牌" z="22">
+    <display name="5r45edgh5erh5454gzsd" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-0.45" pY="293"/>
+    </display>
+   </slot>
+   <slot name="发光卡牌_0" parent="发光卡牌_0" z="23">
+    <display name="5r45edgh5erh5454gzsd 副本" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="190.4" pY="293"/>
+    </display>
+   </slot>
+   <slot name="爆开光环" parent="爆开光环" z="24" blendMode="add">
+    <display name="jsdgmlasdfgasghsrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="247" pY="228.45"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="82" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="d恶魔卡卡底" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="0" tweenEasing="0" duration="5">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="33">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="6">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="15">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="d恶魔卡卡底_0" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="33">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="6">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="15">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="d蝙蝠2" scale="1" offset="0">
+    <frame duration="25" displayIndex="-1"/>
+    <frame z="2" duration="2">
+     <transform x="4.75" y="60.05" skX="2.26" skY="2.26" scX="-0.45" scY="0.45" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="1" duration="2">
+     <transform x="94.5" y="51.3" skX="2.26" skY="2.26" scX="-0.52" scY="0.52" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="2" duration="2">
+     <transform x="131.75" y="47.6" skX="2.26" skY="2.26" scX="-0.55" scY="0.55" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="3" duration="2">
+     <transform x="157.1" y="45.8" skX="2.26" skY="2.26" scX="-0.58" scY="0.58" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="2">
+     <transform x="164.2" y="45.9" skX="2.26" skY="2.26" scX="-0.59" scY="0.59" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="1" duration="2">
+     <transform x="171.25" y="45.85" skX="2.26" skY="2.26" scX="-0.61" scY="0.61" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="2" duration="2">
+     <transform x="178.3" y="45.8" skX="2.26" skY="2.26" scX="-0.62" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="3" duration="2">
+     <transform x="185.25" y="45.85" skX="2.26" skY="2.26" scX="-0.63" scY="0.63" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="2">
+     <transform x="192.35" y="45.85" skX="2.26" skY="2.26" scX="-0.65" scY="0.65" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="1" duration="2">
+     <transform x="199.3" y="45.9" skX="2.26" skY="2.26" scX="-0.66" scY="0.66" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="2" duration="2">
+     <transform x="206.35" y="45.9" skX="2.26" skY="2.26" scX="-0.68" scY="0.68" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="3" duration="2">
+     <transform x="213.35" y="45.95" skX="2.26" skY="2.26" scX="-0.69" scY="0.69" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="2">
+     <transform x="225.95" y="45.95" skX="2.26" skY="2.26" scX="-0.72" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="1" duration="2">
+     <transform x="231.9" y="46" skX="2.26" skY="2.26" scX="-0.73" scY="0.73" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="2" duration="2">
+     <transform x="237.9" y="46" skX="2.26" skY="2.26" scX="-0.74" scY="0.74" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="2">
+     <transform x="246.8" y="46" skX="2.26" skY="2.26" scX="-0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame duration="25" displayIndex="-1"/>
+   </timeline>
+   <timeline name="d蝙蝠2_0" scale="1" offset="0">
+    <frame duration="24" displayIndex="-1"/>
+    <frame z="3" duration="2">
+     <transform x="136.05" y="109.1" skX="14.23" skY="14.23" scX="-0.45" scY="0.45" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="1" duration="2">
+     <transform x="225.55" y="119.15" skX="14.23" skY="14.23" scX="-0.52" scY="0.52" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="2" duration="2">
+     <transform x="262.8" y="123.35" skX="14.23" skY="14.23" scX="-0.55" scY="0.55" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="3" duration="2">
+     <transform x="288.05" y="126.8" skX="14.23" skY="14.23" scX="-0.58" scY="0.58" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="2">
+     <transform x="294.95" y="128.35" skX="14.23" skY="14.23" scX="-0.59" scY="0.59" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="1" duration="2">
+     <transform x="301.85" y="129.75" skX="14.23" skY="14.23" scX="-0.61" scY="0.61" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="2" duration="2">
+     <transform x="308.75" y="131.2" skX="14.23" skY="14.23" scX="-0.62" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="3" duration="2">
+     <transform x="315.55" y="132.65" skX="14.23" skY="14.23" scX="-0.63" scY="0.63" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="2">
+     <transform x="322.45" y="134.15" skX="14.23" skY="14.23" scX="-0.65" scY="0.65" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="1" duration="2">
+     <transform x="329.25" y="135.65" skX="14.23" skY="14.23" scX="-0.66" scY="0.66" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="2" duration="2">
+     <transform x="336.1" y="137.1" skX="14.23" skY="14.23" scX="-0.68" scY="0.68" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="3" duration="2">
+     <transform x="343" y="138.6" skX="14.23" skY="14.23" scX="-0.69" scY="0.69" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="2">
+     <transform x="355.3" y="141.25" skX="14.23" skY="14.23" scX="-0.72" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="1" duration="2">
+     <transform x="361.2" y="142.5" skX="14.23" skY="14.23" scX="-0.73" scY="0.73" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="2" duration="2">
+     <transform x="367" y="143.75" skX="14.23" skY="14.23" scX="-0.74" scY="0.74" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="2">
+     <transform x="375.7" y="145.55" skX="14.23" skY="14.23" scX="-0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame duration="26" displayIndex="-1"/>
+   </timeline>
+   <timeline name="d蝙蝠2_1" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="4" duration="2">
+     <transform x="127.2" y="16.8" skX="0" skY="0" scX="-0.45" scY="0.45" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="1" duration="2">
+     <transform x="216.5" y="4.45" skX="0" skY="0" scX="-0.52" scY="0.52" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="2" duration="2">
+     <transform x="253.6" y="-0.65" skX="0" skY="0" scX="-0.55" scY="0.55" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="3" duration="2">
+     <transform x="278.9" y="-3.45" skX="0" skY="0" scX="-0.58" scY="0.58" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="2">
+     <transform x="285.95" y="-3.7" skX="0" skY="0" scX="-0.59" scY="0.59" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="1" duration="2">
+     <transform x="293" y="-3.95" skX="0" skY="0" scX="-0.61" scY="0.61" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="2" duration="2">
+     <transform x="300.05" y="-4.3" skX="0" skY="0" scX="-0.62" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="3" duration="2">
+     <transform x="307.05" y="-4.55" skX="0" skY="0" scX="-0.63" scY="0.63" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="2">
+     <transform x="314" y="-4.8" skX="0" skY="0" scX="-0.65" scY="0.65" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="1" duration="2">
+     <transform x="321" y="-5.05" skX="0" skY="0" scX="-0.66" scY="0.66" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="2" duration="2">
+     <transform x="328" y="-5.35" skX="0" skY="0" scX="-0.68" scY="0.68" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="3" duration="2">
+     <transform x="335.1" y="-5.55" skX="0" skY="0" scX="-0.69" scY="0.69" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="2">
+     <transform x="347.7" y="-6.05" skX="0" skY="0" scX="-0.72" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="1" duration="2">
+     <transform x="353.65" y="-6.25" skX="0" skY="0" scX="-0.73" scY="0.73" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="2" duration="2">
+     <transform x="359.6" y="-6.45" skX="0" skY="0" scX="-0.74" scY="0.74" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="2">
+     <transform x="368.5" y="-6.8" skX="0" skY="0" scX="-0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame duration="27" displayIndex="-1"/>
+   </timeline>
+   <timeline name="d蝙蝠1" scale="1" offset="0">
+    <frame duration="25" displayIndex="-1"/>
+    <frame z="5" duration="2">
+     <transform x="-11.5" y="60.05" skX="-2.26" skY="-2.26" scX="0.45" scY="0.45" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="1" duration="2">
+     <transform x="-101.2" y="51.3" skX="-2.26" skY="-2.26" scX="0.52" scY="0.52" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="2" duration="2">
+     <transform x="-138.5" y="47.6" skX="-2.26" skY="-2.26" scX="0.55" scY="0.55" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="3" duration="2">
+     <transform x="-163.85" y="45.8" skX="-2.26" skY="-2.26" scX="0.58" scY="0.58" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" duration="2">
+     <transform x="-170.9" y="45.9" skX="-2.26" skY="-2.26" scX="0.59" scY="0.59" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="1" duration="2">
+     <transform x="-178" y="45.85" skX="-2.26" skY="-2.26" scX="0.61" scY="0.61" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="2" duration="2">
+     <transform x="-185.05" y="45.8" skX="-2.26" skY="-2.26" scX="0.62" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="3" duration="2">
+     <transform x="-192" y="45.85" skX="-2.26" skY="-2.26" scX="0.63" scY="0.63" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" duration="2">
+     <transform x="-199.05" y="45.85" skX="-2.26" skY="-2.26" scX="0.65" scY="0.65" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="1" duration="2">
+     <transform x="-206" y="45.9" skX="-2.26" skY="-2.26" scX="0.66" scY="0.66" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="2" duration="2">
+     <transform x="-213.05" y="45.9" skX="-2.26" skY="-2.26" scX="0.68" scY="0.68" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="3" duration="2">
+     <transform x="-220.1" y="45.95" skX="-2.26" skY="-2.26" scX="0.69" scY="0.69" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" duration="2">
+     <transform x="-232.7" y="45.95" skX="-2.26" skY="-2.26" scX="0.72" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="1" duration="2">
+     <transform x="-238.65" y="46" skX="-2.26" skY="-2.26" scX="0.73" scY="0.73" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="2" duration="2">
+     <transform x="-244.6" y="46" skX="-2.26" skY="-2.26" scX="0.74" scY="0.74" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" duration="2">
+     <transform x="-253.5" y="46" skX="-2.26" skY="-2.26" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame duration="25" displayIndex="-1"/>
+   </timeline>
+   <timeline name="d蝙蝠1_0" scale="1" offset="0">
+    <frame duration="24" displayIndex="-1"/>
+    <frame z="6" duration="2">
+     <transform x="-142.8" y="109.1" skX="-14.23" skY="-14.23" scX="0.45" scY="0.45" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="1" duration="2">
+     <transform x="-232.3" y="119.15" skX="-14.23" skY="-14.23" scX="0.52" scY="0.52" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="2" duration="2">
+     <transform x="-269.55" y="123.35" skX="-14.23" skY="-14.23" scX="0.55" scY="0.55" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="3" duration="2">
+     <transform x="-294.8" y="126.8" skX="-14.23" skY="-14.23" scX="0.58" scY="0.58" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" duration="2">
+     <transform x="-301.65" y="128.35" skX="-14.23" skY="-14.23" scX="0.59" scY="0.59" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="1" duration="2">
+     <transform x="-308.6" y="129.75" skX="-14.23" skY="-14.23" scX="0.61" scY="0.61" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="2" duration="2">
+     <transform x="-315.45" y="131.2" skX="-14.23" skY="-14.23" scX="0.62" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="3" duration="2">
+     <transform x="-322.25" y="132.65" skX="-14.23" skY="-14.23" scX="0.63" scY="0.63" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" duration="2">
+     <transform x="-329.15" y="134.15" skX="-14.23" skY="-14.23" scX="0.65" scY="0.65" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="1" duration="2">
+     <transform x="-336" y="135.65" skX="-14.23" skY="-14.23" scX="0.66" scY="0.66" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="2" duration="2">
+     <transform x="-342.85" y="137.1" skX="-14.23" skY="-14.23" scX="0.68" scY="0.68" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="3" duration="2">
+     <transform x="-349.75" y="138.6" skX="-14.23" skY="-14.23" scX="0.69" scY="0.69" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" duration="2">
+     <transform x="-362.05" y="141.25" skX="-14.23" skY="-14.23" scX="0.72" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="1" duration="2">
+     <transform x="-367.9" y="142.5" skX="-14.23" skY="-14.23" scX="0.73" scY="0.73" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="2" duration="2">
+     <transform x="-373.75" y="143.75" skX="-14.23" skY="-14.23" scX="0.74" scY="0.74" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" duration="2">
+     <transform x="-382.45" y="145.55" skX="-14.23" skY="-14.23" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame duration="26" displayIndex="-1"/>
+   </timeline>
+   <timeline name="d蝙蝠1_1" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="7" duration="2">
+     <transform x="-133.9" y="16.8" skX="0" skY="0" scX="0.45" scY="0.45" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="1" duration="2">
+     <transform x="-223.2" y="4.45" skX="0" skY="0" scX="0.52" scY="0.52" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="2" duration="2">
+     <transform x="-260.3" y="-0.65" skX="0" skY="0" scX="0.55" scY="0.55" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="3" duration="2">
+     <transform x="-285.65" y="-3.45" skX="0" skY="0" scX="0.58" scY="0.58" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" duration="2">
+     <transform x="-292.7" y="-3.7" skX="0" skY="0" scX="0.59" scY="0.59" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="1" duration="2">
+     <transform x="-299.7" y="-3.95" skX="0" skY="0" scX="0.61" scY="0.61" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="2" duration="2">
+     <transform x="-306.75" y="-4.3" skX="0" skY="0" scX="0.62" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="3" duration="2">
+     <transform x="-313.75" y="-4.55" skX="0" skY="0" scX="0.63" scY="0.63" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" duration="2">
+     <transform x="-320.75" y="-4.8" skX="0" skY="0" scX="0.65" scY="0.65" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="1" duration="2">
+     <transform x="-327.75" y="-5.05" skX="0" skY="0" scX="0.66" scY="0.66" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="2" duration="2">
+     <transform x="-334.75" y="-5.35" skX="0" skY="0" scX="0.68" scY="0.68" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="3" duration="2">
+     <transform x="-341.8" y="-5.55" skX="0" skY="0" scX="0.69" scY="0.69" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" duration="2">
+     <transform x="-354.45" y="-6.05" skX="0" skY="0" scX="0.72" scY="0.72" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="1" duration="2">
+     <transform x="-360.4" y="-6.25" skX="0" skY="0" scX="0.73" scY="0.73" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" displayIndex="2" duration="2">
+     <transform x="-366.3" y="-6.45" skX="0" skY="0" scX="0.74" scY="0.74" pX="0" pY="0"/>
+    </frame>
+    <frame z="7" duration="2">
+     <transform x="-375.2" y="-6.8" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame duration="27" displayIndex="-1"/>
+   </timeline>
+   <timeline name="d恶魔翅膀" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="8" tweenEasing="0.8" duration="5">
+     <transform x="114.5" y="-59.8" skX="39.22" skY="39.22" scX="-0.47" scY="0.47" pX="0" pY="0"/>
+    </frame>
+    <frame z="8" tweenEasing="1" duration="23">
+     <transform x="114.5" y="-59.8" skX="-31.24" skY="-31.24" scX="-0.76" scY="0.76" pX="0.1" pY="0.1"/>
+    </frame>
+    <frame z="8" duration="10">
+     <transform x="114.5" y="-59.7" skX="-33.26" skY="-33.26" scX="-0.76" scY="0.76" pX="0.05" pY="0.1"/>
+    </frame>
+    <frame z="8" tweenEasing="0" duration="6">
+     <transform x="114.5" y="-59.7" skX="-33.26" skY="-33.26" scX="-0.76" scY="0.76" pX="0.05" pY="0.1"/>
+    </frame>
+    <frame z="8" duration="15">
+     <transform x="114.5" y="-59.7" skX="-33.26" skY="-33.26" scX="-0.76" scY="0.76" pX="0.05" pY="0.1"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="d恶魔翅膀1" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="9" tweenEasing="0.8" duration="5">
+     <transform x="-112.9" y="-59.8" skX="-39.22" skY="-39.22" scX="0.47" scY="0.47" pX="0" pY="0"/>
+    </frame>
+    <frame z="9" tweenEasing="1" duration="23">
+     <transform x="-112.9" y="-59.8" skX="31.24" skY="31.24" scX="0.76" scY="0.76" pX="0.05" pY="0"/>
+    </frame>
+    <frame z="9" duration="10">
+     <transform x="-112.9" y="-59.7" skX="33.26" skY="33.26" scX="0.76" scY="0.76" pX="-0.05" pY="0"/>
+    </frame>
+    <frame z="9" tweenEasing="0" duration="6">
+     <transform x="-112.9" y="-59.7" skX="33.26" skY="33.26" scX="0.76" scY="0.76" pX="-0.05" pY="0"/>
+    </frame>
+    <frame z="9" duration="15">
+     <transform x="-112.9" y="-59.7" skX="33.26" skY="33.26" scX="0.76" scY="0.76" pX="-0.05" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="d死神卡" scale="1" offset="0">
+    <frame duration="24" displayIndex="-1"/>
+    <frame z="10" duration="58">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="a天使卡卡底" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="11" tweenEasing="0" duration="5">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="11" duration="33">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="11" tweenEasing="0" duration="6">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="11" duration="15">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="a天使卡卡底_0" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="12" tweenEasing="0" duration="5">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="12" duration="33">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="12" tweenEasing="0" duration="6">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="12" duration="15">
+     <transform x="-0.15" y="-35.35" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="a羽毛2" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="13" tweenEasing="0" duration="5">
+     <transform x="28" y="26.4" skX="0" skY="0" scX="-0.49" scY="0.49" pX="0" pY="0"/>
+    </frame>
+    <frame z="13" tweenEasing="1" duration="18">
+     <transform x="194.15" y="22.95" skX="0" skY="0" scX="-0.79" scY="0.79" pX="0.1" pY="0"/>
+    </frame>
+    <frame z="13" duration="15">
+     <transform x="320.7" y="12.55" skX="0" skY="0" scX="-1.27" scY="1.27" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="13" tweenEasing="0" duration="6">
+     <transform x="320.7" y="12.55" skX="0" skY="0" scX="-1.27" scY="1.27" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="13" duration="15">
+     <transform x="320.7" y="12.55" skX="0" skY="0" scX="-1.27" scY="1.27" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="a羽毛1" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="14" tweenEasing="0" duration="5">
+     <transform x="-31.1" y="26.4" skX="0" skY="0" scX="0.49" scY="0.49" pX="0" pY="0"/>
+    </frame>
+    <frame z="14" tweenEasing="1" duration="18">
+     <transform x="-197.15" y="22.95" skX="0" skY="0" scX="0.79" scY="0.79" pX="0.05" pY="0"/>
+    </frame>
+    <frame z="14" duration="15">
+     <transform x="-323.8" y="12.55" skX="0" skY="0" scX="1.27" scY="1.27" pX="0.05" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="14" tweenEasing="0" duration="6">
+     <transform x="-323.8" y="12.55" skX="0" skY="0" scX="1.27" scY="1.27" pX="0.05" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="14" duration="15">
+     <transform x="-323.8" y="12.55" skX="0" skY="0" scX="1.27" scY="1.27" pX="0.05" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="a天使翅膀2" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="15" tweenEasing="0.8" duration="5">
+     <transform x="116.2" y="-59.8" skX="39.22" skY="39.22" scX="-0.47" scY="0.47" pX="0" pY="0"/>
+    </frame>
+    <frame z="15" tweenEasing="1" duration="23">
+     <transform x="116.2" y="-59.8" skX="-31.24" skY="-31.24" scX="-0.76" scY="0.76" pX="0.05" pY="0"/>
+    </frame>
+    <frame z="15" duration="10">
+     <transform x="116.2" y="-59.75" skX="-33.76" skY="-33.76" scX="-0.76" scY="0.76" pX="0" pY="0.05"/>
+    </frame>
+    <frame z="15" tweenEasing="0" duration="6">
+     <transform x="116.2" y="-59.75" skX="-33.76" skY="-33.76" scX="-0.76" scY="0.76" pX="0" pY="0.05"/>
+    </frame>
+    <frame z="15" duration="15">
+     <transform x="116.2" y="-59.75" skX="-33.76" skY="-33.76" scX="-0.76" scY="0.76" pX="0" pY="0.05"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="a天使翅膀1" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="16" tweenEasing="0.8" duration="5">
+     <transform x="-112.9" y="-59.8" skX="-39.22" skY="-39.22" scX="0.47" scY="0.47" pX="0" pY="0"/>
+    </frame>
+    <frame z="16" tweenEasing="1" duration="23">
+     <transform x="-112.9" y="-59.8" skX="31.24" skY="31.24" scX="0.76" scY="0.76" pX="0.05" pY="0"/>
+    </frame>
+    <frame z="16" duration="10">
+     <transform x="-112.9" y="-59.7" skX="33.26" skY="33.26" scX="0.76" scY="0.76" pX="-0.05" pY="0"/>
+    </frame>
+    <frame z="16" tweenEasing="0" duration="6">
+     <transform x="-112.9" y="-59.7" skX="33.26" skY="33.26" scX="0.76" scY="0.76" pX="-0.05" pY="0"/>
+    </frame>
+    <frame z="16" duration="15">
+     <transform x="-112.9" y="-59.7" skX="33.26" skY="33.26" scX="0.76" scY="0.76" pX="-0.05" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="a天使卡" scale="1" offset="0">
+    <frame duration="24" displayIndex="-1"/>
+    <frame z="17" duration="58">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="introduction" scale="1" offset="0">
+    <frame duration="24" displayIndex="-1"/>
+    <frame z="18" duration="58">
+     <transform x="18.45" y="136.15" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="name" scale="1" offset="0">
+    <frame duration="24" displayIndex="-1"/>
+    <frame z="19" duration="58">
+     <transform x="-116.75" y="169.05" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="法阵" scale="1" offset="0">
+    <frame z="20" tweenEasing="0" duration="5">
+     <transform x="1.1" y="13.1" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="20" duration="21">
+     <transform x="1.1" y="13.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="56" displayIndex="-1"/>
+   </timeline>
+   <timeline name="法阵_0" scale="1" offset="0">
+    <frame z="21" tweenEasing="0" duration="5">
+     <transform x="1.95" y="-107.85" skX="0" skY="0" scX="1.04" scY="1.04" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="21" tweenEasing="0" duration="20">
+     <transform x="1.9" y="-107.95" skX="8.82" skY="8.82" scX="1.09" scY="1.09" pX="0" pY="0"/>
+    </frame>
+    <frame z="21" duration="1">
+     <transform x="1.95" y="-107.85" skX="45" skY="45" scX="1.3" scY="1.3" pX="0" pY="0"/>
+    </frame>
+    <frame duration="56" displayIndex="-1"/>
+   </timeline>
+   <timeline name="发光卡牌" scale="1" offset="0">
+    <frame z="22" tweenEasing="0.8" duration="8">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="22" tweenEasing="1" duration="5">
+     <transform x="0.4" y="-95.05" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+    </frame>
+    <frame z="22" duration="3">
+     <transform x="0.4" y="-106.3" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+    </frame>
+    <frame z="22" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-106.3" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+    </frame>
+    <frame z="22" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-87.35" skX="0" skY="0" scX="0.05" scY="0.35" pX="0" pY="0"/>
+    </frame>
+    <frame z="22" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-68.3" skX="0" skY="0" scX="0.49" scY="0.49" pX="0" pY="0"/>
+    </frame>
+    <frame z="22" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-49.3" skX="0" skY="0" scX="0.06" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="22" tweenEasing="0" duration="4">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="22" duration="1">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="53" displayIndex="-1"/>
+   </timeline>
+   <timeline name="发光卡牌_0" scale="1" offset="0">
+    <frame z="23" tweenEasing="0.8" duration="8">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="23" tweenEasing="1" duration="5">
+     <transform x="0.4" y="-95.05" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+    </frame>
+    <frame z="23" duration="3">
+     <transform x="0.4" y="-106.3" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+    </frame>
+    <frame z="23" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-106.3" skX="0" skY="0" scX="0.21" scY="0.21" pX="0" pY="0"/>
+    </frame>
+    <frame z="23" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-87.35" skX="0" skY="0" scX="0.05" scY="0.35" pX="0" pY="0"/>
+    </frame>
+    <frame z="23" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-68.3" skX="0" skY="0" scX="0.49" scY="0.49" pX="0" pY="0"/>
+    </frame>
+    <frame z="23" tweenEasing="0" duration="2">
+     <transform x="0.4" y="-49.3" skX="0" skY="0" scX="0.06" scY="0.62" pX="0" pY="0"/>
+    </frame>
+    <frame z="23" tweenEasing="0" duration="4">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+    </frame>
+    <frame z="23" duration="1">
+     <transform x="0.4" y="-30.25" skX="0" skY="0" scX="0.76" scY="0.76" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="53" displayIndex="-1"/>
+   </timeline>
+   <timeline name="爆开光环" scale="1" offset="0">
+    <frame duration="24" displayIndex="-1"/>
+    <frame z="24" tweenEasing="0" duration="4">
+     <transform x="-8.4" y="-68.2" skX="0" skY="0" scX="0.46" scY="0.46" pX="0" pY="0"/>
+    </frame>
+    <frame z="24" tweenEasing="1" duration="22">
+     <transform x="-8.4" y="-68.2" skX="0" skY="0" scX="0.94" scY="0.94" pX="0" pY="0"/>
+    </frame>
+    <frame z="24" duration="1">
+     <transform x="-8.4" y="-76.1" skX="0" skY="0" scX="1.21" scY="1.21" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="31" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

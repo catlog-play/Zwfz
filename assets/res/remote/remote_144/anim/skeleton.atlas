@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 979,979
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bz0001_00001
+  rotate: false
+  xy: 513, 25
+  size: 159, 160
+  orig: 300, 282
+  offset: 80, 18
+  index: -1
+bz0001_00002
+  rotate: false
+  xy: 814, 350
+  size: 141, 150
+  orig: 300, 282
+  offset: 85, 18
+  index: -1
+bz0001_00004
+  rotate: false
+  xy: 674, 14
+  size: 134, 171
+  orig: 300, 282
+  offset: 92, 19
+  index: -1
+bz0001_00005
+  rotate: false
+  xy: 813, 776
+  size: 157, 201
+  orig: 300, 282
+  offset: 68, 17
+  index: -1
+bz0001_00006
+  rotate: false
+  xy: 2, 2
+  size: 230, 199
+  orig: 300, 282
+  offset: 44, 20
+  index: -1
+bz0001_00007
+  rotate: false
+  xy: 264, 15
+  size: 247, 213
+  orig: 300, 282
+  offset: 41, 14
+  index: -1
+bz0001_00009
+  rotate: false
+  xy: 533, 187
+  size: 268, 220
+  orig: 300, 282
+  offset: 32, 10
+  index: -1
+bz0001_00010
+  rotate: false
+  xy: 539, 747
+  size: 272, 230
+  orig: 300, 282
+  offset: 28, 5
+  index: -1
+bz0001_00011
+  rotate: false
+  xy: 273, 230
+  size: 258, 238
+  orig: 300, 282
+  offset: 22, 4
+  index: -1
+bz0001_00013
+  rotate: false
+  xy: 273, 470
+  size: 262, 249
+  orig: 300, 282
+  offset: 20, 4
+  index: -1
+bz0001_00014
+  rotate: false
+  xy: 273, 721
+  size: 264, 256
+  orig: 300, 282
+  offset: 20, 4
+  index: -1
+bz0001_00015
+  rotate: false
+  xy: 2, 715
+  size: 269, 262
+  orig: 300, 282
+  offset: 20, 5
+  index: -1
+bz0001_00016
+  rotate: false
+  xy: 2, 715
+  size: 269, 262
+  orig: 300, 282
+  offset: 20, 5
+  index: -1
+bz0001_00017
+  rotate: false
+  xy: 2, 203
+  size: 260, 253
+  orig: 300, 282
+  offset: 20, 16
+  index: -1
+bz0001_00018
+  rotate: false
+  xy: 2, 458
+  size: 269, 255
+  orig: 300, 282
+  offset: 14, 17
+  index: -1
+bz0001_00020
+  rotate: false
+  xy: 539, 533
+  size: 273, 212
+  orig: 300, 282
+  offset: 14, 68
+  index: -1
+bz0001_00021
+  rotate: false
+  xy: 537, 409
+  size: 275, 122
+  orig: 300, 282
+  offset: 14, 160
+  index: -1
+bz0001_00022
+  rotate: true
+  xy: 814, 502
+  size: 272, 97
+  orig: 300, 282
+  offset: 15, 185
+  index: -1
+wuqi0002
+  rotate: false
+  xy: 913, 724
+  size: 46, 50
+  orig: 48, 57
+  offset: 1, 6
+  index: -1

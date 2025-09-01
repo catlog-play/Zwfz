@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>type</key>
+		<integer>5</integer>
+		<key>path</key>
+		<string>hero/hero_%i/anim/skeleton</string>
+		<key>sources</key>
+		<array>
+			<dict>
+				<key>action</key>
+				<string>bomb1</string>
+				<key>id</key>
+				<integer>1</integer>
+				<key>remark</key>
+				<string>bomb1</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>75</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>bomb2</string>
+				<key>id</key>
+				<integer>2</integer>
+				<key>remark</key>
+				<string>bomb2</string>
+				<key>loop</key>
+				<false/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>35</integer>
+			</dict>
+			<dict>
+				<key>action</key>
+				<string>bomb3</string>
+				<key>id</key>
+				<integer>3</integer>
+				<key>remark</key>
+				<string>bomb3</string>
+				<key>loop</key>
+				<true/>
+				<key>frames</key>
+				<array />
+				<key>duration</key>
+				<integer>71</integer>
+			</dict>
+		</array>
+		<key>fusions</key>
+		<array />
+	</dict>
+</plist>

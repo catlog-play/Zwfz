@@ -1,0 +1,4 @@
+<TextureAtlas name="战斗buff(导图)" imagePath="texture.png">
+ <SubTexture name="ujsdfvbasgbadrh" x="0" y="0" width="66" height="62"/>
+ <SubTexture name="usrgfasgasdg" x="68" y="0" width="20" height="35"/>
+</TextureAtlas>

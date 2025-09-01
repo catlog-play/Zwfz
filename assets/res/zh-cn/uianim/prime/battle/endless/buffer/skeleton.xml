@@ -1,0 +1,46 @@
+<dragonBones name="usdgvszdrsdg" frameRate="30" version="2.3">
+  <armature name="uianim/prime/battle/endless/buffer">
+    <bone name="图层 1">
+      <transform x="0" y="0" skX="0" skY="0" scX="5" scY="5" />
+    </bone>
+    <skin name="default">
+      <slot name="图层 1" parent="图层 1" z="0">
+        <display name="j9ixcvkdzfgdsrt" type="image">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="56.5" pY="54" />
+        </display>
+      </slot>
+    </skin>
+    <animation name="0" fadeInTime="0" duration="28" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+      <timeline name="图层 1" scale="1" offset="0">
+        <frame z="0" tweenEasing="0" duration="4">
+          <transform x="0" y="0" skX="0" skY="0" scX="5" scY="5" pX="0" pY="0" />
+        </frame>
+        <frame z="0" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame z="0" duration="1">
+          <transform x="1.5" y="1.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame z="0" duration="1">
+          <transform x="-1.5" y="-1.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame z="0" duration="1">
+          <transform x="0.5" y="-0.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame z="0" duration="1">
+          <transform x="-0.5" y="0.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+        <frame z="0" duration="19">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+      </timeline>
+    </animation>
+    <animation name="1" fadeInTime="0" duration="1" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+      <timeline name="图层 1" scale="1" offset="0">
+        <frame z="0" duration="1">
+          <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0" />
+        </frame>
+      </timeline>
+    </animation>
+  </armature>
+</dragonBones>

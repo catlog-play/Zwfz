@@ -1,0 +1,6 @@
+<TextureAtlas name="灵魂塔拆出提交" imagePath="texture.png">
+ <SubTexture name="位图 1" x="0" y="100" width="133" height="103"/>
+ <SubTexture name="位图 2" x="0" y="0" width="148" height="98"/>
+ <SubTexture name="位图 3" x="0" y="297" width="137" height="84"/>
+ <SubTexture name="位图 4" x="0" y="205" width="140" height="90"/>
+</TextureAtlas>

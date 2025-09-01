@@ -1,0 +1,153 @@
+
+skeleton.png
+size: 770,770
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dianchichang0001
+  rotate: true
+  xy: 310, 527
+  size: 134, 62
+  orig: 399, 131
+  offset: 103, 19
+  index: -1
+dianchichang0002
+  rotate: true
+  xy: 2, 3
+  size: 203, 85
+  orig: 399, 131
+  offset: 75, 19
+  index: -1
+dianchichang0003
+  rotate: false
+  xy: 371, 277
+  size: 242, 88
+  orig: 399, 131
+  offset: 73, 12
+  index: -1
+dianchichang0004
+  rotate: true
+  xy: 652, 8
+  size: 272, 96
+  orig: 399, 131
+  offset: 71, 19
+  index: -1
+dianchichang0005
+  rotate: false
+  xy: 371, 367
+  size: 270, 95
+  orig: 399, 131
+  offset: 75, 18
+  index: -1
+dianchichang0006
+  rotate: false
+  xy: 89, 2
+  size: 277, 89
+  orig: 399, 131
+  offset: 74, 23
+  index: -1
+dianchichang0007
+  rotate: true
+  xy: 290, 266
+  size: 259, 79
+  orig: 399, 131
+  offset: 120, 29
+  index: -1
+dianchichang0008
+  rotate: false
+  xy: 2, 552
+  size: 306, 109
+  orig: 399, 131
+  offset: 75, 7
+  index: -1
+dianchichang0009
+  rotate: false
+  xy: 376, 568
+  size: 335, 104
+  orig: 399, 131
+  offset: 48, 16
+  index: -1
+dianchichang0010
+  rotate: false
+  xy: 376, 674
+  size: 372, 94
+  orig: 399, 131
+  offset: 7, 26
+  index: -1
+dianchichang0011
+  rotate: false
+  xy: 2, 663
+  size: 372, 105
+  orig: 399, 131
+  offset: 9, 20
+  index: -1
+dianchichang0012
+  rotate: false
+  xy: 89, 93
+  size: 306, 94
+  orig: 399, 131
+  offset: 36, 32
+  index: -1
+dianchichang0013
+  rotate: true
+  xy: 2, 208
+  size: 342, 94
+  orig: 399, 131
+  offset: 37, 21
+  index: -1
+dianchichang0014
+  rotate: true
+  xy: 186, 255
+  size: 295, 102
+  orig: 399, 131
+  offset: 43, 25
+  index: -1
+dianchichang0015
+  rotate: false
+  xy: 374, 464
+  size: 255, 102
+  orig: 399, 131
+  offset: 123, 15
+  index: -1
+dianchichang0016
+  rotate: false
+  xy: 368, 4
+  size: 282, 87
+  orig: 399, 131
+  offset: 53, 21
+  index: -1
+dianchichang0017
+  rotate: true
+  xy: 652, 282
+  size: 256, 105
+  orig: 399, 131
+  offset: 119, 13
+  index: -1
+dianchichang0018
+  rotate: false
+  xy: 397, 98
+  size: 243, 95
+  orig: 399, 131
+  offset: 78, 14
+  index: -1
+dianchichang0019
+  rotate: true
+  xy: 713, 540
+  size: 132, 43
+  orig: 399, 131
+  offset: 174, 33
+  index: -1
+dianchichang0020
+  rotate: false
+  xy: 290, 195
+  size: 126, 69
+  orig: 399, 131
+  offset: 79, 14
+  index: -1
+diancichangdimian
+  rotate: true
+  xy: 98, 189
+  size: 361, 86
+  orig: 415, 124
+  offset: 28, 19
+  index: -1

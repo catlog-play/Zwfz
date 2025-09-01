@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/common/tips/pic/kanbiantai.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,384},{295,373}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{295,373}</string>
+			</dict>
+			<key>ui/common/tips/pic/ku.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,759},{295,373}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{295,373}</string>
+			</dict>
+			<key>ui/common/tips/pic/maimeng.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1134},{295,373}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{295,373}</string>
+			</dict>
+			<key>ui/common/tips/pic/putong.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{304,381}}</string>
+				<key>offset</key>
+				<string>{0,1}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{305,383}</string>
+			</dict>
+			<key>ui/common/tips/pic/wubiaoqing.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1509},{295,373}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{295,373}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{306,1883}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>306</integer>
+			<key>height</key>
+			<integer>1883</integer>
+		</dict>
+	</dict>
+</plist>

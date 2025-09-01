@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>contents</key>
+	<array>
+		<dict>
+			<key>content</key>
+			<string>                         「潘多拉，如果是你的话
+                         应该明白抵抗的后果吧？」
+  				</string>
+			<key>id</key>
+			<integer>1</integer>
+			<key>line</key>
+			<integer>2</integer>
+			<key>type</key>
+			<string>word</string>
+		</dict>
+	</array>
+	<key>steps</key>
+	<array>
+		<array>
+			<dict>
+				<key>cx</key>
+				<real>0.5</real>
+				<key>cy</key>
+				<real>0.5</real>
+				<key>id</key>
+				<integer>1</integer>
+				<key>type</key>
+				<string>Add</string>
+			</dict>
+			<dict>
+				<key>id</key>
+				<integer>1</integer>
+				<key>speed</key>
+				<real>0.02</real>
+				<key>type</key>
+				<string>Typing</string>
+			</dict>
+		</array>
+	</array>
+</dict>
+</plist>

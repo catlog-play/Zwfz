@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/material/sell/pic/gray_bg.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{24,159},{44,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,44}</string>
+			</dict>
+			<key>ui/prime/material/sell/pic/jindutiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{24,262},{10,29}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{10,29}</string>
+			</dict>
+			<key>ui/prime/material/sell/pic/jindutiao1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{80,1},{259,15}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{259,15}</string>
+			</dict>
+			<key>ui/prime/material/sell/pic/jindutiao-di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{276,21}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{276,21}</string>
+			</dict>
+			<key>ui/prime/material/sell/pic/max.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,279},{77,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{77,39}</string>
+			</dict>
+			<key>ui/prime/material/sell/pic/max_disable.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{80,262},{77,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{77,39}</string>
+			</dict>
+			<key>ui/prime/material/sell/pic/min.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{24,1},{77,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{77,39}</string>
+			</dict>
+			<key>ui/prime/material/sell/pic/min_disable.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{24,80},{77,39}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{77,39}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{120,340}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>120</integer>
+			<key>height</key>
+			<integer>340</integer>
+		</dict>
+	</dict>
+</plist>

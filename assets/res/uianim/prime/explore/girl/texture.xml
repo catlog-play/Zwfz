@@ -1,0 +1,19 @@
+<TextureAtlas name="girl" imagePath="texture.png">
+ <SubTexture name="3.png" x="818" y="137" width="101" height="155"/>
+ <SubTexture name="ertyuiop 副本" x="540" y="137" width="136" height="120"/>
+ <SubTexture name="1.png" x="0" y="0" width="116" height="179"/>
+ <SubTexture name="位图 3" x="113" y="274" width="143" height="104"/>
+ <SubTexture name="位图 4" x="0" y="181" width="111" height="93"/>
+ <SubTexture name="位图 5" x="540" y="259" width="131" height="124"/>
+ <SubTexture name="位图 6" x="854" y="0" width="142" height="135"/>
+ <SubTexture name="位图 7" x="118" y="137" width="140" height="135"/>
+ <SubTexture name="位图 8" x="416" y="0" width="146" height="135"/>
+ <SubTexture name="位图 9" x="118" y="0" width="147" height="135"/>
+ <SubTexture name="位图 10" x="267" y="0" width="147" height="135"/>
+ <SubTexture name="位图 11" x="709" y="0" width="143" height="135"/>
+ <SubTexture name="位图 12" x="564" y="0" width="143" height="135"/>
+ <SubTexture name="位图 13" x="400" y="137" width="138" height="135"/>
+ <SubTexture name="位图 14" x="260" y="137" width="138" height="135"/>
+ <SubTexture name="2.png" x="678" y="137" width="102" height="154"/>
+ <SubTexture name="dsajdasdasd" x="782" y="137" width="34" height="34"/>
+</TextureAtlas>

@@ -1,0 +1,6 @@
+<TextureAtlas name="sudgxcbsdffgj" imagePath="texture.png">
+ <SubTexture name="effect_13223_星云雷闪 06" x="278" y="0" width="40" height="40"/>
+ <SubTexture name="effect_13223_星云雷闪 06 副本" x="236" y="0" width="40" height="40"/>
+ <SubTexture name="effect_13223_星云雷闪 06 副本 2" x="320" y="0" width="26" height="26"/>
+ <SubTexture name="sjdbgvjaergeth" x="0" y="0" width="234" height="509"/>
+</TextureAtlas>

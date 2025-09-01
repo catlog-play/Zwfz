@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>id</key>
+		<integer>20091</integer>
+		<key>resources</key>
+		<array>
+			<dict>
+				<key>type</key>
+				<string>Other</string>
+				<key>name</key>
+				<string>remote/remote_%i/anim/skeleton</string>
+				<key>arguments</key>
+				<array>
+					<integer>20091</integer>
+				</array>
+			</dict>
+		</array>
+		<key>remark</key>
+		<string>remark</string>
+		<key>continuous</key>
+		<false/>
+		<key>collisionCount</key>
+		<integer>1</integer>
+		<key>rotateAccordingToVelocity</key>
+		<false/>
+		<key>lockTarget</key>
+		<false/>
+		<key>moveInfo</key>
+		<dict>
+		</dict>
+		<key>moveType</key>
+		<string>StraightLineFollow</string>
+	</dict>
+</plist>

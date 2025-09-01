@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/activity/energywelfare/main_pic/bantoumingdi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{877,124},{144,120}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{144,120}</string>
+			</dict>
+			<key>ui/prime/activity/energywelfare/main_pic/biandang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{877,1},{145,121}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{145,121}</string>
+			</dict>
+			<key>ui/prime/activity/energywelfare/main_pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{675,1},{200,153}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{200,153}</string>
+			</dict>
+			<key>ui/prime/activity/energywelfare/main_pic/sasd.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{809,156},{40,40}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{40,40}</string>
+			</dict>
+			<key>ui/prime/activity/energywelfare/main_pic/xiangqing.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{675,156},{65,65}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{65,65}</string>
+			</dict>
+			<key>ui/prime/activity/energywelfare/main_pic/xiangqing_d.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{742,156},{65,65}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{65,65}</string>
+			</dict>
+			<key>ui/prime/activity/energywelfare/main_pic/xiangqing-di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{672,341}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{672,341}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{1023,343}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>1023</integer>
+			<key>height</key>
+			<integer>343</integer>
+		</dict>
+	</dict>
+</plist>

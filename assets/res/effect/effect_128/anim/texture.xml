@@ -1,0 +1,39 @@
+<TextureAtlas name="艾飒技能导图" imagePath="texture.png">
+ <SubTexture name="vzxvzxvz" x="224" y="308" width="94" height="151"/>
+ <SubTexture name="cxzcvzx" x="415" y="632" width="122" height="158"/>
+ <SubTexture name="cxjzcz" x="0" y="0" width="333" height="306"/>
+ <SubTexture name="元件 12" x="1375" y="612" width="222" height="202"/>
+ <SubTexture name="元件 13" x="1420" y="0" width="222" height="202"/>
+ <SubTexture name="元件 14" x="1644" y="0" width="222" height="202"/>
+ <SubTexture name="元件 15" x="0" y="512" width="222" height="202"/>
+ <SubTexture name="元件 16" x="519" y="428" width="222" height="202"/>
+ <SubTexture name="元件 17" x="1404" y="408" width="222" height="202"/>
+ <SubTexture name="元件 19" x="1628" y="408" width="222" height="202"/>
+ <SubTexture name="元件 25" x="972" y="0" width="222" height="202"/>
+ <SubTexture name="元件 26" x="972" y="204" width="222" height="202"/>
+ <SubTexture name="元件 27" x="1180" y="408" width="222" height="202"/>
+ <SubTexture name="元件 28" x="927" y="612" width="222" height="202"/>
+ <SubTexture name="元件 29" x="1196" y="0" width="222" height="202"/>
+ <SubTexture name="元件 30" x="1151" y="612" width="222" height="202"/>
+ <SubTexture name="元件 31" x="0" y="308" width="222" height="202"/>
+ <SubTexture name="元件 32" x="1196" y="204" width="222" height="202"/>
+ <SubTexture name="元件 34" x="1644" y="204" width="222" height="202"/>
+ <SubTexture name="元件 35" x="956" y="408" width="222" height="202"/>
+ <SubTexture name="元件 36" x="1420" y="204" width="222" height="202"/>
+ <SubTexture name="重复项目文件夹/daskczxvczx" x="1868" y="406" width="166" height="166"/>
+ <SubTexture name="Graphic/shape 4" x="543" y="225" width="201" height="201"/>
+ <SubTexture name="Graphic/shape 6" x="335" y="221" width="206" height="200"/>
+ <SubTexture name="Graphic/shape 8" x="758" y="0" width="212" height="215"/>
+ <SubTexture name="Graphic/shape 10" x="335" y="0" width="213" height="219"/>
+ <SubTexture name="Graphic/shape 12" x="550" y="0" width="206" height="223"/>
+ <SubTexture name="Graphic/shape 14" x="758" y="217" width="196" height="219"/>
+ <SubTexture name="Graphic/shape 16" x="1868" y="0" width="161" height="210"/>
+ <SubTexture name="Graphic/shape 18" x="743" y="438" width="182" height="198"/>
+ <SubTexture name="Graphic/shape 20" x="1852" y="574" width="188" height="188"/>
+ <SubTexture name="Graphic/shape 22" x="320" y="423" width="197" height="197"/>
+ <SubTexture name="usdgxcbsdfh 副本" x="539" y="632" width="128" height="128"/>
+ <SubTexture name="重复项目文件夹/dsadasddasdazc" x="224" y="461" width="84" height="111"/>
+ <SubTexture name="重复项目文件夹/dasdasda" x="1868" y="212" width="157" height="192"/>
+ <SubTexture name="重复项目文件夹/dsadasd" x="1599" y="612" width="195" height="152"/>
+ <SubTexture name="重复项目文件夹/dasdasd" x="224" y="622" width="189" height="152"/>
+</TextureAtlas>

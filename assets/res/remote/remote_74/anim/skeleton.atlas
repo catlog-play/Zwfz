@@ -1,0 +1,125 @@
+
+skeleton.png
+size: 365,365
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bomb1
+  rotate: false
+  xy: 318, 208
+  size: 43, 41
+  orig: 45, 41
+  offset: 1, 0
+  index: -1
+bomb2
+  rotate: false
+  xy: 301, 134
+  size: 60, 52
+  orig: 62, 54
+  offset: 1, 1
+  index: -1
+bomb3
+  rotate: true
+  xy: 93, 16
+  size: 103, 76
+  orig: 105, 77
+  offset: 1, 1
+  index: -1
+bomb4
+  rotate: true
+  xy: 2, 4
+  size: 115, 89
+  orig: 116, 91
+  offset: 1, 2
+  index: -1
+bomb5
+  rotate: true
+  xy: 2, 121
+  size: 128, 102
+  orig: 128, 103
+  offset: 0, 1
+  index: -1
+bomb6
+  rotate: false
+  xy: 2, 259
+  size: 130, 104
+  orig: 130, 105
+  offset: 0, 1
+  index: -1
+bomb7
+  rotate: false
+  xy: 134, 259
+  size: 130, 104
+  orig: 130, 105
+  offset: 0, 1
+  index: -1
+bomb8
+  rotate: false
+  xy: 171, 193
+  size: 80, 64
+  orig: 81, 66
+  offset: 0, 1
+  index: -1
+bomb9
+  rotate: true
+  xy: 266, 251
+  size: 112, 96
+  orig: 124, 116
+  offset: 7, 10
+  index: -1
+huoqiu1
+  rotate: false
+  xy: 106, 196
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1
+huoqiu2
+  rotate: false
+  xy: 106, 133
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1
+huoqiu3
+  rotate: false
+  xy: 253, 188
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1
+huoqiu4
+  rotate: false
+  xy: 171, 130
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1
+huoqiu5
+  rotate: true
+  xy: 171, 65
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1
+huoqiu6
+  rotate: false
+  xy: 171, 2
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1
+huoqiu7
+  rotate: true
+  xy: 234, 65
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1
+huoqiu8
+  rotate: false
+  xy: 236, 2
+  size: 63, 61
+  orig: 65, 64
+  offset: 1, 0
+  index: -1

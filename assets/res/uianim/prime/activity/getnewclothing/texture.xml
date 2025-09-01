@@ -1,0 +1,3 @@
+<TextureAtlas name="star" imagePath="texture.png">
+ <SubTexture name="光-点 1" x="0" y="0" width="249" height="299"/>
+</TextureAtlas>

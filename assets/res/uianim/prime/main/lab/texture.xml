@@ -1,0 +1,5 @@
+<TextureAtlas name="主界面装饰动画(导图)" imagePath="texture.png">
+ <SubTexture name="jxcvbmdfhsdftj" x="66" y="77" width="55" height="51"/>
+ <SubTexture name="xhfbvdzxfbdsgyfj" x="0" y="0" width="84" height="75"/>
+ <SubTexture name="uxcjbdsffdyj" x="0" y="77" width="64" height="60"/>
+</TextureAtlas>

@@ -1,0 +1,62 @@
+
+skeleton.png
+size: 212,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiaojuhua0001
+  rotate: false
+  xy: 2, 142
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1
+xiaojuhua0002
+  rotate: false
+  xy: 2, 72
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1
+xiaojuhua0003
+  rotate: false
+  xy: 72, 142
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1
+xiaojuhua0004
+  rotate: false
+  xy: 2, 2
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1
+xiaojuhua0005
+  rotate: false
+  xy: 72, 72
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1
+xiaojuhua0006
+  rotate: false
+  xy: 142, 142
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1
+xiaojuhua0007
+  rotate: false
+  xy: 72, 2
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1
+xiaojuhua0008
+  rotate: false
+  xy: 142, 72
+  size: 68, 68
+  orig: 76, 76
+  offset: 4, 4
+  index: -1

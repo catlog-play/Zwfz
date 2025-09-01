@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>id</key>
+		<integer>61</integer>
+		<key>resources</key>
+		<array>
+			<dict>
+				<key>type</key>
+				<string>Other</string>
+				<key>name</key>
+				<string>effect/effect_%i/anim/skeleton</string>
+				<key>arguments</key>
+				<array>
+					<integer>61</integer>
+				</array>
+			</dict>
+		</array>
+		<key>remark</key>
+		<string>remark</string>
+		<key>showIndex</key>
+		<integer>1</integer>
+		<key>position</key>
+		<dict>
+			<key>anchorX</key>
+			<integer>0.5</integer>
+			<key>anchorY</key>
+			<integer>0</integer>
+			<key>distanceX</key>
+			<integer>0</integer>
+			<key>distanceY</key>
+			<integer>0</integer>
+		</dict>
+	</dict>
+</plist>

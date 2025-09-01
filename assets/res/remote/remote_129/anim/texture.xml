@@ -1,0 +1,27 @@
+<TextureAtlas name="恢复_斯拉远程导图" imagePath="texture.png">
+ <SubTexture name="位图 35" x="355" y="251" width="94" height="97"/>
+ <SubTexture name="位图 36" x="101" y="336" width="96" height="94"/>
+ <SubTexture name="位图 37" x="0" y="256" width="99" height="91"/>
+ <SubTexture name="位图 38" x="398" y="350" width="101" height="85"/>
+ <SubTexture name="位图 39" x="294" y="350" width="102" height="85"/>
+ <SubTexture name="位图 40" x="95" y="432" width="98" height="87"/>
+ <SubTexture name="位图 41" x="0" y="349" width="93" height="93"/>
+ <SubTexture name="位图 42" x="199" y="338" width="93" height="97"/>
+ <SubTexture name="dsajdasdaczxcz" x="447" y="49" width="51" height="49"/>
+ <SubTexture name="dsajdasdasd" x="0" y="520" width="69" height="61"/>
+ <SubTexture name="dfasjfvxz" x="243" y="251" width="110" height="85"/>
+ <SubTexture name="dsakdas" x="135" y="242" width="106" height="92"/>
+ <SubTexture name="dsaczxcvz" x="289" y="437" width="98" height="86"/>
+ <SubTexture name="vczxjcvzxc" x="195" y="437" width="92" height="76"/>
+ <SubTexture name="czxjczxcvzx" x="0" y="444" width="90" height="74"/>
+ <SubTexture name="asdjvxzv" x="195" y="515" width="88" height="72"/>
+ <SubTexture name="vxzvczxc" x="447" y="0" width="56" height="47"/>
+ <SubTexture name="cxzczcxzxc" x="389" y="512" width="92" height="70"/>
+ <SubTexture name="dsakdsadsa" x="389" y="437" width="103" height="74"/>
+ <SubTexture name="dasjdkasda" x="0" y="146" width="133" height="108"/>
+ <SubTexture name="dsajdksald" x="299" y="127" width="147" height="122"/>
+ <SubTexture name="dsahdjk]-" x="146" y="0" width="151" height="126"/>
+ <SubTexture name="dsajdasda" x="299" y="0" width="146" height="125"/>
+ <SubTexture name="dsajdkasd" x="146" y="128" width="130" height="112"/>
+ <SubTexture name="dasdasdasd" x="0" y="0" width="144" height="144"/>
+</TextureAtlas>

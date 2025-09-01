@@ -1,0 +1,76 @@
+
+skeleton.png
+size: 766,766
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sasasa0001_00000
+  rotate: false
+  xy: 2, 575
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00001
+  rotate: false
+  xy: 2, 384
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00002
+  rotate: false
+  xy: 193, 575
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00003
+  rotate: false
+  xy: 2, 193
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00004
+  rotate: false
+  xy: 193, 384
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00005
+  rotate: false
+  xy: 384, 575
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00006
+  rotate: false
+  xy: 2, 2
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00007
+  rotate: false
+  xy: 193, 193
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00008
+  rotate: false
+  xy: 384, 384
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+sasasa0001_00009
+  rotate: false
+  xy: 575, 575
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1

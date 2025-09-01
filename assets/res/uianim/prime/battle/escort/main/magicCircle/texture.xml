@@ -1,0 +1,4 @@
+<TextureAtlas name="aaa_1" imagePath="texture.png">
+ <SubTexture name="1" x="0" y="0" width="172" height="173"/>
+ <SubTexture name="2" x="0" y="175" width="113" height="111"/>
+</TextureAtlas>

@@ -1,0 +1,188 @@
+
+skeleton.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+102/qianzi_shang
+  rotate: false
+  xy: 110, 3
+  size: 14, 17
+  orig: 14, 17
+  offset: 0, 0
+  index: -1
+102/qianzi_xia
+  rotate: true
+  xy: 187, 160
+  size: 12, 8
+  orig: 19, 12
+  offset: 5, 2
+  index: -1
+102/xingguang
+  rotate: false
+  xy: 217, 216
+  size: 34, 38
+  orig: 44, 48
+  offset: 4, 6
+  index: -1
+bao/baoX1nextX20001
+  rotate: false
+  xy: 157, 209
+  size: 58, 45
+  orig: 105, 90
+  offset: 23, 21
+  index: -1
+bao/baoX1nextX20002
+  rotate: false
+  xy: 2, 180
+  size: 93, 74
+  orig: 105, 90
+  offset: 5, 7
+  index: -1
+bao/baoX1nextX20003
+  rotate: false
+  xy: 97, 180
+  size: 58, 74
+  orig: 105, 90
+  offset: 24, 9
+  index: -1
+bao/baoX1nextX20004
+  rotate: false
+  xy: 93, 113
+  size: 42, 65
+  orig: 105, 90
+  offset: 29, 13
+  index: -1
+bao/baoX1nextX20005
+  rotate: false
+  xy: 2, 36
+  size: 54, 65
+  orig: 105, 90
+  offset: 18, 13
+  index: -1
+bao/baoX1nextX20006
+  rotate: true
+  xy: 95, 65
+  size: 46, 38
+  orig: 105, 90
+  offset: 27, 22
+  index: -1
+bao/baoX1nextX20007
+  rotate: false
+  xy: 58, 2
+  size: 50, 43
+  orig: 105, 90
+  offset: 24, 20
+  index: -1
+jiao3
+  rotate: false
+  xy: 137, 115
+  size: 13, 21
+  orig: 13, 21
+  offset: 0, 0
+  index: -1
+jiao4
+  rotate: true
+  xy: 219, 174
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+jiao5
+  rotate: false
+  xy: 154, 153
+  size: 31, 19
+  orig: 31, 19
+  offset: 0, 0
+  index: -1
+jiao6
+  rotate: false
+  xy: 38, 13
+  size: 18, 21
+  orig: 19, 21
+  offset: 1, 0
+  index: -1
+jiaozi1
+  rotate: false
+  xy: 157, 174
+  size: 39, 33
+  orig: 39, 33
+  offset: 0, 0
+  index: -1
+jiaozi2
+  rotate: false
+  xy: 154, 132
+  size: 28, 19
+  orig: 28, 19
+  offset: 0, 0
+  index: -1
+ke1
+  rotate: false
+  xy: 2, 103
+  size: 89, 75
+  orig: 89, 75
+  offset: 0, 0
+  index: -1
+ke2
+  rotate: false
+  xy: 2, 9
+  size: 34, 25
+  orig: 34, 25
+  offset: 0, 0
+  index: -1
+rou
+  rotate: true
+  xy: 58, 47
+  size: 54, 35
+  orig: 55, 35
+  offset: 1, 0
+  index: -1
+smok/smokX20001
+  rotate: true
+  xy: 198, 173
+  size: 34, 19
+  orig: 35, 20
+  offset: 1, 0
+  index: -1
+smok/smokX20002
+  rotate: false
+  xy: 219, 195
+  size: 28, 19
+  orig: 35, 20
+  offset: 0, 0
+  index: -1
+smok/smokX20003
+  rotate: false
+  xy: 113, 44
+  size: 24, 19
+  orig: 35, 20
+  offset: 0, 0
+  index: -1
+smok/smokX20004
+  rotate: false
+  xy: 110, 22
+  size: 20, 20
+  orig: 35, 20
+  offset: 0, 0
+  index: -1
+smok/smokX20005
+  rotate: false
+  xy: 95, 47
+  size: 16, 16
+  orig: 35, 20
+  offset: 0, 1
+  index: -1
+yanjing
+  rotate: true
+  xy: 132, 29
+  size: 13, 6
+  orig: 13, 6
+  offset: 0, 0
+  index: -1
+ying
+  rotate: true
+  xy: 137, 138
+  size: 40, 15
+  orig: 53, 19
+  offset: 7, 3
+  index: -1

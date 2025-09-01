@@ -1,0 +1,124 @@
+<dragonBones name="uianim/prime/activity/globaldraw209/draw" frameRate="30" version="2.3">
+ <armature name="uianim/prime/activity/globaldraw209/draw/title">
+  <bone name="shineNode">
+   <transform x="0.05" y="0.05" skX="0" skY="0" scX="1" scY="0.41"/>
+  </bone>
+  <bone name="图层 6">
+   <transform x="0" y="-5.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="imgNode">
+   <transform x="0" y="0" skX="0" skY="0" scX="0.05" scY="1"/>
+  </bone>
+  <bone name="scaleNode">
+   <transform x="0" y="0" skX="0" skY="0" scX="0.05" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="shineNode" parent="shineNode" z="0" blendMode="add">
+    <display name="items/ukdijga;sgd" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 6" parent="图层 6" z="1" blendMode="add">
+    <display name="items/sdgyhdjfh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="189.3" pY="90.5"/>
+    </display>
+   </slot>
+   <slot name="imgNode" parent="imgNode" z="2">
+    <display name="items/dgbherh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="385.5" pY="36.5"/>
+    </display>
+   </slot>
+   <slot name="scaleNode" parent="scaleNode" z="3" blendMode="add">
+    <display name="items/dgbherh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="385.5" pY="36.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="66" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="shineNode" scale="1" offset="0">
+    <frame z="0" duration="66">
+     <transform x="0.05" y="0.05" skX="0" skY="0" scX="1" scY="0.41" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="50" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 6" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="0" y="-5.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="61">
+     <transform x="0" y="-5.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="imgNode" scale="1" offset="0">
+    <frame z="2" tweenEasing="1" duration="5">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.05" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="1" duration="23">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.97" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="38">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="scaleNode" scale="1" offset="0">
+    <frame z="3" tweenEasing="1" duration="5">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.05" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="1" duration="23">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.97" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="38">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+  <animation name="1" fadeInTime="0" duration="66" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="shineNode" scale="1" offset="0">
+    <frame z="0" duration="66">
+     <transform x="0.05" y="0.05" skX="0" skY="0" scX="1" scY="0.41" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="50" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 6" scale="1" offset="0">
+    <frame z="1" duration="66">
+     <transform x="0" y="-5.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="imgNode" scale="1" offset="0">
+    <frame z="2" duration="66">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="scaleNode" scale="1" offset="0">
+    <frame z="3" duration="66">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="items/ukdijga;sgd">
+  <bone name="imgNode">
+   <transform x="-0.05" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="imgNode" parent="imgNode" z="0">
+    <display name="items/sudfjasdgzdrh" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="267.3" pY="268.1"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="121" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="imgNode" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" tweenRotate="2" duration="120">
+     <transform x="-0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

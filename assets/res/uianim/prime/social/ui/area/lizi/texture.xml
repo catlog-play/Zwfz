@@ -1,0 +1,6 @@
+<TextureAtlas name="lizi" imagePath="texture.png">
+ <SubTexture name="hsdvczsdvzdsfg" x="565" y="0" width="451" height="451"/>
+ <SubTexture name="hsdvczsdvzdsfg 副本" x="565" y="453" width="416" height="416"/>
+ <SubTexture name="hsdvczsdvzdsfg 副本 2" x="0" y="0" width="563" height="596"/>
+ <SubTexture name="例子 1" x="983" y="453" width="28" height="51"/>
+</TextureAtlas>

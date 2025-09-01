@@ -1,0 +1,81 @@
+<dragonBones name="zzz_1" frameRate="30" version="2.3">
+ <armature name="uianim/prime/battle/escort/player/1">
+  <bone name="图层 5">
+   <transform x="-10.5" y="3.4" skX="0" skY="0" scX="0.4" scY="0.4"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="4.15" y="-8.75" skX="180" skY="180" scX="0.4" scY="0.4"/>
+  </bone>
+  <bone name="图层 3">
+   <transform x="-0.1" y="-0.55" skX="0" skY="0" scX="0.8" scY="0.8"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 5" parent="图层 5" z="0">
+    <display name="xfhcvjbzx,fm" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="1">
+    <display name="xfhcvjbzx,fm" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 3" parent="图层 3" z="2">
+    <display name="重复项目文件夹/rjekash" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="43" pY="43.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="32" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame z="0" duration="32">
+     <transform x="-10.5" y="3.4" skX="0" skY="0" scX="0.4" scY="0.4" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame z="1" duration="32">
+     <transform x="4.15" y="-8.75" skX="180" skY="180" scX="0.4" scY="0.4" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="16">
+     <transform x="-0.1" y="-0.55" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="15">
+     <transform x="-0.1" y="-8.25" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="-0.1" y="-0.55" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="xfhcvjbzx,fm">
+  <bone name="图层 1">
+   <transform x="11.25" y="2.85" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0" blendMode="add">
+    <display name="dfkjshhy" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="148.25" pY="143.85"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="unnamed" fadeInTime="0" duration="29" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="1" duration="14">
+     <transform x="11.25" y="2.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="107" gO="-35" bO="-98" aM="42" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" tweenEasing="1" duration="14">
+     <transform x="11.25" y="2.85" skX="-12.24" skY="-12.24" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="107" gO="-35" bO="-98" aM="17" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="11.25" y="2.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="107" gO="-35" bO="-98" aM="42" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

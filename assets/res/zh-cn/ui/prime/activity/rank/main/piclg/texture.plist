@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/gqxs.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,250},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/gqxs-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{186,268},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/mobai.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,74},{192,59}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{192,59}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/zdl.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,294},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/zdl-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,338},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/zqdt.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,382},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/zqdt-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,426},{183,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/xiangqingziliao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{195,74},{192,59}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{192,59}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/paihangbang.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,196},{163,52}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{163,52}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/benbangNO.1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{247,71}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{247,71}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/rank/main/piclg/mobai-hui.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,135},{192,59}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{192,59}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{255,469}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>255</integer>
+			<key>height</key>
+			<integer>469</integer>
+		</dict>
+	</dict>
+</plist>

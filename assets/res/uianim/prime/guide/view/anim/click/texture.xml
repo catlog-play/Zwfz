@@ -1,0 +1,7 @@
+<TextureAtlas name="提示动画(导图)" imagePath="texture.png">
+ <SubTexture name="未命名文件夹 1/fenfen" x="551" y="0" width="225" height="225"/>
+ <SubTexture name="未命名文件夹 1/duxvxcdzsrh" x="778" y="168" width="144" height="144"/>
+ <SubTexture name="未命名文件夹 1/fenfenfen" x="0" y="0" width="549" height="549"/>
+ <SubTexture name="未命名文件夹 1/xucvjzsdfdh" x="551" y="227" width="138" height="136"/>
+ <SubTexture name="未命名文件夹 1/yhdxgzsgar" x="778" y="0" width="166" height="166"/>
+</TextureAtlas>

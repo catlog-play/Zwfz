@@ -1,0 +1,17 @@
+<TextureAtlas name="remote_170_1" imagePath="texture.png">
+ <SubTexture name="位图 31" x="101" y="259" width="141" height="28"/>
+ <SubTexture name="重复项目文件夹/xhcvnzsdlgesard" x="0" y="0" width="130" height="147"/>
+ <SubTexture name="xhcvasdgadshsdar" x="267" y="176" width="132" height="86"/>
+ <SubTexture name="重复项目文件夹/xcjvasgasgra" x="0" y="219" width="99" height="73"/>
+ <SubTexture name="dsajkl" x="414" y="88" width="96" height="47"/>
+ <SubTexture name="hjk" x="244" y="264" width="108" height="58"/>
+ <SubTexture name="dwqyhjfkdqw" x="0" y="149" width="125" height="68"/>
+ <SubTexture name="hqwjdkqlwd" x="127" y="180" width="131" height="77"/>
+ <SubTexture name="ghdjkqwl;" x="132" y="93" width="133" height="85"/>
+ <SubTexture name="hqwjdklqwd" x="132" y="0" width="142" height="91"/>
+ <SubTexture name="dwqyhjfdkl;" x="276" y="0" width="138" height="86"/>
+ <SubTexture name="dyhjkl;" x="276" y="88" width="136" height="86"/>
+ <SubTexture name="dhfjkvlcfasd" x="401" y="176" width="103" height="77"/>
+ <SubTexture name="djvkldqdqds" x="401" y="255" width="98" height="74"/>
+ <SubTexture name="dhjkl;" x="416" y="0" width="88" height="64"/>
+</TextureAtlas>

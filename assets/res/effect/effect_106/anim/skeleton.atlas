@@ -1,0 +1,83 @@
+
+skeleton.png
+size: 310,310
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack2 tx/buff_xl_00
+  rotate: false
+  xy: 79, 127
+  size: 75, 89
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_02
+  rotate: false
+  xy: 2, 218
+  size: 75, 90
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_04
+  rotate: false
+  xy: 2, 126
+  size: 75, 90
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_06
+  rotate: false
+  xy: 79, 218
+  size: 75, 90
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_08
+  rotate: false
+  xy: 2, 34
+  size: 75, 90
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_10
+  rotate: false
+  xy: 233, 140
+  size: 75, 80
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_12
+  rotate: false
+  xy: 156, 131
+  size: 75, 86
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_14
+  rotate: false
+  xy: 79, 38
+  size: 75, 87
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_16
+  rotate: false
+  xy: 156, 45
+  size: 75, 84
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_18
+  rotate: false
+  xy: 233, 222
+  size: 75, 86
+  orig: 75, 90
+  offset: 0, 0
+  index: -1
+attack2 tx/buff_xl_19
+  rotate: false
+  xy: 156, 219
+  size: 75, 89
+  orig: 75, 90
+  offset: 0, 0
+  index: -1

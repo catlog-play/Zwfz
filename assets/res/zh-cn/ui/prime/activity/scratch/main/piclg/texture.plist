@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/1 (2).png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{53,225},{182,49}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{182,49}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/biaoti.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,225},{256,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{256,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/ckrw.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,483},{183,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{183,50}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/hs.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{224,110}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{224,110}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/jlyl.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{53,276},{143,43}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{143,43}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/kstz.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,113},{224,110}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{224,110}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/tubiao.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{53,321},{67,62}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{67,62}</string>
+			</dict>
+			<key>zh-cn/ui/prime/activity/scratch/main/piclg/zmjl.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{53,390},{115,35}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{115,35}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{236,534}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>236</integer>
+			<key>height</key>
+			<integer>534</integer>
+		</dict>
+	</dict>
+</plist>

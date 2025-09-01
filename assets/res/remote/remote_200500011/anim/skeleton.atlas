@@ -1,0 +1,132 @@
+
+attcak1.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/atk1/atk1hitlight0001
+  rotate: false
+  xy: 706, 179
+  size: 69, 69
+  orig: 152, 162
+  offset: 37, 47
+  index: -1
+images/atk1/atk1hitlight0002
+  rotate: true
+  xy: 311, 116
+  size: 132, 136
+  orig: 152, 162
+  offset: 3, 17
+  index: -1
+images/atk1/atk1hitlight0004
+  rotate: false
+  xy: 2, 103
+  size: 144, 145
+  orig: 152, 162
+  offset: 2, 12
+  index: -1
+images/atk1/atk1hitlight0005
+  rotate: true
+  xy: 148, 124
+  size: 124, 161
+  orig: 152, 162
+  offset: 26, 1
+  index: -1
+images/atk1/atk1hitlight0006
+  rotate: false
+  xy: 2, 2
+  size: 98, 99
+  orig: 152, 162
+  offset: 22, 35
+  index: -1
+images/atk1/atk1hitlight0007
+  rotate: false
+  xy: 538, 169
+  size: 83, 79
+  orig: 152, 162
+  offset: 28, 42
+  index: -1
+images/atk1/atk1hitlight0008
+  rotate: false
+  xy: 449, 160
+  size: 87, 88
+  orig: 152, 162
+  offset: 29, 39
+  index: -1
+images/atk1/atk1hitlight0009
+  rotate: false
+  xy: 623, 175
+  size: 81, 73
+  orig: 152, 162
+  offset: 29, 43
+  index: -1
+images/atk1/atk1hitlight0010
+  rotate: false
+  xy: 376, 51
+  size: 60, 63
+  orig: 152, 162
+  offset: 41, 51
+  index: -1
+images/atk1/atk1hitlight0011
+  rotate: true
+  xy: 243, 60
+  size: 62, 65
+  orig: 152, 162
+  offset: 40, 50
+  index: -1
+images/atk1/atk1hitlight0012
+  rotate: false
+  xy: 310, 50
+  size: 64, 64
+  orig: 152, 162
+  offset: 39, 49
+  index: -1
+images/atk1/atk1hitlight0013
+  rotate: false
+  xy: 538, 101
+  size: 66, 66
+  orig: 152, 162
+  offset: 38, 48
+  index: -1
+images/atk1/atk1hitlight0014
+  rotate: false
+  xy: 148, 10
+  size: 66, 67
+  orig: 152, 162
+  offset: 38, 48
+  index: -1
+images/atk1/atk1hitlight0015
+  rotate: false
+  xy: 777, 180
+  size: 68, 68
+  orig: 152, 162
+  offset: 37, 47
+  index: -1
+images/atk1/zidang0001
+  rotate: false
+  xy: 449, 114
+  size: 87, 44
+  orig: 103, 50
+  offset: 12, 4
+  index: -1
+images/atk1/zidang0002
+  rotate: true
+  xy: 102, 9
+  size: 92, 44
+  orig: 103, 50
+  offset: 7, 4
+  index: -1
+images/atk1/zidang0003
+  rotate: false
+  xy: 148, 79
+  size: 93, 43
+  orig: 103, 50
+  offset: 5, 5
+  index: -1
+images/atk1/zidang0004
+  rotate: false
+  xy: 847, 206
+  size: 92, 42
+  orig: 103, 50
+  offset: 5, 6
+  index: -1

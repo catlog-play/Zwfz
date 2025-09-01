@@ -1,0 +1,6 @@
+<TextureAtlas name="法宝强化2(导图)" imagePath="texture.png">
+ <SubTexture name="sdjgadrhsad" x="0" y="431" width="162" height="32"/>
+ <SubTexture name="leizijd  7/leizijd  536" x="0" y="214" width="154" height="161"/>
+ <SubTexture name="xcvasrg" x="0" y="0" width="120" height="212"/>
+ <SubTexture name="leizijd  20/leizijd  844" x="0" y="377" width="156" height="52"/>
+</TextureAtlas>

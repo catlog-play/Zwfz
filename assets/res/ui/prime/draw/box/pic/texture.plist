@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/prime/draw/box/pic/30003.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,352},{185,185}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{185,185}</string>
+			</dict>
+			<key>ui/prime/draw/box/pic/dadi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{794,349}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{794,349}</string>
+			</dict>
+			<key>ui/prime/draw/box/pic/di.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{797,1},{201,216}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{201,216}</string>
+			</dict>
+			<key>ui/prime/draw/box/pic/di1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{797,219},{193,208}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{193,208}</string>
+			</dict>
+			<key>ui/prime/draw/box/pic/di-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{188,352},{108,103}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{108,103}</string>
+			</dict>
+			<key>ui/prime/draw/box/pic/di-11.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{298,352},{108,103}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{108,103}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{999,538}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>999</integer>
+			<key>height</key>
+			<integer>538</integer>
+		</dict>
+	</dict>
+</plist>

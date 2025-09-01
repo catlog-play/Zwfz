@@ -1,0 +1,48 @@
+
+skeleton.png
+size: 258,258
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/atk1F (1)
+  rotate: false
+  xy: 2, 206
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1
+images/atk1F (10)
+  rotate: false
+  xy: 2, 154
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1
+images/atk1F (3)
+  rotate: false
+  xy: 2, 102
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1
+images/atk1F (5)
+  rotate: true
+  xy: 154, 106
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1
+images/atk1F (7)
+  rotate: false
+  xy: 2, 50
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1
+images/atk1F (9)
+  rotate: true
+  xy: 206, 106
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1

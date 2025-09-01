@@ -1,0 +1,153 @@
+
+skeleton.png
+size: 531,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buffdian1
+  rotate: false
+  xy: 2, 292
+  size: 89, 237
+  orig: 145, 267
+  offset: 21, 16
+  index: -1
+buffdian2
+  rotate: true
+  xy: 211, 421
+  size: 44, 208
+  orig: 145, 267
+  offset: 22, 40
+  index: -1
+buffdian3
+  rotate: true
+  xy: 211, 290
+  size: 73, 198
+  orig: 145, 267
+  offset: 59, 31
+  index: -1
+buffdian4
+  rotate: true
+  xy: 211, 467
+  size: 62, 210
+  orig: 145, 267
+  offset: 56, 25
+  index: -1
+buffdian5
+  rotate: false
+  xy: 211, 6
+  size: 54, 187
+  orig: 145, 267
+  offset: 71, 33
+  index: -1
+buffdian6
+  rotate: false
+  xy: 2, 53
+  size: 89, 237
+  orig: 145, 267
+  offset: 30, 22
+  index: -1
+buffdian7
+  rotate: true
+  xy: 2, 6
+  size: 45, 207
+  orig: 145, 267
+  offset: 69, 46
+  index: -1
+buffdian8
+  rotate: true
+  xy: 211, 365
+  size: 54, 204
+  orig: 145, 267
+  offset: 62, 47
+  index: -1
+buffhbao1
+  rotate: true
+  xy: 354, 36
+  size: 64, 62
+  orig: 195, 198
+  offset: 79, 70
+  index: -1
+buffhbao2
+  rotate: false
+  xy: 93, 195
+  size: 91, 93
+  orig: 195, 198
+  offset: 59, 52
+  index: -1
+buffhbao3
+  rotate: true
+  xy: 423, 427
+  size: 102, 106
+  orig: 195, 198
+  offset: 51, 48
+  index: -1
+buffhbao4
+  rotate: false
+  xy: 93, 92
+  size: 104, 101
+  orig: 195, 198
+  offset: 52, 53
+  index: -1
+buffhbao5
+  rotate: true
+  xy: 93, 341
+  size: 85, 97
+  orig: 195, 198
+  offset: 69, 53
+  index: -1
+bufflbao1
+  rotate: true
+  xy: 418, 36
+  size: 64, 62
+  orig: 195, 198
+  offset: 79, 70
+  index: -1
+bufflbao2
+  rotate: false
+  xy: 186, 195
+  size: 91, 93
+  orig: 195, 198
+  offset: 59, 52
+  index: -1
+bufflbao3
+  rotate: true
+  xy: 421, 323
+  size: 102, 106
+  orig: 195, 198
+  offset: 51, 48
+  index: -1
+bufflbao4
+  rotate: false
+  xy: 93, 428
+  size: 104, 101
+  orig: 195, 198
+  offset: 52, 53
+  index: -1
+bufflbao5
+  rotate: false
+  xy: 267, 3
+  size: 85, 97
+  orig: 195, 198
+  offset: 69, 53
+  index: -1
+dzbao1
+  rotate: false
+  xy: 411, 195
+  size: 118, 126
+  orig: 183, 177
+  offset: 46, 18
+  index: -1
+dzbao2
+  rotate: false
+  xy: 279, 142
+  size: 101, 146
+  orig: 183, 177
+  offset: 45, 16
+  index: -1
+dzbao3
+  rotate: true
+  xy: 382, 102
+  size: 91, 146
+  orig: 183, 177
+  offset: 60, 13
+  index: -1

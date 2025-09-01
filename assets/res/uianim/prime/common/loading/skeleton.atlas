@@ -1,0 +1,153 @@
+
+skeleton.png
+size: 1034,1034
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongwushenti
+  rotate: false
+  xy: 652, 454
+  size: 270, 308
+  orig: 270, 308
+  offset: 0, 0
+  index: -1
+chongwuwuguan
+  rotate: true
+  xy: 924, 328
+  size: 180, 71
+  orig: 180, 71
+  offset: 0, 0
+  index: -1
+chongwuyoushou
+  rotate: false
+  xy: 473, 3
+  size: 63, 48
+  orig: 63, 48
+  offset: 0, 0
+  index: -1
+chongwuyoutui
+  rotate: false
+  xy: 409, 2
+  size: 62, 49
+  orig: 62, 49
+  offset: 0, 0
+  index: -1
+chongwuzuoshou
+  rotate: false
+  xy: 136, 4
+  size: 54, 40
+  orig: 54, 40
+  offset: 0, 0
+  index: -1
+chongwuzuotui
+  rotate: true
+  xy: 691, 75
+  size: 57, 53
+  orig: 57, 53
+  offset: 0, 0
+  index: -1
+lian
+  rotate: false
+  xy: 691, 764
+  size: 325, 268
+  orig: 325, 268
+  offset: 0, 0
+  index: -1
+liuhai
+  rotate: false
+  xy: 2, 46
+  size: 405, 332
+  orig: 405, 332
+  offset: 0, 0
+  index: -1
+loading
+  rotate: false
+  xy: 2, 14
+  size: 132, 30
+  orig: 132, 30
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 409, 53
+  size: 325, 280
+  orig: 325, 280
+  offset: 0, 0
+  index: -1
+shoubihouyou
+  rotate: false
+  xy: 960, 28
+  size: 71, 132
+  orig: 71, 132
+  offset: 0, 0
+  index: -1
+shoubihouzuo
+  rotate: true
+  xy: 485, 471
+  size: 79, 132
+  orig: 79, 132
+  offset: 0, 0
+  index: -1
+shoubiyou
+  rotate: true
+  xy: 739, 268
+  size: 184, 132
+  orig: 184, 132
+  offset: 0, 0
+  index: -1
+toufahou
+  rotate: false
+  xy: 2, 380
+  size: 481, 652
+  orig: 481, 652
+  offset: 0, 0
+  index: -1
+toufaqianyou
+  rotate: true
+  xy: 485, 386
+  size: 66, 252
+  orig: 66, 252
+  offset: 0, 0
+  index: -1
+toufaqianzuo
+  rotate: false
+  xy: 924, 510
+  size: 84, 252
+  orig: 84, 252
+  offset: 0, 0
+  index: -1
+touhua
+  rotate: false
+  xy: 842, 5
+  size: 116, 155
+  orig: 116, 155
+  offset: 0, 0
+  index: -1
+wuguan
+  rotate: true
+  xy: 485, 751
+  size: 281, 165
+  orig: 281, 165
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: false
+  xy: 873, 162
+  size: 135, 164
+  orig: 135, 164
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 485, 552
+  size: 197, 164
+  orig: 197, 164
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 691, 134
+  size: 149, 132
+  orig: 149, 132
+  offset: 0, 0
+  index: -1

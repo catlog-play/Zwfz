@@ -1,0 +1,12 @@
+<TextureAtlas name="uianim-prime-battle-escort-bonus-anim" imagePath="texture.png">
+ <SubTexture name="xfhcvjbzx,fm" x="0" y="0" width="274" height="282"/>
+ <SubTexture name="sdhjfshsyu" x="269" y="361" width="158" height="83"/>
+ <SubTexture name="sdhjfshs23ad" x="0" y="284" width="206" height="84"/>
+ <SubTexture name="sdhjfshsyu3e" x="429" y="361" width="49" height="55"/>
+ <SubTexture name="adhjhuy" x="0" y="370" width="43" height="51"/>
+ <SubTexture name="fdafjeady" x="208" y="284" width="62" height="73"/>
+ <SubTexture name="adfjkh" x="45" y="370" width="52" height="40"/>
+ <SubTexture name="efdhjhl" x="208" y="359" width="59" height="50"/>
+ <SubTexture name="adhjh" x="276" y="233" width="193" height="126"/>
+ <SubTexture name="afdgjhjjh" x="276" y="0" width="216" height="232"/>
+</TextureAtlas>

@@ -1,0 +1,11 @@
+<TextureAtlas name="元件 2 副本" imagePath="texture.png">
+ <SubTexture name="items/sdhgaehgsaerh" x="540" y="180" width="158" height="158"/>
+ <SubTexture name="位图 2" x="720" y="0" width="178" height="178"/>
+ <SubTexture name="位图 3" x="180" y="0" width="178" height="178"/>
+ <SubTexture name="位图 4" x="0" y="0" width="178" height="178"/>
+ <SubTexture name="位图 5" x="360" y="0" width="178" height="178"/>
+ <SubTexture name="位图 6" x="360" y="180" width="178" height="178"/>
+ <SubTexture name="位图 7" x="0" y="180" width="178" height="178"/>
+ <SubTexture name="位图 8" x="540" y="0" width="178" height="178"/>
+ <SubTexture name="位图 9" x="180" y="180" width="178" height="178"/>
+</TextureAtlas>

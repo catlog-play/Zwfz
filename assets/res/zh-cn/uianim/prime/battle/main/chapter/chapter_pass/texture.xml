@@ -1,0 +1,19 @@
+<TextureAtlas name="章节通关(导图)" imagePath="texture.png">
+ <SubTexture name="irgodpcbfth" x="0" y="788" width="481" height="259"/>
+ <SubTexture name="sdfg46545543" x="1638" y="438" width="236" height="439"/>
+ <SubTexture name="jh7uq8xdhgasg" x="1521" y="798" width="91" height="143"/>
+ <SubTexture name="hzdsvz cgbsdfh" x="1882" y="0" width="138" height="242"/>
+ <SubTexture name="huxnbjcxgasrg" x="1876" y="856" width="116" height="124"/>
+ <SubTexture name="j8hxcjgvasrg" x="1882" y="244" width="80" height="203"/>
+ <SubTexture name="j8uqwhjxcgasrg" x="1876" y="700" width="96" height="154"/>
+ <SubTexture name="h8xjdgyshxdzg" x="1964" y="244" width="65" height="174"/>
+ <SubTexture name="h7uxfvxzcgawer" x="1876" y="449" width="69" height="105"/>
+ <SubTexture name="jcxvbidfksdr" x="1964" y="420" width="80" height="105"/>
+ <SubTexture name="usdvasrg" x="1947" y="527" width="94" height="171"/>
+ <SubTexture name="hxcvasfdrfg" x="791" y="798" width="292" height="295"/>
+ <SubTexture name="hxcvasgasg" x="483" y="788" width="306" height="338"/>
+ <SubTexture name="uxcvasdfga" x="1085" y="798" width="434" height="124"/>
+ <SubTexture name="xcjvadsfhdth" x="840" y="0" width="797" height="797"/>
+ <SubTexture name="sdfgdfhsd" x="1638" y="0" width="242" height="436"/>
+ <SubTexture name="yxhfvasdgarsy" x="0" y="0" width="838" height="786"/>
+</TextureAtlas>

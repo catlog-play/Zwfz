@@ -1,0 +1,15 @@
+<TextureAtlas name="fagretrytl;'" imagePath="texture.png">
+ <SubTexture name="位图 2" x="178" y="0" width="176" height="176"/>
+ <SubTexture name="位图 3" x="178" y="178" width="176" height="176"/>
+ <SubTexture name="位图 4" x="0" y="178" width="176" height="176"/>
+ <SubTexture name="位图 5" x="712" y="178" width="176" height="176"/>
+ <SubTexture name="位图 6" x="0" y="0" width="176" height="176"/>
+ <SubTexture name="位图 7" x="356" y="356" width="176" height="176"/>
+ <SubTexture name="位图 8" x="712" y="0" width="176" height="176"/>
+ <SubTexture name="位图 9" x="178" y="356" width="176" height="176"/>
+ <SubTexture name="位图 10" x="534" y="0" width="176" height="176"/>
+ <SubTexture name="位图 11" x="0" y="356" width="176" height="176"/>
+ <SubTexture name="位图 12" x="356" y="178" width="176" height="176"/>
+ <SubTexture name="位图 13" x="534" y="178" width="176" height="176"/>
+ <SubTexture name="位图 14" x="356" y="0" width="176" height="176"/>
+</TextureAtlas>

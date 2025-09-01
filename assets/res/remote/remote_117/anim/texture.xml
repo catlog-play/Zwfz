@@ -1,0 +1,22 @@
+<TextureAtlas name="立体废墟 唐技能导图" imagePath="texture.png">
+ <SubTexture name="dazcz" x="538" y="154" width="135" height="109"/>
+ <SubTexture name="dzc" x="471" y="265" width="114" height="35"/>
+ <SubTexture name="dcxza" x="721" y="130" width="130" height="122"/>
+ <SubTexture name="dcz" x="365" y="166" width="104" height="104"/>
+ <SubTexture name="dcxz" x="538" y="0" width="181" height="152"/>
+ <SubTexture name="dsadasda" x="587" y="265" width="70" height="61"/>
+ <SubTexture name="dsadasdadwqd" x="762" y="254" width="72" height="61"/>
+ <SubTexture name="xz" x="102" y="231" width="82" height="80"/>
+ <SubTexture name="davxc" x="290" y="171" width="67" height="73"/>
+ <SubTexture name="dasda" x="290" y="246" width="67" height="71"/>
+ <SubTexture name="dsda" x="186" y="171" width="102" height="98"/>
+ <SubTexture name="dazczdada" x="675" y="254" width="85" height="80"/>
+ <SubTexture name="dasdacxz" x="0" y="231" width="100" height="70"/>
+ <SubTexture name="dsacxzvx" x="871" y="0" width="107" height="156"/>
+ <SubTexture name="dasvxvx" x="721" y="0" width="148" height="128"/>
+ <SubTexture name="dsavxv" x="0" y="179" width="123" height="50"/>
+ <SubTexture name="dsvxvx" x="853" y="158" width="106" height="124"/>
+ <SubTexture name="dsavxvxc" x="0" y="0" width="184" height="177"/>
+ <SubTexture name="dsavxzvx" x="365" y="0" width="171" height="164"/>
+ <SubTexture name="dasxcxz" x="186" y="0" width="177" height="169"/>
+</TextureAtlas>

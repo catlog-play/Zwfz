@@ -1,0 +1,33 @@
+<dragonBones name="draw_guide" frameRate="30" version="2.3">
+ <armature name="draw_guide">
+  <bone name="图层 3">
+   <transform x="287.05" y="111" skX="-30" skY="-30" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="items/uxcvdsfhdf" type="image">
+     <transform x="146.3" y="1.75" skX="0" skY="0" scX="1" scY="1" pX="24.4" pY="66.3"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="0" fadeInTime="0" duration="55" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="9">
+     <transform x="287.05" y="111" skX="-30" skY="-30" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="19">
+     <transform x="287.1" y="111" skX="-21.59" skY="-21.59" scX="1" scY="1" pX="0.05" pY="0.05"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="9">
+     <transform x="287.1" y="110.9" skX="-4.25" skY="-4.25" scX="1" scY="1" pX="0.05" pY="0.1"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="287.05" y="110.95" skX="3.95" skY="3.95" scX="1" scY="1" pX="0.05" pY="0.1"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="17" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

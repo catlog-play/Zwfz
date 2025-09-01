@@ -1,0 +1,10 @@
+<TextureAtlas name="uianim/prime/hero/ability/shine" imagePath="texture.png">
+ <SubTexture name="gdsfhdgfkl" x="300" y="309" width="118" height="116"/>
+ <SubTexture name="fdsfjkl" x="0" y="159" width="119" height="122"/>
+ <SubTexture name="gfgfgkl;" x="0" y="283" width="117" height="120"/>
+ <SubTexture name="gfghjkl;'" x="300" y="157" width="145" height="150"/>
+ <SubTexture name="fghjkl;" x="151" y="157" width="147" height="152"/>
+ <SubTexture name="fgdhfjkl;" x="301" y="0" width="147" height="155"/>
+ <SubTexture name="fgjkl;" x="151" y="0" width="148" height="155"/>
+ <SubTexture name="fghjkl;'" x="0" y="0" width="149" height="157"/>
+</TextureAtlas>

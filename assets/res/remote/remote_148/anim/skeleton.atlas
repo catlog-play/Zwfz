@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 592,592
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2-16
+  rotate: false
+  xy: 2, 18
+  size: 117, 20
+  orig: 139, 25
+  offset: 10, 4
+  index: -1
+shouji10001
+  rotate: true
+  xy: 439, 5
+  size: 86, 88
+  orig: 281, 196
+  offset: 54, 48
+  index: -1
+shouji10002
+  rotate: false
+  xy: 2, 40
+  size: 161, 166
+  orig: 281, 196
+  offset: 17, 9
+  index: -1
+shouji100020001
+  rotate: true
+  xy: 305, 104
+  size: 43, 25
+  orig: 281, 196
+  offset: 77, 79
+  index: -1
+shouji100020002
+  rotate: true
+  xy: 531, 156
+  size: 78, 43
+  orig: 281, 196
+  offset: 88, 68
+  index: -1
+shouji100020003
+  rotate: true
+  xy: 519, 236
+  size: 139, 71
+  orig: 281, 196
+  offset: 72, 56
+  index: -1
+shouji100020004
+  rotate: false
+  xy: 185, 149
+  size: 154, 79
+  orig: 281, 196
+  offset: 68, 52
+  index: -1
+shouji100020005
+  rotate: false
+  xy: 193, 327
+  size: 167, 87
+  orig: 281, 196
+  offset: 64, 48
+  index: -1
+shouji100020006
+  rotate: false
+  xy: 185, 230
+  size: 178, 95
+  orig: 281, 196
+  offset: 60, 44
+  index: -1
+shouji100020007
+  rotate: false
+  xy: 366, 377
+  size: 187, 103
+  orig: 281, 196
+  offset: 56, 40
+  index: -1
+shouji100020008
+  rotate: false
+  xy: 366, 482
+  size: 203, 108
+  orig: 281, 196
+  offset: 54, 37
+  index: -1
+shouji100020009
+  rotate: false
+  xy: 305, 12
+  size: 132, 80
+  orig: 281, 196
+  offset: 137, 55
+  index: -1
+shouji100020010
+  rotate: true
+  xy: 478, 93
+  size: 134, 51
+  orig: 281, 196
+  offset: 145, 84
+  index: -1
+shouji10003
+  rotate: false
+  xy: 193, 416
+  size: 171, 174
+  orig: 281, 196
+  offset: 21, 13
+  index: -1
+shouji10004
+  rotate: false
+  xy: 2, 208
+  size: 181, 185
+  orig: 281, 196
+  offset: 12, 5
+  index: -1
+shouji10005
+  rotate: false
+  xy: 2, 395
+  size: 189, 195
+  orig: 281, 196
+  offset: 8, 0
+  index: -1
+shouji10006
+  rotate: false
+  xy: 341, 94
+  size: 135, 133
+  orig: 281, 196
+  offset: 33, 29
+  index: -1
+shouji10007
+  rotate: true
+  xy: 165, 11
+  size: 136, 138
+  orig: 281, 196
+  offset: 35, 23
+  index: -1
+shouji10008
+  rotate: true
+  xy: 365, 229
+  size: 146, 152
+  orig: 281, 196
+  offset: 30, 15
+  index: -1

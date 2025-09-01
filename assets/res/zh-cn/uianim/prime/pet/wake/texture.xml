@@ -1,0 +1,40 @@
+<TextureAtlas name="元件 2" imagePath="texture.png">
+ <SubTexture name="位图 1" x="2624" y="0" width="654" height="654"/>
+ <SubTexture name="位图 2" x="3280" y="0" width="654" height="654"/>
+ <SubTexture name="位图 3" x="656" y="656" width="654" height="654"/>
+ <SubTexture name="位图 4" x="0" y="0" width="654" height="654"/>
+ <SubTexture name="位图 5" x="1968" y="656" width="654" height="654"/>
+ <SubTexture name="位图 6" x="1968" y="0" width="654" height="654"/>
+ <SubTexture name="位图 7" x="1312" y="0" width="654" height="654"/>
+ <SubTexture name="位图 8" x="1312" y="656" width="654" height="654"/>
+ <SubTexture name="位图 9" x="656" y="0" width="654" height="654"/>
+ <SubTexture name="位图 10" x="0" y="656" width="654" height="654"/>
+ <SubTexture name="位图 11" x="3883" y="1654" width="211" height="212"/>
+ <SubTexture name="位图 12" x="1515" y="1811" width="220" height="223"/>
+ <SubTexture name="位图 13" x="338" y="1811" width="232" height="232"/>
+ <SubTexture name="位图 14" x="1290" y="1811" width="223" height="222"/>
+ <SubTexture name="位图 15" x="1959" y="1812" width="215" height="216"/>
+ <SubTexture name="位图 16" x="1737" y="1812" width="220" height="221"/>
+ <SubTexture name="元件 29" x="0" y="1811" width="336" height="187"/>
+ <SubTexture name="元件 28" x="3545" y="1654" width="336" height="187"/>
+ <SubTexture name="元件 27" x="2531" y="1654" width="336" height="254"/>
+ <SubTexture name="元件 26" x="2869" y="1654" width="336" height="254"/>
+ <SubTexture name="元件 25" x="3207" y="1654" width="336" height="209"/>
+ <SubTexture name="元件 24" x="1290" y="1312" width="485" height="497"/>
+ <SubTexture name="元件 23" x="3259" y="1155" width="688" height="497"/>
+ <SubTexture name="元件 22" x="3259" y="656" width="688" height="497"/>
+ <SubTexture name="元件 21" x="2624" y="1155" width="633" height="497"/>
+ <SubTexture name="元件 20" x="2624" y="656" width="633" height="497"/>
+ <SubTexture name="元件 19" x="530" y="1312" width="505" height="497"/>
+ <SubTexture name="元件 18" x="0" y="1312" width="528" height="497"/>
+ <SubTexture name="元件 17" x="1777" y="1312" width="499" height="298"/>
+ <SubTexture name="元件 16" x="1777" y="1612" width="489" height="198"/>
+ <SubTexture name="元件 15" x="939" y="1832" width="198" height="198"/>
+ <SubTexture name="元件 5" x="572" y="1811" width="365" height="84"/>
+ <SubTexture name="sd45as1d5g3" x="3936" y="160" width="95" height="77"/>
+ <SubTexture name="jxcivjdjfmhkdsfhklsdrh 副本" x="3936" y="0" width="148" height="78"/>
+ <SubTexture name="jxcivjdjfmhkdsfhklsdrh" x="2176" y="1832" width="195" height="95"/>
+ <SubTexture name="jxcivjdjfmhkdsfhklsdrh 副本 2" x="3936" y="80" width="130" height="78"/>
+ <SubTexture name="sudfjasdgzdrh 副本 3" x="1037" y="1312" width="251" height="518"/>
+ <SubTexture name="sudfjasdgzdrh 副本 2" x="2278" y="1312" width="251" height="518"/>
+</TextureAtlas>

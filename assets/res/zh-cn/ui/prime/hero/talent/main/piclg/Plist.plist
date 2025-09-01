@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/hero/talent/main/piclg/3.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{358,233}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{358,233}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/talent/main/piclg/324567890.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{361,1},{325,41}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{325,41}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/talent/main/piclg/456uyi.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{404,195},{77,72}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{77,72}</string>
+			</dict>
+			<key>zh-cn/ui/prime/hero/talent/main/piclg/biaoti1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{404,1},{192,50}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{192,50}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{482,327}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>482</integer>
+			<key>height</key>
+			<integer>327</integer>
+		</dict>
+	</dict>
+</plist>

@@ -1,0 +1,167 @@
+
+abuff.png
+size: 589,589
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buffbomo_0_1
+  rotate: true
+  xy: 176, 18
+  size: 46, 47
+  orig: 80, 77
+  offset: 16, 22
+  index: -1
+buffbomo_0_2
+  rotate: false
+  xy: 244, 12
+  size: 70, 67
+  orig: 80, 77
+  offset: 5, 5
+  index: -1
+buffbomo_0_3
+  rotate: true
+  xy: 244, 81
+  size: 80, 76
+  orig: 80, 77
+  offset: 0, 0
+  index: -1
+buffbomo_0_4
+  rotate: false
+  xy: 403, 136
+  size: 41, 38
+  orig: 80, 77
+  offset: 17, 16
+  index: -1
+buffwuya_0_0
+  rotate: false
+  xy: 2, 418
+  size: 385, 76
+  orig: 592, 98
+  offset: 5, 15
+  index: -1
+buffwuya_0_1
+  rotate: false
+  xy: 2, 251
+  size: 350, 77
+  orig: 592, 98
+  offset: 155, 13
+  index: -1
+buffwuya_0_2
+  rotate: false
+  xy: 2, 330
+  size: 350, 86
+  orig: 592, 98
+  offset: 155, 7
+  index: -1
+buffwuya_0_3
+  rotate: false
+  xy: 2, 496
+  size: 393, 91
+  orig: 592, 98
+  offset: 184, 3
+  index: -1
+buffwuya_0_4
+  rotate: false
+  xy: 2, 163
+  size: 289, 86
+  orig: 592, 98
+  offset: 290, 8
+  index: -1
+buffwuya_0_5
+  rotate: true
+  xy: 354, 176
+  size: 240, 91
+  orig: 592, 98
+  offset: 347, 4
+  index: -1
+buffyang_0_0
+  rotate: false
+  xy: 2, 66
+  size: 240, 95
+  orig: 585, 105
+  offset: 43, 6
+  index: -1
+buffyang_0_1
+  rotate: true
+  xy: 447, 57
+  size: 238, 63
+  orig: 585, 105
+  offset: 113, 8
+  index: -1
+buffyang_0_2
+  rotate: true
+  xy: 447, 297
+  size: 220, 84
+  orig: 585, 105
+  offset: 199, 7
+  index: -1
+buffyang_0_3
+  rotate: false
+  xy: 397, 519
+  size: 172, 68
+  orig: 585, 105
+  offset: 296, 6
+  index: -1
+buffyang_0_4
+  rotate: false
+  xy: 2, 23
+  size: 172, 41
+  orig: 585, 105
+  offset: 338, 5
+  index: -1
+buffyang_0_5
+  rotate: true
+  xy: 533, 377
+  size: 140, 43
+  orig: 585, 105
+  offset: 400, 4
+  index: -1
+buffyang_0_6
+  rotate: false
+  xy: 322, 74
+  size: 95, 26
+  orig: 585, 105
+  offset: 486, 3
+  index: -1
+buffyimao_0_0
+  rotate: false
+  xy: 533, 302
+  size: 46, 73
+  orig: 114, 86
+  offset: 68, 13
+  index: -1
+buffyimao_0_2
+  rotate: true
+  xy: 293, 183
+  size: 66, 58
+  orig: 114, 86
+  offset: 47, 4
+  index: -1
+buffyimao_0_3
+  rotate: false
+  xy: 512, 224
+  size: 75, 71
+  orig: 114, 86
+  offset: 16, 0
+  index: -1
+buffyimao_0_5
+  rotate: false
+  xy: 322, 102
+  size: 79, 72
+  orig: 114, 86
+  offset: 8, 1
+  index: -1
+buffyimao_0_7
+  rotate: true
+  xy: 512, 58
+  size: 80, 71
+  orig: 114, 86
+  offset: 5, 4
+  index: -1
+buffyimao_0_9
+  rotate: true
+  xy: 512, 140
+  size: 82, 70
+  orig: 114, 86
+  offset: 2, 6
+  index: -1

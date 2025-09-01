@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>ui/battle/girl/pic/1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{110,232},{44,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{44,44}</string>
+			</dict>
+			<key>ui/battle/girl/pic/132.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{2,232},{179,104}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{179,104}</string>
+			</dict>
+			<key>ui/battle/girl/pic/5465.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{2,415},{178,63}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{178,63}</string>
+			</dict>
+			<key>ui/battle/girl/pic/heiying.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{2,2},{226,179}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{226,179}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>texture.png</string>
+			<key>realTextureFileName</key>
+			<string>texture.png</string>
+			<key>size</key>
+			<string>{183,480}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>183</integer>
+			<key>height</key>
+			<integer>480</integer>
+		</dict>
+	</dict>
+</plist>

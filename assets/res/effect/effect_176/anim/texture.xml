@@ -1,0 +1,8 @@
+<TextureAtlas name="两个buff（提交版）" imagePath="texture.png">
+ <SubTexture name="位图 1" x="156" y="0" width="154" height="84"/>
+ <SubTexture name="位图 2" x="312" y="86" width="154" height="84"/>
+ <SubTexture name="位图 3" x="156" y="86" width="154" height="84"/>
+ <SubTexture name="位图 4" x="312" y="0" width="154" height="84"/>
+ <SubTexture name="位图 5" x="0" y="0" width="154" height="84"/>
+ <SubTexture name="位图 6" x="0" y="86" width="154" height="84"/>
+</TextureAtlas>

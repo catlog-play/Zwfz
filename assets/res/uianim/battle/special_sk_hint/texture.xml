@@ -1,0 +1,4 @@
+<TextureAtlas name="技能cd动画" imagePath="texture.png">
+ <SubTexture name="元件 7" x="0" y="118" width="130" height="107"/>
+ <SubTexture name="udfubijfdhdrth" x="0" y="0" width="137" height="116"/>
+</TextureAtlas>

@@ -1,0 +1,10 @@
+<TextureAtlas name="加载" imagePath="texture.png">
+ <SubTexture name="dsadasdas" x="45" y="0" width="43" height="38"/>
+ <SubTexture name="dsjadsad" x="45" y="80" width="43" height="38"/>
+ <SubTexture name="dujsak" x="0" y="80" width="43" height="38"/>
+ <SubTexture name="dsjkl" x="45" y="40" width="43" height="38"/>
+ <SubTexture name="dsadsadas" x="0" y="40" width="43" height="38"/>
+ <SubTexture name="dsajkdsa" x="45" y="120" width="38" height="36"/>
+ <SubTexture name="dsakd" x="0" y="0" width="43" height="38"/>
+ <SubTexture name="dskal" x="0" y="120" width="43" height="38"/>
+</TextureAtlas>

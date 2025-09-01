@@ -1,0 +1,307 @@
+
+skeleton.png
+size: 156,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 32, 25
+  size: 23, 43
+  orig: 23, 44
+  offset: 0, 1
+  index: -1
+2
+  rotate: false
+  xy: 57, 79
+  size: 24, 34
+  orig: 24, 34
+  offset: 0, 0
+  index: -1
+touying
+  rotate: true
+  xy: 2, 25
+  size: 71, 28
+  orig: 95, 34
+  offset: 13, 5
+  index: -1
+xiaomonv_0000_-----4
+  rotate: false
+  xy: 98, 121
+  size: 29, 33
+  orig: 29, 33
+  offset: 0, 0
+  index: -1
+xiaomonv_0006_-----34
+  rotate: false
+  xy: 32, 50
+  size: 23, 46
+  orig: 23, 46
+  offset: 0, 0
+  index: -1
+xiaomonv_0007_-----7
+  rotate: true
+  xy: 2, 2
+  size: 21, 51
+  orig: 21, 51
+  offset: 0, 0
+  index: -1
+xiaomonv_0008_-----49-----
+  rotate: false
+  xy: 145, 109
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+xiaomonv_0009_-----49
+  rotate: false
+  xy: 83, 68
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+xiaomonv_0011_---1
+  rotate: false
+  xy: 57, 115
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+xiaomonv_0012_-----17
+  rotate: false
+  xy: 129, 121
+  size: 23, 33
+  orig: 23, 33
+  offset: 0, 0
+  index: -1
+xiaomonv_0013_-----44
+  rotate: false
+  xy: 105, 2
+  size: 9, 7
+  orig: 9, 7
+  offset: 0, 0
+  index: -1
+xiaomonv_0014_-----26
+  rotate: true
+  xy: 81, 54
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+xiaomonv_0015_-----22
+  rotate: false
+  xy: 118, 75
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+xiaomonv_0016_-----38
+  rotate: false
+  xy: 109, 38
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+xiaomonv_0017_-----25
+  rotate: true
+  xy: 93, 38
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+xiaomonv_0018_-----24
+  rotate: true
+  xy: 81, 5
+  size: 18, 6
+  orig: 18, 6
+  offset: 0, 0
+  index: -1
+xiaomonv_0019_-----32
+  rotate: false
+  xy: 2, 98
+  size: 53, 56
+  orig: 53, 56
+  offset: 0, 0
+  index: -1
+xiaomonv_0020_-----33
+  rotate: false
+  xy: 116, 58
+  size: 7, 5
+  orig: 7, 5
+  offset: 0, 0
+  index: -1
+xiaomonv_0021_-----40
+  rotate: false
+  xy: 96, 90
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+xiaomonv_0022_-----41
+  rotate: false
+  xy: 57, 54
+  size: 22, 23
+  orig: 23, 23
+  offset: 1, 0
+  index: -1
+xiaomonv_0023_-----31
+  rotate: true
+  xy: 98, 110
+  size: 9, 22
+  orig: 9, 22
+  offset: 0, 0
+  index: -1
+xiaomonv_0024_-----43
+  rotate: false
+  xy: 133, 65
+  size: 6, 8
+  orig: 6, 8
+  offset: 0, 0
+  index: -1
+xiaomonv_0025_-----29
+  rotate: true
+  xy: 122, 107
+  size: 12, 21
+  orig: 12, 22
+  offset: 0, 0
+  index: -1
+xiaomonv_0026_-----30
+  rotate: true
+  xy: 118, 92
+  size: 13, 21
+  orig: 13, 21
+  offset: 0, 0
+  index: -1
+xiaomonv_0027_-----42
+  rotate: false
+  xy: 110, 13
+  size: 5, 10
+  orig: 5, 10
+  offset: 0, 0
+  index: -1
+xiaomonv_0028_-----28
+  rotate: false
+  xy: 141, 85
+  size: 13, 20
+  orig: 13, 20
+  offset: 0, 0
+  index: -1
+xiaomonv_0029_-----45
+  rotate: true
+  xy: 116, 2
+  size: 9, 6
+  orig: 9, 6
+  offset: 0, 0
+  index: -1
+xiaomonv_0030_-----27
+  rotate: true
+  xy: 77, 25
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+xiaomonv_0031_-----23
+  rotate: false
+  xy: 77, 38
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+xiaomonv_0032_-----20
+  rotate: false
+  xy: 107, 25
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+xiaomonv_0033_-----21
+  rotate: true
+  xy: 96, 52
+  size: 6, 17
+  orig: 6, 17
+  offset: 0, 0
+  index: -1
+xiaomonv_0034_-----18
+  rotate: true
+  xy: 89, 2
+  size: 7, 14
+  orig: 7, 14
+  offset: 0, 0
+  index: -1
+xiaomonv_0035_-----19
+  rotate: false
+  xy: 125, 58
+  size: 7, 5
+  orig: 7, 5
+  offset: 0, 0
+  index: -1
+xiaomonv_0036_-----46
+  rotate: false
+  xy: 141, 66
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+xiaomonv_0037_-----47
+  rotate: true
+  xy: 138, 75
+  size: 8, 15
+  orig: 8, 15
+  offset: 0, 0
+  index: -1
+xiaomonv_0038_-----9
+  rotate: false
+  xy: 55, 2
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+xiaomonv_0039_-----2
+  rotate: true
+  xy: 96, 74
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+xiaomonv_0040_-----6
+  rotate: false
+  xy: 83, 81
+  size: 11, 32
+  orig: 11, 32
+  offset: 0, 0
+  index: -1
+xiaomonv_0041_-----3
+  rotate: false
+  xy: 96, 60
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+y1
+  rotate: false
+  xy: 91, 24
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+y2
+  rotate: false
+  xy: 89, 11
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+y3
+  rotate: false
+  xy: 118, 65
+  size: 13, 8
+  orig: 13, 8
+  offset: 0, 0
+  index: -1
+y4
+  rotate: true
+  xy: 103, 11
+  size: 11, 5
+  orig: 11, 5
+  offset: 0, 0
+  index: -1

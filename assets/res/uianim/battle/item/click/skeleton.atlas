@@ -1,0 +1,76 @@
+
+skeleton.png
+size: 914,914
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/dianji0001
+  rotate: false
+  xy: 297, 34
+  size: 82, 80
+  orig: 344, 324
+  offset: 135, 122
+  index: -1
+png/dianji0002
+  rotate: true
+  xy: 297, 116
+  size: 173, 172
+  orig: 344, 324
+  offset: 89, 76
+  index: -1
+png/dianji0003
+  rotate: false
+  xy: 608, 102
+  size: 230, 206
+  orig: 344, 324
+  offset: 51, 61
+  index: -1
+png/dianji0004
+  rotate: false
+  xy: 625, 637
+  size: 281, 275
+  orig: 344, 324
+  offset: 35, 29
+  index: -1
+png/dianji0005
+  rotate: true
+  xy: 608, 310
+  size: 300, 299
+  orig: 344, 324
+  offset: 26, 12
+  index: -1
+png/dianji0006
+  rotate: false
+  xy: 316, 612
+  size: 307, 300
+  orig: 344, 324
+  offset: 21, 12
+  index: -1
+png/dianji0007
+  rotate: true
+  xy: 307, 298
+  size: 306, 299
+  orig: 344, 324
+  offset: 22, 11
+  index: -1
+png/dianji0008
+  rotate: true
+  xy: 2, 291
+  size: 313, 303
+  orig: 344, 324
+  offset: 19, 7
+  index: -1
+png/dianji0009
+  rotate: false
+  xy: 2, 606
+  size: 312, 306
+  orig: 344, 324
+  offset: 19, 6
+  index: -1
+png/dianji0010
+  rotate: false
+  xy: 2, 2
+  size: 293, 287
+  orig: 344, 324
+  offset: 27, 25
+  index: -1

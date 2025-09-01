@@ -1,0 +1,97 @@
+
+skeleton.png
+size: 509,509
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+g1
+  rotate: false
+  xy: 131, 115
+  size: 121, 180
+  orig: 127, 183
+  offset: 2, 2
+  index: -1
+g10
+  rotate: false
+  xy: 285, 229
+  size: 139, 101
+  orig: 141, 104
+  offset: 0, 3
+  index: -1
+g11
+  rotate: true
+  xy: 131, 2
+  size: 111, 101
+  orig: 112, 103
+  offset: 0, 1
+  index: -1
+g12
+  rotate: false
+  xy: 234, 13
+  size: 98, 100
+  orig: 100, 106
+  offset: 0, 4
+  index: -1
+g2
+  rotate: false
+  xy: 285, 332
+  size: 140, 175
+  orig: 140, 175
+  offset: 0, 0
+  index: -1
+g3
+  rotate: false
+  xy: 143, 313
+  size: 140, 194
+  orig: 141, 194
+  offset: 0, 0
+  index: -1
+g4
+  rotate: false
+  xy: 2, 297
+  size: 139, 210
+  orig: 140, 211
+  offset: 0, 1
+  index: -1
+g5
+  rotate: false
+  xy: 2, 86
+  size: 127, 209
+  orig: 127, 210
+  offset: 0, 1
+  index: -1
+g6
+  rotate: false
+  xy: 427, 381
+  size: 63, 126
+  orig: 63, 128
+  offset: 0, 1
+  index: -1
+g7
+  rotate: false
+  xy: 427, 347
+  size: 51, 32
+  orig: 52, 33
+  offset: 0, 1
+  index: -1
+g8
+  rotate: true
+  xy: 384, 106
+  size: 121, 99
+  orig: 122, 100
+  offset: 0, 1
+  index: -1
+g9
+  rotate: false
+  xy: 254, 123
+  size: 128, 104
+  orig: 131, 110
+  offset: 1, 5
+  index: -1
+xiaomonv_0024_-----16
+  rotate: false
+  xy: 2, 21
+  size: 64, 63
+  orig: 64, 63
+  offset: 0, 0
+  index: -1

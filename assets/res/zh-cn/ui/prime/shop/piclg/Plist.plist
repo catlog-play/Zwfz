@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>zh-cn/ui/prime/shop/piclg/rysd.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{362,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/rysd-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{506,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/saleout.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{145,76},{117,44}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{117,44}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/shuaxin.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,1},{190,73}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{190,73}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/spsd.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{650,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/spsd-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{794,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/wangshiwu.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{193,1},{167,51}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{167,51}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/wujinshangdian.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{938,1},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<true />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/wujinshangdian-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{362,45},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/zhsd.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{193,54},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+			<key>zh-cn/ui/prime/shop/piclg/zhsd-1.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{1,76},{142,42}}</string>
+				<key>offset</key>
+				<string>{0,0}</string>
+				<key>rotated</key>
+				<false />
+				<key>sourceSize</key>
+				<string>{142,42}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>textureFileName</key>
+			<string>Plist.png</string>
+			<key>realTextureFileName</key>
+			<string>Plist.png</string>
+			<key>size</key>
+			<string>{981,194}</string>
+		</dict>
+		<key>texture</key>
+		<dict>
+			<key>width</key>
+			<integer>981</integer>
+			<key>height</key>
+			<integer>194</integer>
+		</dict>
+	</dict>
+</plist>

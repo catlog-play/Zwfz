@@ -1,0 +1,16 @@
+<TextureAtlas name="line" imagePath="texture.png">
+ <SubTexture name="dfadgfhjkl" x="409" y="373" width="82" height="94"/>
+ <SubTexture name="fgkl;" x="0" y="382" width="122" height="91"/>
+ <SubTexture name="fghjkl;'gdshf" x="128" y="377" width="135" height="96"/>
+ <SubTexture name="fsaghdfjg" x="0" y="0" width="184" height="133"/>
+ <SubTexture name="twetwey" x="351" y="0" width="151" height="118"/>
+ <SubTexture name="fdghfdgk" x="324" y="257" width="146" height="114"/>
+ <SubTexture name="yfdhfgjk" x="129" y="259" width="136" height="116"/>
+ <SubTexture name="gsdgdfjfhgj" x="267" y="373" width="140" height="109"/>
+ <SubTexture name="hdghdfj" x="186" y="0" width="163" height="127"/>
+ <SubTexture name="gfdhfghk" x="186" y="129" width="136" height="128"/>
+ <SubTexture name="gdsgdfhfdj" x="351" y="120" width="134" height="135"/>
+ <SubTexture name="gdfhcvjhncvb" x="0" y="135" width="127" height="136"/>
+ <SubTexture name="iopouip" x="0" y="273" width="126" height="107"/>
+ <SubTexture name="fghgkl;'" x="0" y="475" width="118" height="91"/>
+</TextureAtlas>
